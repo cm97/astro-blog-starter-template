@@ -7,7 +7,7 @@ category: "sales"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Onboarding, weekly reset, and the exact proposal nudges so the process still exists on the weeks you are slammed. One-time."
+featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email. Proposal follow-ups on days 3, 7 and 14, onboarding and the weekly reset, so the process still exists on the weeks you are slammed. One-time."
 ---
 
 They opened the proposal. You saw the open notification or the link click. Then nothing. No reply. No questions. Just silence.
