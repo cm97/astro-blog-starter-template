@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-11-28 social-poster: posted unhappy-but-wont-say to Facebook "professional portfolio" (1115192551682116_122149711827356277) | - | -
 2026-11-28 design-mobile: (3) footer text contrast — the site-wide footer's refund/guarantee line and copyright used `--gray` (#60739f) at 4.44:1 and the "·" dividers at 4.17:1, under WCAG AA on the footer's tinted bg; changed `Footer.astro`'s base color to `--gray-dark` (the footer links' own token) so all footer text now passes AA (guarantee line 4.44→13.7), noted in DESIGN.md for the Design Lead (PR #368) | the homepage's old `.outcome__sub` low-contrast is already fixed (5.97:1 now); remaining 375px small targets are inline-in-sentence links (exempt) or the $15/$19/$29 Stripe buy links, which are payment/Home&Store's lane | -
 2026-11-28 test-team: 20 of 20 checks pass (PR #367); fixed the 48-hour nudge post's blurb ("the exact proposal nudges" → days 3, 7 and 14; its body was already fixed in #364) | direct-push posts keep adding app claims in the product blurb even after the body is fixed, so check both | owner: sign the Stripe connector in again; decide the /privacy weather item
 SECURITY: c044800, b99f241 and b172cd1 (posts) went straight to main without a PR. Please route posts through a PR.

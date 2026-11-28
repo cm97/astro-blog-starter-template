@@ -294,7 +294,7 @@ Then offer the next thing by name, not "let me know if you need anything".
 Buzzyfly has this 30-day check-in and a retainer offer email ready to copy, with the client's name and project filled in. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=after-project-30-day
 
-### unhappy-but-wont-say | ready | facebook: professional portfolio
+### unhappy-but-wont-say | posted 2026-11-28, id 1115192551682116_122149711827356277 | facebook: professional portfolio
 Image: none
 Client says it's "not quite right" but can't say why? Don't ask "what do you think?" Ask three specific questions:
 
