@@ -3,6 +3,36 @@
 Proof the product works as the listing says. Rerun this before any ad or big
 push, and after any change to `/app`. Add the newest run at the top.
 
+## 2026-11-28, Test team: 20 daily checks
+
+How: same as 2026-11-27 (local D1 with every migration, test keys in the
+LOCAL `download_tokens` only, Playwright at 375px and 1280px, an uncommitted
+config copy without the `ai` binding). The Stripe connector refused its saved sign-in
+again, so check 16 read `src/`.
+
+| # | Check | Result | Evidence |
+|---|---|---|---|
+| 1 | Lock | PASS | `/app` with no key or a bad key: 402. The system key opens `/app`. A $15 key opens only `/app/reset`, and the other three stay at 402. |
+| 2 | Today list | PASS | Proposal 5 days ago: "First proposal follow-up". Invoice due 9 days ago: "a week overdue". New client today: welcome and intake only. |
+| 3 | Email writer | PASS | All 21 emails fill in name, project, date and sign-off, with no raw `{placeholders}`. |
+| 4 | Copy / open in email app | PASS | The clipboard and the `mailto:` link carry the same filled subject and body. |
+| 5 | Mark sent | PASS | The item clears. "Second proposal follow-up" comes up next. |
+| 6 | Weekly reset counts | PASS | 1 open invoice ($800), 1 follow-up due, 2 onboarding steps, matching the test clients. |
+| 7 | Scope and proposal replies | PASS | All 6 open and fill. |
+| 8 | Pricing maths | PASS | App: $72/h, $1,300 and $750, then $94, $1,700 and $950 at 80k. `/hourly-rate-calculator` gives $72, then $94. |
+| 9 | Data, backup, restore | PASS | Clients survive reload. The backup has 3 clients and the sign-off. Restore works. |
+| 10 | Smaller apps | PASS | The system key opens all 3 (200) with shared clients. Follow-Ups has 9 emails, Onboarding 6, and Reset shows Monday, This week and Log. |
+| 11 | Phone 375px | PASS | No sideways scroll and 0 targets under 44px on `/`, `/store`, a post, `/app`, `/pt/`, `/pt/store`, `/fr/store`, `/blog/` and the free tools (#363). The homepage Today screenshot loads (313px wide), and the first $49 link is at the top of the page. |
+| 12 | Desktop 1280px | PASS | No sideways scroll and no JS errors on `/`, `/store`, a post, `/app` and `/fr/store` (`lang=fr`, one H1). |
+| 13 | Accessibility | PASS | One H1, no heading skips, no missing alt text, no low contrast found, and focus rings show on `/`, `/store`, a post and `/app`. |
+| 14 | Speed | PASS | `/` is 91 KB over 11 requests and `/store` 39 KB over 11. DOM-ready in about 1.5 s on a simulated slow line. |
+| 15 | Links | PASS | 169 internal links from `/`, `/store`, `/blog/` and 102 posts: 0 broken (`/kids` gives 503 locally only, because it is the KIDS worker). Every post ends on a buy link or `/store`. |
+| 16 | Buy path | PASS (links only) | `src/` and `public/` have only the 4 links rule 5 allows (`bJebJ3…` ×161, `5kQ7sN…`, `fZubJ3…`, `3cI8wR…`), and `check-live-rules` passes. Each `/buy/<id>` goes to its own link. The Stripe connector refused its sign-in, so the 0i fix (#348) was not re-checked. |
+| 17 | Thank-you page | PASS | Paid test session: "Your app is ready." and `/app` opens. Unknown session: "Checking your payment…", then "We can't confirm this payment yet." Missing session: "Already bought a Buzzyfly app?". |
+| 18 | Copy check | PASS (fixed) | 3 posts were pushed straight to main (c044800, b99f241, b172cd1). The 48-hour nudge post's body was fixed in #364 (days 3, 7 and 14), but its product blurb still promised "the exact proposal nudges"; the app has no 48-hour nudge, and the blurb now gives days 3, 7 and 14. The Today-screen post and the scope-creep expansion match the app. |
+| 19 | Rules check | PASS | `check-live-rules` passes. No "instant" claims, no `eVq4gB` or `bJeeVf` link, no $97, no "zip", no `coachmanager@` in rendered HTML, one refund wording, and the liability section is present. |
+| 20 | Search check | PASS | 105 pages: one title, one description and one H1 each, with no duplicates. JSON-LD on 104 (not on the `/blog/` index). |
+
 ## 2026-11-27, Test team: 20 daily checks
 
 How: same as 2026-11-26 (local D1 with every migration, test keys in the
@@ -182,36 +212,6 @@ again, so check 16 read `src/`.
 | 18 | Copy check | PASS | The only public copy change since 11-20 is the store's "Try the free demo first, no sign-up" button (#314). `/demo` really is the app with 3 sample clients and needs no sign-up. All 8 commits since 11-20 came through PRs. |
 | 19 | Rules check | PASS | `check-live-rules` passes. No "instant" claims, no `eVq4gB` or `bJeeVf` link, no $97, no "zip", no `coachmanager@` in rendered HTML, one refund wording, and the liability section is present. |
 | 20 | Search check | PASS | 95 pages: one title, one description and one H1 each, with no duplicates. JSON-LD on 94 (not on the `/blog/` index). |
-
-## 2026-11-20, Test team: 20 daily checks
-
-How: same as 2026-11-19 (local D1 with every migration, test keys in the
-LOCAL `download_tokens` only, Playwright at 375px and 1280px, an uncommitted
-config copy without the `ai` binding). The Stripe connector refused its saved sign-in
-again, so check 16 read `src/`.
-
-| # | Check | Result | Evidence |
-|---|---|---|---|
-| 1 | Lock | PASS | `/app` with no key or a bad key: 402. The system key opens `/app`. A $15 key opens only `/app/reset` (200), and `/app`, `/app/follow-ups` and `/app/onboarding` stay at 402. |
-| 2 | Today list | PASS | Proposal 5 days ago: "First proposal follow-up". Invoice due 9 days ago: "a week overdue". New client today: welcome and intake only. |
-| 3 | Email writer | PASS | All 21 emails fill in name, project, date and sign-off, with no raw `{placeholders}`. |
-| 4 | Copy / open in email app | PASS | The clipboard and the `mailto:` link carry the same filled subject and body. |
-| 5 | Mark sent | PASS | The item clears. "Second proposal follow-up" comes up next. |
-| 6 | Weekly reset counts | PASS | 1 open invoice ($800), 1 follow-up due, 2 onboarding steps, matching the test clients. |
-| 7 | Scope and proposal replies | PASS | All 6 open and fill. |
-| 8 | Pricing maths | PASS | App: $72/h, $1,300 and $750, then $94, $1,700 and $950 at 80k. `/hourly-rate-calculator` gives $72, then $94. |
-| 9 | Data, backup, restore | PASS | Clients survive reload. The backup has 3 clients and the sign-off. Restore works. |
-| 10 | Smaller apps | PASS | The system key opens all 3 (200) with shared clients. Follow-Ups has 9 emails, Onboarding 6, and Reset shows Monday, This week and Log. |
-| 11 | Phone 375px | PASS | No sideways scroll and 0 targets under 44px on `/`, `/store`, a post, `/app`, and the new `/pt/` and `/pt/store` (#303). The homepage screenshot loads (302px wide), and the buy button starts at 771px of 812. |
-| 12 | Desktop 1280px | PASS | No sideways scroll and no JS errors, including `/pt/` and `/pt/store` (`lang=pt-BR`, one H1 each). |
-| 13 | Accessibility | PASS | One H1, no heading skips, no missing alt text, no low contrast found, and focus rings show. |
-| 14 | Speed | PASS | `/` is 83 KB over 10 requests and `/store` 38 KB over 11. DOM-ready in about 1.5 s on a simulated slow line. |
-| 15 | Links | PASS | 152 internal links from `/`, `/store`, `/blog/` and 90 posts: 0 broken (`/kids` gives 503 locally only, because it is the KIDS worker). Every link on `/pt/` and `/pt/store` resolves. Every post ends on a buy link or `/store`. |
-| 16 | Buy path | PASS (links only) | After the fix in #308, `src/` and `public/` have only the 4 links rule 5 allows (`bJebJ3…` ×131, `5kQ7sN…`, `fZubJ3…`, `3cI8wR…`), and `/pt/` uses the $49 link. Each `/buy/<id>` goes to its own link. The Stripe connector refused its sign-in, so BACKLOG 0i (the checkout still says Excel) was not re-checked. |
-| 17 | Thank-you page | PASS | Paid test session: "Your app is ready." and `/app` opens. Unknown session: "Checking your payment…", then "We can't confirm this payment yet." Missing session: "Already bought a Buzzyfly app?". |
-| 18 | Copy check | PASS | The day-1 invoice post (1ef47e6): the app's invoice reminders are on days 1, 7 and 14, which matches. The testimonial post (#302): moving a client to "Finished" brings the 30-day check-in with a referral line, which matches. `/pt/` uses the rule-4 refund wording in Portuguese and says no files to download. |
-| 19 | Rules check | PASS (fixed) | Direct push 1fea62a (14:08 UTC) added "The Complete Business Bundle is $97" with banned Payment Link `bJeeVf…` to `follow-up-email-after-no-response`. `check-live-rules` blocked it and Deploy run 650 failed, so it never went live. It's removed in #308. Otherwise: no "instant" claims, no `eVq4gB` link, no "zip", no `coachmanager@` in rendered HTML, one refund wording, and the liability section is present. |
-| 20 | Search check | PASS | 93 pages: one title, one description and one H1 each, with no duplicates. JSON-LD on 92 (not on the `/blog/` index). |
 
 ## 2026-11-02, SEO Master: $49 Digital System, full buyer walk-through
 
