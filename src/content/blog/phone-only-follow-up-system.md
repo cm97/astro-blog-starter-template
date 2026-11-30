@@ -3,7 +3,7 @@ title: "The Phone-Only Follow-Up System That Still Runs on a Slammed Week"
 seoTitle: "Phone-Only Client Follow-Up System"
 description: "Copy the email, send, log the next date from your phone so follow-ups still leave when you are not at a desk. Exact lines included."
 pubDate: "Nov 03 2026"
-updatedDate: "Nov 04 2026"
+updatedDate: "Nov 30 2026"
 heroImage: "/blog-placeholder-1.jpg"
 category: "follow-up"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -120,6 +120,28 @@ Need from you: [one item or nothing].
 
 [Your name]
 
+**Deposit landed, still quiet on day 5**
+Subject: Quick check — intake still open
+
+Hi [Name],
+
+Deposit cleared [day]. Kickoff is still [date].
+
+Intake link is open until [deadline]. Reply with the form or tell me if the hold needs to move.
+
+[Your name]
+
+**Proposal quiet after they said “thinking about it”**
+Subject: Re: [Project] — still holding [date]?
+
+Hi [Name],
+
+Still holding the [date] start from the proposal, or should I release the slot?
+
+Happy to shift the timeline if that helps.
+
+[Your name]
+
 ## Timing rules that keep replies coming from the phone
 
 - Send all follow-ups before 11am, Tuesday–Thursday only.
@@ -137,6 +159,20 @@ When Monday never happened, do this instead of opening the full list.
 3. Write the next date. Close the app.
 
 That keeps cash moving without a desk.
+
+## Tie the phone scan to the weekly reset
+
+The 8-minute scan is the follow-up half of the Monday reset. Open the same note you use for the 20-minute weekly reset. After you clear the board and name the three priorities, run the four follow-up actions before you close the window.
+
+Exact paste into the reset log:
+
+```
+Follow-up scan done: yes / no
+Names sent today: ________ ________ ________
+Next scan: Monday
+```
+
+If the reset is already late, run only the phone scan. The priorities can wait; the quiet proposal cannot.
 
 ## What still breaks when the lines only live in a desktop doc
 
