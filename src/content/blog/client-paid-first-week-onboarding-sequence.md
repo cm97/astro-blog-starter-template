@@ -3,7 +3,7 @@ title: "Client Just Paid? Run This 15-Minute Onboarding Sequence So Week One Doe
 seoTitle: "Client Just Paid? 15-Minute Onboarding Sequence"
 description: "Exact 15-minute sequence after payment so the welcome email, intake, and first deliverable date exist before Thursday erases them."
 pubDate: 2026-10-26
-updatedDate: 2026-11-23
+updatedDate: 2026-12-01
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -159,6 +159,22 @@ Day 5: Quick status: [what moved]. Next due [date]. Blocked on your side?
 Day 7: Added you to weekly check. Same day next week we confirm [deliverable] is on track.
 
 Mark each one sent in the client note the same hour. The Digital System app puts the due ones on Today so you do not hunt the note.
+
+## New failure modes that kill the first week (added Dec 2026)
+
+These are the ones that still show up after people run the 15 minutes once:
+
+1. **Welcome sent, calendar never created.** The date lives only in the email. When the client replies three days later the slot is already taken. Fix: create the calendar block in the same 15 minutes, before you close the laptop.
+
+2. **Intake deadline is "ASAP".** Vague deadlines get ignored. Fix: always name a real calendar date three business days out and put a 10-minute check on your own calendar.
+
+3. **Client pays Friday, welcome waits until Monday.** By Monday the client has already cooled. Fix: send the same day even if it is 8pm. The log and calendar still take under 15 minutes.
+
+4. **Scope ask lands before intake is back.** You answer in the moment and the original package expands without a price. Fix: park with the exact line above and do not price until Day 0 is complete.
+
+5. **Three clients pay the same week.** You do full onboarding for the first and the other two sit. Fix: Day 0 + Day 2 only for every new paid client. Full sequence moves to the Monday reset.
+
+Copy these five into the bottom of your client note template so they stay visible.
 
 ## What still breaks when this only lives in your head
 
