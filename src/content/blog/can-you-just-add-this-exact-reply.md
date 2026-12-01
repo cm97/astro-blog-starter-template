@@ -8,7 +8,7 @@ category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Onboarding, weekly reset, and the exact scope reply so the process still exists on the weeks you are slammed. One-time."
+featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Onboarding, weekly reset, scope-creep replies, and room to save your own. One-time."
 ---
 
 They already paid. The work is underway. Then the message lands: “Can you just add this one thing?”
