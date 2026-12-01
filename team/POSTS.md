@@ -307,7 +307,7 @@ Then offer a 15-minute call where they react while you scroll through it. People
 Buzzyfly keeps every client's next step and follow-up emails on one Today list. Try the free demo, no sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=unhappy-but-wont-say
 
-### follow-up-writer-free-tool | ready | facebook: professional portfolio
+### follow-up-writer-free-tool | posted 2026-12-01, id 1115192551682116_122150352933356277 | facebook: professional portfolio
 Image: none
 Sent a proposal and heard nothing? The hard part isn't the follow-up. It's knowing what to write without sounding pushy.
 
