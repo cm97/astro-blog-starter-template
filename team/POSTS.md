@@ -520,3 +520,13 @@ Image: https://buzzyfly.com/social/buzzyfly-scope-creep.jpg
 "Can you just add this?" The Buzzyfly Digital System has the replies ready: quote out-of-scope work separately with a price and new timeline, confirm any change in writing (what's added, price, new date), and offer a paid round or lock the version when revisions are used up. They fill in the client's name and project, and you send them yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=scope-creep-image
+
+### cartoon-was-it-the-price | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-was-it-the-price.mp4
+Title: Proposal quiet for a week? Don't guess the price, ask this
+Proposal sent. A week of quiet. Was it the price? The scope? The timing? So you guess, or you cut your price.
+
+The Buzzyfly Digital System puts the day-7 proposal follow-up on your Today list, already written: if something doesn't fit, like the scope, the price or the timing, tell me which part and I'll adjust it. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-was-it-the-price
+$49 once. Browser app. No subscription.
