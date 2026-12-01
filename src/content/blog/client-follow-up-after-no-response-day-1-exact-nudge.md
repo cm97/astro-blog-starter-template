@@ -3,7 +3,7 @@ title: "Client Follow-Up After No Response: Exact Day-1 Nudge You Send Today"
 seoTitle: "Client Follow-Up After No Response Day 1 Exact Nudge"
 description: "Paste-ready day-1 follow-up email and SMS for when a client or proposal goes quiet right after you send. Stops the lead from dying in your head."
 pubDate: 2026-11-25
-updatedDate: 2026-11-26
+updatedDate: 2026-12-01
 category: follow-up
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -68,6 +68,9 @@ Phone SMS version (under 160 chars):
 - On the next weekly reset, move every item older than day 3 without a reply into the day-3 or park column. The list is for cash still open, not for ghosts.
 - Write the exact start date or deadline you offered into the email before you send. Guessing it from memory creates a soft nudge that does not free the calendar.
 - Phone-only: dictate the three lines into Notes, paste, send, mark done. The calendar hold still has to exist.
+- Log the exact dollar amount or “no charge” on the same card. Missing numbers become missing cash later.
+- If three threads go quiet the same day, send day-1 to the two oldest before noon. Park the third until tomorrow morning.
+- Pre-write the day-3 line the same minute day-1 leaves so Thursday cannot invent a different version.
 
 ## Fill-in after every send
 
@@ -119,6 +122,13 @@ Both keep the original price and scope. Both free your calendar. Do not open a n
 ## What to do if day 1 is already late
 
 If more than 36 hours have passed and you never sent day 1, send the same line today anyway. Then set day 3 from this moment, not from the original send. Late is better than never. The log still records the real send time.
+
+## Extra exact lines that free the calendar the same day
+
+- When they reply with a question instead of yes/no: answer in one line, then re-paste the binary. “Yes on the start date, or should I release it?”
+- When they say “send more info”: “The proposal already has the scope and price. Reply yes to hold [date] or release it.”
+- When a partner needs to see it: “Holding [date] until [day 3]. Reply by then with yes or I release the slot.”
+- When the price is the only objection: restate the original number. Do not cut it. “Price stays [number]. Yes holds [date].”
 
 Lead follow-ups on days 1 and 6, proposal follow-ups on days 3, 7 and 14, the onboarding checklist and the 20-minute Monday reset live inside the Buzzyfly Digital System, so the follow-up still happens when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
