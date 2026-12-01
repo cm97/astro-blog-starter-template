@@ -204,7 +204,7 @@ A 20-minute Monday reset for people who run client work on their own. Check the 
 
 https://www.buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=monday-reset-image
 
-### cartoon-messy-onboarding | posted 2026-11-13, youtube id k8KLRZUdo1U (https://www.youtube.com/watch?v=k8KLRZUdo1U); instagram tried 2026-11-27, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-messy-onboarding | posted 2026-11-13, youtube id k8KLRZUdo1U (https://www.youtube.com/watch?v=k8KLRZUdo1U); instagram tried 2026-11-27 and 2026-12-01, "still processing" twice each day, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-messy-onboarding.mp4
 Title: New client said yes? Don't let onboarding get messy
 A new client said yes. Then the first week gets messy: no kickoff booked, no logins, no files, and you can't remember if the welcome email went out.
@@ -481,7 +481,7 @@ Write a late-invoice reminder. Reply to a scope-creep request. Work out your low
 Each one opens in your browser and you keep what you write.
 https://buzzyfly.com/tools/?utm_source=facebook&utm_medium=social&utm_campaign=free-tools-hub
 
-### cartoon-lead-gone-quiet | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-lead-gone-quiet | posted 2026-12-01, youtube id L3xVTxpRI4U (https://www.youtube.com/watch?v=L3xVTxpRI4U); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-lead-gone-quiet.mp4
 Title: "Let me think about it" then silence? Send this on day 6
 Great call. Then "let me think about it." Six days later, nothing.
