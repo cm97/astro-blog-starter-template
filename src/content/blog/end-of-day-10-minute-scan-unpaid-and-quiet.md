@@ -1,8 +1,9 @@
 ---
 title: "The 10-Minute End-of-Day Scan That Catches Every Unpaid Invoice and Quiet Proposal"
 seoTitle: "10-Minute End-of-Day Scan for Unpaid and Quiet"
-description: "A 10-minute end-of-day checklist that surfaces unpaid invoices and silent proposals before they die overnight."
+description: "A 10-minute end-of-day checklist that surfaces unpaid invoices and silent proposals before they die overnight. Exact paste-ready lines."
 pubDate: 2026-11-09
+updatedDate: 2026-12-01
 category: systems
 heroImage: "/blog-placeholder-1.jpg"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -49,7 +50,33 @@ Copy the finished block into tomorrow's first calendar slot labeled "scan follow
 >
 > Wanted to confirm we are still on track for [next milestone]. Anything you need from me before [date]?
 
+**Unpaid deposit after yes:**
+
+> Subject: Re: [project] deposit
+>
+> Holding [start date] until end of day tomorrow. Reply if you still want it, or I release the slot.
+
+**Intake missing after deposit:**
+
+> Subject: Quick — intake still open
+>
+> Deposit is in. Intake link stays open until [date]. Reply with the form or tell me the hold is over.
+
 Fill only the blanks. Do not add a paragraph about how busy you are. Do not attach a new file. Four minutes per send including finding the thread.
+
+## Phone-only version (under 8 minutes from your phone)
+
+1. Open the note. List the names that match the five rows.
+2. Paste the short version into email or Messages for the top two.
+3. Log the send time next to the name.
+4. Set a phone reminder for tomorrow morning: check the one action.
+5. Close the app. Done.
+
+Phone short lines:
+
+> Invoice [amount] for [item] still open. Due [date]. Reply if address wrong.
+>
+> Still holding [date] start for [project], or release the slot?
 
 ## What you do with the answers
 
@@ -69,6 +96,8 @@ If you cannot name the next date after a yes, you do not have a running client y
 5. Screenshot the scan or copy it into the same note the same hour you finish. Blank next action means the thread dies again.
 6. At the next weekly reset, add a row: "End-of-day scans completed." If you skipped, write skipped and the reason in one line.
 7. If a client replies after hours, answer in one paragraph the next morning and restate the hold date. Do not open a new scope conversation at night.
+8. For every quiet proposal past 10 days, either close it or park it with a named month before the scan ends.
+9. Keep the exact subject lines in the note so the next client does not require a rewrite.
 
 ## What still breaks when the scan only lives in your head
 
