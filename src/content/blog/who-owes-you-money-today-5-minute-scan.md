@@ -71,6 +71,6 @@ You will run it on a quiet Tuesday. You will skip it on a slammed Thursday when 
 
 The scan has to sit next to the Today screen and the weekly reset so a slammed week still surfaces the names. That is the follow-up system inside the Digital System.
 
-The Digital System ($49) is this 5-minute scan plus the email writer that fills the name and the onboarding checklist and the 20-minute Monday reset so the sends still happen on a slammed Thursday. Opens in your browser. No download. No Excel. One-time payment. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Digital System ($49) puts each overdue invoice on its Today screen with the 1-day, 1-week and 2-week reminder filled in, next to the onboarding checklist and the 20-minute Monday reset, so the sends still happen on a slammed Thursday. Opens in your browser. No download. No Excel. One-time payment. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
