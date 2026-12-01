@@ -132,6 +132,6 @@ Next action: change order / continue original / morning reply / closed
 
 You can paste it today. It works until a slammed Thursday. Then the request sits in the inbox, the original scope sentence is gone, and by Friday you have already started the extra work because saying no felt harder than doing it.
 
-The out-of-scope reply, the discount reply, the after-hours boundary and the 20-minute Monday reset live inside the Buzzyfly Digital System so the boundary still holds when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The out-of-scope reply, the discount reply and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save the after-hours boundary line above as your own email there, so the boundary still holds when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
