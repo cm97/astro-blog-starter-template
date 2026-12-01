@@ -3,7 +3,7 @@ title: "Client Says \"Can You Just Add This?\" — Send This Exact Reply"
 seoTitle: "Client Says Can You Just Add This? Exact Reply"
 description: "Paste-ready reply that protects the scope you already sold without sounding defensive or killing the relationship."
 pubDate: 2026-10-31
-updatedDate: 2026-11-12
+updatedDate: 2026-12-01
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -88,6 +88,34 @@ Attach nothing. The four lines are the document. After payment lands, update the
 8. Screenshot the original proposal or contract into the project note the day you start. Memory of what you sold is not a boundary.
 9. Log every scope ask the same hour it arrives. Blank log means the boundary dies on a slammed day.
 10. On the next weekly reset, move every closed change-order request older than 7 days out of the active list. The list is for cash still open, not for ghosts.
+
+## When they say “it’s only 10 minutes” or “just this once”
+
+Do not argue the time. Restate the binary with a concrete price and date. The 10-minute claim is the test of whether the boundary is real.
+
+Exact reply:
+
+> Understood it feels small. It still sits outside the original scope. Change order for [price] by [date], or we keep the plan as written. Which works?
+
+Log it the same way. Do not start the work.
+
+## Phone-only scope reply (under 90 seconds)
+
+When you are not at a desk. Same binary. No new app.
+
+1. Open the original thread or Notes where the log lives.
+2. Dictate or paste the SMS version. Fill the brackets. Send.
+3. Immediately set a phone reminder for 48 hours titled “[Name] scope decision or close.”
+4. Mark the log “reply sent” and close the thread. Do not refresh it.
+
+Phone log you keep at the top of Notes:
+
+```
+[Name] scope ask [time]
+Original: ________ Request: ________
+Reply sent: yes
+48h reminder: set
+```
 
 ## Fill-in after every send or reply
 
