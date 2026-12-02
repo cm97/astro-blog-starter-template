@@ -23,8 +23,8 @@ const systemDescription =
 		: system.description;
 const systemOrder = getOrderAction(system.id);
 const singles = ALL_PRODUCTS.filter((p) => p.id !== system.id);
-const guarantee = "30-day refund if files not delivered or not as listed.";
-const guaranteeShort = "30-day if files not delivered / not as listed";
+const guarantee = BUZZYFLY_CONFIG.guarantee;
+const guaranteeShort = BUZZYFLY_CONFIG.guaranteeShort;
 
 // Product structured data for the one product on sale. The price comes from
 // the product data, and there are no ratings or reviews because none exist yet.
