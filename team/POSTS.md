@@ -204,7 +204,7 @@ A 20-minute Monday reset for people who run client work on their own. Check the 
 
 https://www.buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=monday-reset-image
 
-### cartoon-messy-onboarding | posted 2026-11-13, youtube id k8KLRZUdo1U (https://www.youtube.com/watch?v=k8KLRZUdo1U); instagram tried 2026-11-27 and 2026-12-01, "still processing" twice each day, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-messy-onboarding | posted 2026-11-13, youtube id k8KLRZUdo1U (https://www.youtube.com/watch?v=k8KLRZUdo1U); blocked for instagram: 4 tries on 2026-11-27 and 12-01 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-messy-onboarding.mp4
 Title: New client said yes? Don't let onboarding get messy
 A new client said yes. Then the first week gets messy: no kickoff booked, no logins, no files, and you can't remember if the welcome email went out.
@@ -241,7 +241,7 @@ Client asks for "one small extra" that isn't in the project? You have three poli
 We made a free reply writer for that moment. Pick the situation, and it gives you a short, friendly reply you can copy. No sign-up. Nothing leaves your browser.
 https://buzzyfly.com/scope-creep-reply?utm_source=facebook&utm_medium=social&utm_campaign=scope-reply-free-tool
 
-### cartoon-chaotic-week | posted 2026-11-14, youtube id ICKQ9a4AcjY (https://www.youtube.com/watch?v=ICKQ9a4AcjY); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-chaotic-week | posted 2026-11-14, youtube id ICKQ9a4AcjY (https://www.youtube.com/watch?v=ICKQ9a4AcjY); instagram tried 2026-12-02, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-chaotic-week.mp4
 Title: Chaotic week? Try this 20-minute Monday reset
 Monday starts with everything at once. By Wednesday you've been busy all week and the one big thing still isn't started.
@@ -521,7 +521,7 @@ Image: https://buzzyfly.com/social/buzzyfly-scope-creep.jpg
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=scope-creep-image
 
-### cartoon-was-it-the-price | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-was-it-the-price | posted 2026-12-02, youtube id FzJVQMe9p5A (https://www.youtube.com/watch?v=FzJVQMe9p5A); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-was-it-the-price.mp4
 Title: Proposal quiet for a week? Don't guess the price, ask this
 Proposal sent. A week of quiet. Was it the price? The scope? The timing? So you guess, or you cut your price.
