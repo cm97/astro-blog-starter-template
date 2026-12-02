@@ -530,3 +530,29 @@ The Buzzyfly Digital System puts the day-7 proposal follow-up on your Today list
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-was-it-the-price
 $49 once. Browser app. No subscription.
+
+### deposit-before-you-draw | ready | facebook: professional portfolio
+Image: none
+Spent days on a commission and the client vanished? Never be more than one stage ahead of the money:
+
+1. 50% upfront before you start.
+2. Work-in-progress previews only, watermarked.
+3. Final full-res files after the final payment. Every time.
+
+Say it before you start: "50% now books your slot, 50% before final files. Includes 2 rounds of changes."
+
+Buzzyfly's onboarding plan puts "Confirm the deposit is paid" on day 1 for every new client, so it never gets skipped. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=deposit-before-you-draw
+
+### enquiry-to-booking | ready | facebook: professional portfolio
+Image: none
+Lots of enquiries, hardly any bookings? Three fixes:
+
+1. Reply within a few hours. People message several people at once.
+2. Give a starting price in your first reply.
+3. End with one easy question: "Would you like the first slot on [date]? I'll hold it for 48 hours."
+
+Then follow up once on day 2 and once on day 5. Quiet isn't always a no.
+
+Try the free Buzzyfly demo: it shows which follow-up is due today, with the email written. No sign-up.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=enquiry-to-booking
