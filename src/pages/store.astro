@@ -23,8 +23,8 @@ const systemDescription =
 		: system.description;
 const systemOrder = getOrderAction(system.id);
 const singles = ALL_PRODUCTS.filter((p) => p.id !== system.id);
-const guarantee = BUZZYFLY_CONFIG.guarantee;
-const guaranteeShort = BUZZYFLY_CONFIG.guaranteeShort;
+const guarantee = "30-day refund if files not delivered or not as listed.";
+const guaranteeShort = "30-day if files not delivered / not as listed";
 
 // Product structured data for the one product on sale. The price comes from
 // the product data, and there are no ratings or reviews because none exist yet.
@@ -134,10 +134,10 @@ const FAQ: { q: string; a: string; link?: { href: string; label: string } }[] = 
 			.store-shot { margin: 2em auto 0; max-width: 460px; }
 			.store-shot img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 750; border-radius: 12px; border: 1px solid rgb(var(--gray-light)); box-shadow: 0 8px 24px rgba(15, 18, 40, 0.08); }
 			@media (max-width: 720px) { .store-shot { max-width: 320px; margin-top: 1.6em; } }
-			.store-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 80px; max-width: 100%; white-space: normal; text-align: center; padding: 1.3em 3.4em; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 800; font-size: 1.8em; text-decoration: none; box-shadow: 0 6px 18px rgba(35, 55, 255, 0.35); transition: background-color 0.15s ease-in-out, transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out; }
+			.store-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 90px; max-width: 100%; white-space: normal; text-align: center; padding: 1.4em 3.6em; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 800; font-size: 2.1em; text-decoration: none; box-shadow: 0 6px 18px rgba(35, 55, 255, 0.35); transition: background-color 0.15s ease-in-out, transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out; }
 			.store-cta:hover { background: var(--accent-dark); color: #fff; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 13, 138, 0.4); }
 			.store-cta:active { transform: translateY(0); box-shadow: 0 3px 10px rgba(35, 55, 255, 0.35); }
-			@media (max-width: 720px) { .store-cta { padding: 1.1em 1.9em; font-size: 1.45em; } }
+			@media (max-width: 720px) { .store-cta { padding: 1.2em 2em; font-size: 1.6em; } }
 			.store-cta-note { max-width: 26em; margin: 0.7em auto 0; font-size: 0.85em; color: rgb(var(--gray-dark)); }
 			/* Phones: price, buy button and refund line all fit in the first screen. */
 			@media (max-width: 720px) {
@@ -146,12 +146,12 @@ const FAQ: { q: string; a: string; link?: { href: string; label: string } }[] = 
 				.store-eyebrow { margin-bottom: 0.5em; font-size: 0.7em; letter-spacing: 0.04em; }
 				.store-hero h1 { font-size: 1.6em; margin-bottom: 0.4em; }
 				.store-lede { font-size: 0.98em; margin-bottom: 1em; }
-				.store-cta { min-height: 64px; padding: 0.8em 1.2em; font-size: 1.25em; }
+				.store-cta { min-height: 70px; padding: 0.9em 1.3em; font-size: 1.35em; }
 			}
 			.store-demo { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; max-width: 100%; box-sizing: border-box; padding: 0.55em 1.4em; margin: 0 0 0.9em; border: 2px solid var(--accent); border-radius: 999px; background: #fff; color: var(--accent); font-weight: 800; text-decoration: none; text-align: center; }
 			.store-demo:hover { background: rgba(35, 55, 255, 0.06); color: var(--accent-dark); }
 			.store-demo:focus-visible, .store-cta:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 3px; }
-			@media (max-width: 720px) { .store-demo { font-size: 0.95em; padding: 0.45em 1.2em; margin-bottom: 0.6em; } .store-hero .store-cta { min-height: 56px; font-size: 1.1em; padding: 0.6em 1em; } }
+			@media (max-width: 720px) { .store-demo { font-size: 0.95em; padding: 0.45em 1.2em; margin-bottom: 0.6em; } .store-hero .store-cta { min-height: 60px; font-size: 1.2em; padding: 0.7em 1.1em; } }
 			@media (max-width: 420px) { .demo-extra { display: none; } }
 			.store-secondary { display: inline-block; margin-top: 0.9em; font-size: 0.9em; padding: 0.6em 0.4em; }
 			.trust-row { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6em; padding: 0; margin: 1.5em 0 0; }
