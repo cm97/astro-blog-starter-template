@@ -23,8 +23,8 @@ const settings = await getSettings(Astro.locals.runtime?.env);
 
 const digitalSystem = ALL_PRODUCTS.find((p) => p.id === "buzzyfly-digital-system")!;
 const order = getOrderAction(digitalSystem.id);
-const guarantee = BUZZYFLY_CONFIG.guarantee;
-const guaranteeShort = BUZZYFLY_CONFIG.guaranteeShort;
+const guarantee = "30-day refund if files not delivered or not as listed.";
+const guaranteeShort = "30-day if files not delivered / not as listed";
 
 // Organization and WebSite structured data so Google knows who runs the site.
 const brand = settings.brandName || SITE_TITLE;
@@ -61,10 +61,10 @@ const homeLd = JSON.stringify({
 		<script type="application/ld+json" set:html={homeLd} />
 		<ThemeInit />
 		<style>
-			.btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 80px; width: 100%; max-width: 100%; white-space: normal; text-align: center; padding: 0.8em 1.1em; border-radius: 999px; background: var(--accent); color: #fff !important; font-weight: 800; font-size: 1.5em; line-height: 1.25; text-decoration: none; box-sizing: border-box; box-shadow: 0 6px 18px rgba(35, 55, 255, 0.35); }
+			.btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 90px; width: 100%; max-width: 100%; white-space: normal; text-align: center; padding: 0.9em 1.2em; border-radius: 999px; background: var(--accent); color: #fff !important; font-weight: 800; font-size: 1.7em; line-height: 1.25; text-decoration: none; box-sizing: border-box; box-shadow: 0 6px 18px rgba(35, 55, 255, 0.35); }
 			.btn-primary:hover { background: var(--accent-dark); }
 			.btn-primary:focus-visible { outline: 3px solid rgb(var(--black)); outline-offset: 3px; }
-			:global(.sp-hero__cta) { min-height: 72px !important; font-size: 1.45em !important; padding: 0.7em 1.4em !important; font-weight: 800 !important; box-shadow: 0 8px 22px rgba(35, 55, 255, 0.4) !important; }
+			:global(.sp-hero__cta) { min-height: 80px !important; font-size: 1.65em !important; padding: 0.8em 1.6em !important; font-weight: 800 !important; box-shadow: 0 8px 22px rgba(35, 55, 255, 0.4) !important; }
 			.pain { padding: 2.5em 0 2.5em; border-bottom: 1px solid rgb(var(--gray-light)); }
 			.pain h2 { font-size: 1.4em; color: rgb(var(--gray)); font-weight: 400; margin: 0 0 1.5em; text-align: center; }
 			.pain__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75em; max-width: 820px; margin: 0 auto; }
