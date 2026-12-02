@@ -324,7 +324,7 @@ The Buzzyfly Digital System puts the overdue invoice on your Today list at 1 day
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-late-invoice
 $49 once. Browser app. No subscription.
 
-### interested-but-not-yet | ready | facebook: professional portfolio
+### interested-but-not-yet | posted 2026-12-02, id 1115192551682116_122150604135356277 | facebook: professional portfolio
 Image: none
 A prospect said "sounds interesting" and then nothing? Follow up on a schedule, not on a feeling:
 
@@ -332,7 +332,7 @@ Day 3: "Any questions I can answer about [project]?"
 Day 7: one useful thing about their situation, in two lines.
 Day 14: "Shall I close this off for now? Happy to pick it up whenever suits you."
 
-The day-14 note gets the most replies, because it's the easiest one to answer.
+The day-14 note is the easiest one for them to answer.
 
 Buzzyfly shows which proposal follow-up is due today, with the email already written for that client. You copy it and send it yourself. $49 once, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=interested-but-not-yet
