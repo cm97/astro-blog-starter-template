@@ -2,29 +2,26 @@
 
 Kept by the Media associate. Ready to use; nothing here has been sent, posted or uploaded.
 
-## YouTube channel: week of 2026-11-25
+## YouTube channel: week of 2026-12-02
 
 Channel: Fund Monetization (@fundmonetization).
 
-17 team videos are already Shorts (see `team/POSTS.md` for IDs). New since
-11-18: retainer CkbLBt3KI1c, scope-creep 9boyV4fUq8U, check-in FJNoDefCKxM,
-kickoff fds9Eir5JgM, proposal-send qzT5BM5AEvc. Don't upload these again.
+19 team videos are already Shorts (IDs in `team/POSTS.md`). New since 11-25:
+30-day check-in ffPxoWJ7JaY (went up 11-27 after two 429s) and lead-gone-quiet
+L3xVTxpRI4U (12-01). Don't upload these again.
 
 ### Upload this week: 1 Short
-`public/social/video/cartoon-30-day-checkin.mp4` is the only team video not on
-YouTube. The video poster tried on 11-24 and Zapier returned "429 Too Many
-Requests" twice, so nothing went up (it checked the uploads list after each).
-It stays `ready` in POSTS.md, so the next video-poster run retries. **If the
-owner uploads it by hand instead, mark it `posted` in POSTS.md the same day**
-so it doesn't go up twice.
+`public/social/video/cartoon-was-it-the-price.mp4` is the only team video
+not on YouTube. It's `ready` in POSTS.md, so the video poster uploads it. If
+the owner uploads it by hand, mark it `posted` in POSTS.md the same day.
 
-- **Title (46):** Project done? Don't forget the 30-day check-in
-- **Description:** Project delivered, on to the next one. A month later you never asked how it went, and now it feels too late. The Buzzyfly Digital System puts a 30-day check-in on your Today list for every finished project, with the email already written: the client's name and project filled in. You copy it and send it from your own inbox. Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=cartoon-30-day-checkin. Full app, $49 once, no subscription: https://www.buzzyfly.com/store
-- **Tags:** client check-in, freelance follow up, repeat clients, freelancer tips, client relationships
-- **Pinned comment:** Do you check in with clients after a project ends, or only when you need work? See the 30-day check-in in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
+- **Title (58):** Proposal quiet for a week? Don't guess the price, ask this
+- **Description:** Proposal sent. A week of quiet. Was it the price? The scope? The timing? So you guess, or you cut your price. The Buzzyfly Digital System puts the day-7 proposal follow-up on your Today list, already written: if something doesn't fit, like the scope, the price or the timing, tell me which part and I'll adjust it. You copy it and send it from your own inbox. Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=cartoon-was-it-the-price. Full app, $49 once, no subscription: https://www.buzzyfly.com/store
+- **Tags:** proposal follow up, freelance pricing, client went quiet, freelancer tips, small business
+- **Pinned comment:** When a proposal goes quiet, do you ask what didn't fit, or drop your price? See the day-7 follow-up in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
 
 ### Still open from 11-18: owner, 15 minutes in YouTube Studio
-1. On each Short (17 now, 18 once the check-in video is up), **pin this comment**:
+1. On each Short (19 now, 20 once this week's is up), **pin this comment**:
 
    > Want to see it with real sample clients first? Free demo, no sign-up, nothing saved: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
    > If it fits, it's $49 once at https://www.buzzyfly.com/store. No subscription. 30-day refund if you can't access the app or it isn't as described.
@@ -42,16 +39,93 @@ so it doesn't go up twice.
    (it was `/store` in the 11-04 plan; switch to `/demo` per ADVICE.md).
 
 ### Decision for the owner: channel name (open since 11-04)
-All 17 Shorts on "Fund Monetization" are Buzzyfly videos, but the name reads like
+All 19 Shorts on "Fund Monetization" are Buzzyfly videos, but the name reads like
 a finance channel and doesn't say Buzzyfly.
 **Suggestion:** rename to **Buzzyfly** (handle like @buzzyflyapp if free).
 YouTube keeps the videos and subscribers when you rename. Handle changes are
 limited, so change it only once. Owner's call.
 
-## Pitches: ready to send, week of 2026-11-25
+## Pitches: ready to send, week of 2026-12-02
 
 Both are free to pitch. Send from support@buzzyfly.com (or your own address),
 never from a bot. Each email links the free demo, not the store.
+
+### P9. IPSE (the UK Self-Employed Association)
+- **Why it fits:** IPSE is a UK not-for-profit membership association for
+  freelancers, contractors and sole traders. It publishes articles for the
+  self-employed at https://www.ipse.co.uk/articles. Chasing late payment and
+  keeping work coming in are core problems for its members.
+- **Angle (a story, not an ad):** "Year-end admin in one hour: who owes you,
+  who's gone quiet, who to thank." A December checklist for the self-employed,
+  with the exact wording for a late-payment reminder and a "closing the loop"
+  note. Timely and practical.
+- **Where to find the contact:** https://www.ipse.co.uk/contact-us (ask for
+  the content or press team). Read a few pieces on /articles first so the
+  pitch matches their style. IPSE is a membership body, so they may prefer
+  member or partner content. If they reply with a paid partnership offer, that
+  needs the owner's yes.
+- **Email (under 150 words):**
+
+  Subject: Article idea for IPSE: one-hour year-end admin for the self-employed
+
+  Hi,
+
+  December is when unpaid invoices and quiet clients get forgotten until
+  January. I'd like to offer IPSE a short, practical piece: "Year-end admin in
+  one hour".
+
+  It covers three lists. Who owes you money, with a polite reminder written
+  word for word. Who went quiet after a proposal, with a short note that
+  closes the loop. And which past clients to thank before the break. Each step
+  has copy-and-paste wording, so readers can do it in one sitting.
+
+  No product pitch in the body. I run Buzzyfly, a small browser app for client
+  follow-ups (free demo at buzzyfly.com/demo), and I'm happy to follow your
+  contributor rules.
+
+  Would that be useful for your members?
+
+  Thanks,
+  [Owner name]
+
+### P10. Being Boss (podcast, host Emily Thompson)
+- **Why it fits:** Being Boss is a podcast and community "for creative
+  entrepreneurs, freelancers, & side-hustlers" about mindset, habits, routines
+  and boundaries. A daily follow-up routine and scope boundaries fit those
+  themes directly.
+- **Angle (a story, not an ad):** "Boundaries you can send." Scope creep and
+  late payers are boundary problems. The fix is having the words ready before
+  you need them: the scope-change reply, the late-invoice nudge, and the
+  "closing the loop" email.
+- **Where to find the contact:** https://beingboss.club (see /press and the
+  site's contact route). Their article "How to Be a Great Podcast Guest" is at
+  /articles/great-podcast-guest. Read it before pitching. Don't quote any
+  download or audience numbers.
+- **Email (under 150 words):**
+
+  Subject: Episode idea: boundaries you can actually send
+
+  Hi Emily,
+
+  Being Boss talks a lot about boundaries. Here's a practical angle: most
+  boundary problems for freelancers show up in their inbox. "Can you just add
+  one more thing?" An invoice two weeks late. A client who went quiet after
+  the proposal.
+
+  The boundary holds when the words are ready before you need them. I'd love
+  to share three short emails, word for word: the scope-change reply, the
+  late-invoice nudge, and the polite note that closes the loop. Listeners
+  could use them the same day.
+
+  I built a small browser app around this routine (Buzzyfly, free demo at
+  buzzyfly.com/demo), but the conversation doesn't need to be about it.
+
+  Would that fit the show?
+
+  Thanks,
+  [Owner name]
+
+## Earlier pitches (still ready, not sent)
 
 ### P7. Creative Boom (opinion piece)
 - **Why it fits:** Creative Boom is an independent online magazine for the
@@ -127,8 +201,6 @@ never from a bot. Each email links the free demo, not the store.
 
   Thanks,
   [Owner name]
-
-## Earlier pitches (still ready, not sent)
 
 ### P5. Doing It For The Kids (DIFTK), run by Frankie Tortora
 - **Why it fits:** A community and podcast for freelance parents "trying to make
@@ -369,8 +441,10 @@ never from a bot. Each email links the free demo, not the store.
 | P6 | 2026-11-18 | Leapers (Matthew Knight) | Article / Substack | Taking the dread out of chasing money | No | Not sent |
 | P7 | 2026-11-25 | Creative Boom | Opinion piece | Following up isn't pushy | No (sponsored coverage exists, not pitched) | Not sent |
 | P8 | 2026-11-25 | The Small Business Radio Show (Barry Moltz) | Radio show / podcast | The follow-up gap | No | Not sent |
+| P9 | 2026-12-02 | IPSE (UK Self-Employed Association) | Article | Year-end admin in one hour | No (may offer partnerships, not pitched) | Not sent |
+| P10 | 2026-12-02 | Being Boss (Emily Thompson) | Podcast | Boundaries you can send | No | Not sent |
 
-Checked and dropped on 2026-11-25: Freelance Heroes. Its domain
+Checked and dropped: Freelance Heroes (2026-11-25), and Copyhackers (2026-12-02, its "write for us" page now redirects to the home page, so there is no submission route). The Freelance Heroes domain
 (freelance-heroes.com) now serves an unrelated gambling site, so don't link to it.
 
 Owner: when you send one, change its status here (or tell the next run) with the date.
