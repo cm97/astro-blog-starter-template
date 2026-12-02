@@ -2,7 +2,7 @@
 title: 'The 7-Day Sprint to Land Your First Paying Client'
 description: 'No audience required. A day-by-day sprint to get one paying client, then run the same-day start line so week one does not die in your head.'
 pubDate: '2026-09-01'
-updatedDate: 'Nov 10 2026'
+updatedDate: 'Dec 02 2026'
 category: 'sales'
 heroImage: '/blog-placeholder-2.jpg'
 featuredProductTitle: 'Buzzyfly Digital System'
@@ -240,6 +240,19 @@ Set the next reminder before you close the app.
 - When they say “send me more info”: “The audit is the info. Three fixes, you keep the notes. Reply with a time or I close this Friday.”
 - When they go quiet after the audit: “Still useful, or should I close the notes?”
 - When they ask for a discount: “Scope and start date stay the same. Price is [number]. Reply yes and the welcome goes out today.”
+
+## Phone recovery when the first yes never arrives (8 minutes)
+
+Open notes. Scroll the 20 names. Cross out the quiet ones after the bump. Add five new names that show the same broken thing. Send the Day-3 message to those five. Set a reminder for tomorrow’s bump. Close the app. The offer stays the same. The list grows. No new funnel.
+
+Log it:
+
+```
+Phone recovery: ________
+New names: ________
+Messages sent: ________
+Next bump: ________
+```
 
 ## What still breaks if you only do the sprint
 
