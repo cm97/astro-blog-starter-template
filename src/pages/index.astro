@@ -23,8 +23,8 @@ const settings = await getSettings(Astro.locals.runtime?.env);
 
 const digitalSystem = ALL_PRODUCTS.find((p) => p.id === "buzzyfly-digital-system")!;
 const order = getOrderAction(digitalSystem.id);
-const guarantee = "30-day refund if files not delivered or not as listed.";
-const guaranteeShort = "30-day if files not delivered / not as listed";
+const guarantee = BUZZYFLY_CONFIG.guarantee;
+const guaranteeShort = BUZZYFLY_CONFIG.guaranteeShort;
 
 // Organization and WebSite structured data so Google knows who runs the site.
 const brand = settings.brandName || SITE_TITLE;
