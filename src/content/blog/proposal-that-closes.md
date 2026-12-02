@@ -122,7 +122,7 @@ Do this inside the same 20-minute Monday reset, not as a separate task.
 - A yes has nowhere to land, so onboarding starts from memory the morning they pay.
 - Three proposals go out and only the first gets a follow-up. The others die in the inbox.
 
-The page above is the proposal. The follow-ups are the same set used for a quiet lead after a quote. The Digital System keeps that set next to the onboarding checklist and the weekly reset, so a yes on Friday still has a welcome email on Monday.
+The page above is the proposal. The Digital System has its own proposal follow-ups on days 3, 7 and 14, filled in with the client's name and project, next to the 10-step onboarding plan and the 20-minute weekly reset. When a client says yes, the welcome email is already written. You copy it and send it yourself.
 
 One-time. $49. Opens in your browser after purchase. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 

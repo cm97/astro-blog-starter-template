@@ -105,6 +105,6 @@ You will remember it on a calm Wednesday. You will forget it on a slammed Thursd
 
 The words have to sit next to the weekly reset and the onboarding checklist so a slammed week still has the sequence. The Digital System keeps those pieces together.
 
-The Digital System ($49) does the "who is due" part of this scan for you: its Today list shows the overdue invoices and quiet proposals with the email ready, next to the 10-step onboarding plan and the 20-minute weekly reset, so the sends still happen on a slammed Thursday. Opens in your browser. No download. No Excel. One-time payment. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Digital System ($49) does the "who is due" part of this scan for you: its Today list shows the overdue invoices and quiet proposals with the email ready, next to the 10-step onboarding plan and the 20-minute weekly reset, so the list is waiting for you on a slammed Thursday. You still send each email yourself. Opens in your browser. No download. No Excel. One-time payment. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
