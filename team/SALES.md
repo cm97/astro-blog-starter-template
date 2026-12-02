@@ -46,7 +46,12 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | new-client-onboarding-image | Facebook: professional portfolio (#353) | 2026-11-26 | ? | ? | ? |
 | **First Stripe orders (Developer, LOG 2026-11-26)** | source unknown (no client_reference_id) | 2026-11-25 | 2 /thank-you returns | 1 (/store) | **2: $49 Digital System + $15 Weekly Reset. Unconfirmed: may be the owner's own tests. Owner to check in Stripe** |
 | quote-follow-up-schedule, waiting-on-client-clause | Facebook queue (POSTS.md, added 2026-11-27) | not posted yet | - | - | - |
-| Community replies R1 to R55 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| after-project-30-day, unhappy-but-wont-say | Facebook: professional portfolio | 2026-11-27, 2026-11-28 | ? | ? | ? |
+| follow-up-writer-free-tool | Facebook: professional portfolio (#373) | 2026-12-01 | ? | ? | ? |
+| cartoon-30-day-checkin, cartoon-lead-gone-quiet | YouTube Shorts | 2026-11-27, 2026-12-01 | ? | ? | ? |
+| Orders since 11-25 (Developer, LOG 11-27 to 12-01) | - | 11-26..12-01 | ? | ? | 0 new; the two 11-25 orders are still unconfirmed (owner tests or real?) |
+| deposit-before-you-draw, enquiry-to-booking | Facebook queue (POSTS.md, added 2026-12-02) | not posted yet | - | - | - |
+| Community replies R1 to R59 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-11-10) | YouTube Shorts, Instagram Reels, Facebook video | 2026-11-03 to 11-10 | site views 11-03..11-10: youtube 27, facebook 6, google 23, direct 61, other 9. YouTube views: proposal 3, invoice 0, scope 18, onboarding 4, pricing 7. Instagram insights: not available (permission) | 1 (direct) | 0 |
@@ -119,6 +124,10 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L53 | ~2026-11-26 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y5elkp/how_do_you_handle_clients_disputing_refusing/) | "How do you handle clients disputing / refusing payment? ... First year in business but 8 years as a freelancer prior (Filmmaker...)" | hot | R53 | draft, owner posts |
 | L54 | ~2026-11-21 (past week) | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1y18z7y/how_do_i_find_a_lawyer_for_a_client_that_wont_pay/) | "How do i find a lawyer for a client that won't pay me? ... contract work with a pretty big beauty company at the end of July. To date, they have not paid a single invoice" | hot | R54 | draft, owner posts |
 | L55 | ~2026-11-22 (past week) | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1y25vlw/starting_a_freelance_business_what_tools_do_you/) (also posted in [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y25twi/starting_a_freelance_business_what_tools_do_you/)) | "Starting a freelance business, what tools do you actually use to manage ... a couple of ongoing retainer clients and one-off projects" | hot | R55 | draft, owner posts |
+| L56 | ~2026-12-01 (past week) | [r/artbusiness](https://www.reddit.com/r/artbusiness/comments/1y9w32v/clients_how_do_you_protect_yourself_from_clients/) | "How do you protect yourself from clients who don't pay? ... I'm a freelance 2D artist ... spending days working on a commission just to..." | hot | R56 | draft, owner posts |
+| L57 | ~2026-12-02 (past week) | [r/artbusiness](https://www.reddit.com/r/artbusiness/comments/1ya7daa/clients_is_it_normal_to_get_a_lot_of_commission/) | "Is it normal to get a lot of commission enquiries but never ..." (title cut off in search) | warm | R57 | draft, owner posts |
+| L58 | ~2026-12-01 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y96p2m/whats_helped_you_get_customers_to_pay_their/) | "What's helped you get customers to pay their invoices faster? ... somehow still end up chasing payment 60 days later" | hot | R58 | draft, owner posts |
+| L59 | ~2026-11-18 (2 weeks) | [r/canadasmallbusiness](https://www.reddit.com/r/canadasmallbusiness/comments/1y02xoc/i_run_a_small_business_with_my_father_and_im_so/) | "I run a small business with my father and I'm so tired of it ... follow up with them or try to collect payment" | warm | R59 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -525,6 +534,44 @@ Only if the sub allows tool mentions, add with disclosure: "Disclosure, I make a
 
 Best two to post first this round: **R55** (someone choosing tools right now, so a disclosed mention fits if allowed) and **R51** (a two-person service business, exactly the buyer).
 
+### Draft replies, round 11 (team A, role 4, 2026-12-02)
+
+Found 2026-12-02 by web search limited to the past week (the 11-30 run was delivered 2 days
+late and is folded in). Redirect links were resolved to the real post URLs. Same limits: titles
+and snippets only, the owner checks each thread and the sub's rules first. No links on Reddit.
+Skipped: an r/logodesign post that shares a script rather than asking for help.
+
+**R56 (L56, freelance artist protecting against clients who don't pay).**
+The fix is to never be more than one stage ahead of the money:
+1. 50% upfront before you sketch anything. For new clients, consider 100% upfront on small pieces.
+2. Show work in progress as low-res or watermarked previews only.
+3. The final full-res files go after the final payment, every time, no exceptions for "nice" clients.
+4. Put it in writing before you start, even in a DM: "50% now to book your slot, 50% before final files. Includes 2 rounds of changes."
+If someone pushes back on a deposit, that's useful information before you've spent days on it.
+
+**R57 (L57, lots of commission enquiries but none convert).**
+Usually it's one of three things, and they're all fixable:
+- Reply speed. Answer within a few hours, because people message several artists at once.
+- No price early. Put a starting price in your first reply ("Full-body pieces start at $X. Here's what changes the price"). People who vanish after hearing the price weren't going to book anyway, and you find out faster.
+- No next step. End with one easy question: "Would you like the first slot on [date]? I'll hold it for 48 hours."
+Then follow up once on day 2 and once on day 5: "Still keen on the piece? Happy to hold your slot until Friday." Quiet enquiries aren't always a no.
+
+**R58 (L58, getting customers to pay invoices faster).**
+The things that reliably shorten it:
+- Invoice the same day you deliver, with a "Pay now" card link in the email, not just a PDF.
+- Shorter terms: 7 or 14 days instead of 30. Most people pay near the due date, whatever it is.
+- Reminders on a schedule: 3 days before due, on the due date, 7 days after, then a phone call.
+- For repeat customers who are always late, take a deposit or move them to payment on delivery.
+- Check whether they need a PO number or a vendor form. Big customers often sit on invoices missing one.
+
+**R59 (L59, running a small business with a parent, tired of chasing payment and follow-ups).**
+That sounds exhausting, especially when the chasing falls on you. Two things that take the emotion out of it:
+1. Split the roles. One person owns "money and follow-ups" for an hour every Monday and Thursday, and the other doesn't touch it. Doing it at a fixed time beats chasing whenever you remember.
+2. Write the messages once. A polite reminder for 1 day late, a firmer one for 1 week, and a "we'll pause work" note for 2 weeks. Then chasing is copy, paste, send, not a fresh argument every time.
+And for new jobs, take a deposit. The customers who pay late are usually the ones who never paid anything upfront.
+
+Best two to post first this round: **R56** (clear question, and the answer protects them on the very next commission) and **R58** (small business owners chasing payment, exactly the buyer).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -572,6 +619,8 @@ No cold notes drafted.
 sellers are reaching these threads too. Answer fast and helpfully, or not at all.
 
 **2026-11-27:** 0 businesses added. Questions answered above. No cold notes drafted.
+
+**2026-12-02:** 0 businesses added. Questions answered above. No cold notes drafted.
 
 ## Partners
 
@@ -874,6 +923,13 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Clients dispute payment." FAQ: written sign-off at each stage, plus "list what wasn't delivered".
 - "A big company hasn't paid since July." Post idea: ask whether you're set up as a vendor in their AP system.
 - "What tools should a new freelancer use?" The strongest buyer moment this week. A disclosed, rule-compliant mention with the free demo fits here.
+
+### Added 2026-12-02 (from L56 to L59)
+- "How do I protect myself from clients who don't pay?" Post idea: deposit-before-you-draw (POSTS.md).
+- "Lots of enquiries, no bookings." Post idea: enquiry-to-booking (POSTS.md): reply fast, price early, one next step, follow up on day 2 and 5.
+- "What gets invoices paid faster?" Already covered well in the queue. New angle: check whether a big customer needs a PO number.
+- "I'm tired of chasing payment with family in the business." FAQ angle: a fixed time slot for chasing plus pre-written messages takes the emotion out. That's what the app's reminders are for.
+- New buyer segment worth a post series: artists and illustrators on commission (r/artbusiness). The same follow-up and deposit problems, in their own words.
 
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
