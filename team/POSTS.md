@@ -241,7 +241,7 @@ Client asks for "one small extra" that isn't in the project? You have three poli
 We made a free reply writer for that moment. Pick the situation, and it gives you a short, friendly reply you can copy. No sign-up. Nothing leaves your browser.
 https://buzzyfly.com/scope-creep-reply?utm_source=facebook&utm_medium=social&utm_campaign=scope-reply-free-tool
 
-### cartoon-chaotic-week | posted 2026-11-14, youtube id ICKQ9a4AcjY (https://www.youtube.com/watch?v=ICKQ9a4AcjY); instagram tried 2026-12-02, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-chaotic-week | posted 2026-11-14, youtube id ICKQ9a4AcjY (https://www.youtube.com/watch?v=ICKQ9a4AcjY); blocked for instagram: 4 tries on 2026-12-02 and 12-03 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-chaotic-week.mp4
 Title: Chaotic week? Try this 20-minute Monday reset
 Monday starts with everything at once. By Wednesday you've been busy all week and the one big thing still isn't started.
@@ -557,7 +557,7 @@ Then follow up once on day 2 and once on day 5. Quiet isn't always a no.
 Try the free Buzzyfly demo: it shows which follow-up is due today, with the email written. No sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=enquiry-to-booking
 
-### cartoon-scattered-feedback | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-scattered-feedback | posted 2026-12-03, youtube id X7WO8S10u3w (https://www.youtube.com/watch?v=X7WO8S10u3w); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-scattered-feedback.mp4
 Title: Client feedback in six places? Ask for one list, by one date
 First draft sent. "Just a few notes…" Then the notes arrive in six places: a text, an email, a comment, a voice note.
