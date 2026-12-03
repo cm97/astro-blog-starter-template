@@ -47,10 +47,9 @@ Format: number. goal | why | Owner: unclaimed (or agent, date) | Status
 13. Quality: the 4 static free-tool pages in public/tools/ had tap targets under 44px (CLAUDE.md design rule 4) | builders-b sweep 2026-11-27 of /, /store, /demo, /tools, 3 tool pages, the 3 Astro tools and /es, /pt: logo link 24px, inputs 40px, buttons 32-42px ("Copy", "Start", "Write it with AI") on /tools/index.html, follow-up-writer, client-onboarding and weekly-reset; every other page passed | Owner: builders-b, 2026-11-27 | Done: one CSS rule per page (logo, buttons, text inputs min-height 44px); same layout. The /demo note's "What's included" is an inline text link (exempt). Owner note: the new homepage weather widget fetches api.open-meteo.com on every page load (Open-Meteo's free API is for non-commercial use; check their terms)
 14. /demo: offer the $49 right after the visitor's first real action | ADVICE 2026-11-16: all 4 buy clicks 11-09..11-16 came from /demo; its only buy button sat in the top bar, out of view once someone scrolled to write or copy an email | Owner: builders-b, 2026-12-01 | Done: on /demo only, the first "Copy email", "Mark sent" or "Mark as sent" shows one callout ("That's the loop: see who's due, copy the email, send it, mark it done. The full app does this with your own clients.") with the same checkout link as the demo bar (href copied from it, so the traffic-source tag stays); inline under the email buttons after a copy (no re-render, edits kept), top of Today after marking sent; counted as a buy_click. Paid /app unchanged (no data-demo). Watch /demo buy clicks next week
 
-## SEO plan (SEO Master, 2026-11-02, rechecked weekly, last 2026-11-26)
+## SEO plan (SEO Master, 2026-11-02, rechecked weekly, last 2026-12-03)
 
-**2026-11-26: topics 1 and 3 are written by SEO Master (`how-to-ask-a-client-for-a-testimonial`, `how-to-say-no-to-a-client-politely`). Topics 2, 4 and 5 still have no post, and no other post
-covers them. Marketer, write these before any new topic.** Posts can now end on
+**2026-12-03: topics 1, 3 and 5 are written by SEO Master (`how-to-ask-a-client-for-a-testimonial`, `how-to-say-no-to-a-client-politely`, `freelance-client-tracker-what-to-track`). Topic 4 is dropped: `weekly-status-email-that-keeps-clients`, `retention-day-14-day-30-exact-check-ins` and `deposit-landed-client-quiet-5-day-check-in` already cover it, and a fourth post would compete with them. Topic 2 (contract checklist) is next and still has no post.** Posts can now end on
 the matching smaller app as well as the $49 system (CLAUDE.md rule 5).
 
 Five posts for the Marketer, picked for buyer intent and because no post on the
@@ -74,3 +73,13 @@ problems the Digital System solves. Keep each title under 60 characters (or add
 5. **"Freelance client tracker: what to track each week"**:
    target "freelance client tracker". Link to `monday-scan-open-proposals-deposits-quiet-clients`
    and `weekly-reset`, then pitch the Digital System's Today dashboard.
+
+### Next 5 topics (SEO Master, 2026-12-03)
+
+Checked against the blog folder: none has a post yet. Same rules as above (title under 60, description under 160, 2 related links, end on /store, CLAUDE.md rule 4 refund line, no outcome promises).
+
+1. **"Freelance contract checklist: 8 lines to include"** (carried over, topic 2): target "freelance contract checklist". Link `scope-creep-script` and `get-paid-before-you-start-deposit-script`. Not legal advice; say so.
+2. **"Freelance proposal template: what to put on one page"**: target "freelance proposal template". Link `monday-scan-for-quiet-proposals` and `proposal-follow-up-cadence-freelancers`; pitch the proposal follow-ups (days 3, 7, 14).
+3. **"How much deposit should a freelancer ask for?"**: target "freelance deposit percentage". Link `get-paid-before-you-start-deposit-script` and `deposit-landed-client-quiet-5-day-check-in`.
+4. **"Client keeps changing their mind: the exact reply"**: target "client keeps changing their mind". Link `revisions-used-up-exact-reply` and `can-you-just-add-this-exact-reply`; pitch the change-order reply.
+5. **"How to quote a freelance project when you're not sure"**: target "how to quote a freelance project". Link `pricing-your-time-without-guessing` and the free rate tool; end on /store.
