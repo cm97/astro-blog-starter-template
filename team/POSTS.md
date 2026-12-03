@@ -556,3 +556,13 @@ Then follow up once on day 2 and once on day 5. Quiet isn't always a no.
 
 Try the free Buzzyfly demo: it shows which follow-up is due today, with the email written. No sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=enquiry-to-booking
+
+### cartoon-scattered-feedback | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-scattered-feedback.mp4
+Title: Client feedback in six places? Ask for one list, by one date
+First draft sent. "Just a few notes…" Then the notes arrive in six places: a text, an email, a comment, a voice note.
+
+The Buzzyfly Digital System's onboarding plan has a day-10 step to deliver the first piece and ask for feedback, with the email already written: one list of changes, in one reply, by one date. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-scattered-feedback
+$49 once. Browser app. No subscription.
