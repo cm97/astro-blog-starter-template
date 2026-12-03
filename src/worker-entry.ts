@@ -165,8 +165,9 @@ async function followUpRecentBuyers(db: D1Database, env: Env): Promise<void> {
 			{ to: order.customer_email, itemId: order.item_id, orderId: order.order_id },
 			env,
 		);
-		if (result.sent) console.log(`Buzzyfly follow-up: order ${order.order_id} -> sent to ${order.customer_email}`);
-		else console.error(`Buzzyfly follow-up: order ${order.order_id} to ${order.customer_email} failed: ${result.reason}`);
+		// Log the order id only: buyer email addresses don't belong in Worker logs.
+		if (result.sent) console.log(`Buzzyfly follow-up: order ${order.order_id} -> sent`);
+		else console.error(`Buzzyfly follow-up: order ${order.order_id} failed: ${result.reason}`);
 		results.push({ order, sent: result.sent });
 	}
 

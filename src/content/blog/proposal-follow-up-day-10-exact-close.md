@@ -5,7 +5,7 @@ category: systems
 pubDate: Dec 03 2026
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
-featuredProductDescription: Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed.
+featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email, plus a 10-step onboarding plan and a 20-minute Monday reset. One-time."
 ---
 
 A proposal you sent ten days ago is still quiet. You open the thread, re-read your last message, and still do not know what to type. So you leave it. Another week passes. The lead cools. You start the next proposal from memory instead of a system.
