@@ -59,11 +59,11 @@ export default defineConfig({
 			// either, and they're our best search bait.
 			customPages: [
 				...EXPLAINER_VIDEOS.map((v) => `https://buzzyfly.com/videos/${v.slug}/`),
-				"https://buzzyfly.com/tools/client-onboarding.html",
-				"https://buzzyfly.com/tools/follow-up-writer.html",
-				"https://buzzyfly.com/tools/weekly-reset.html",
+				"https://buzzyfly.com/tools/client-onboarding",
+				"https://buzzyfly.com/tools/follow-up-writer",
+				"https://buzzyfly.com/tools/weekly-reset",
 			],
-			filter: (page) => !/^https:\/\/buzzyfly\.com\/(admin|agent|app|demo|success|thank-you|unsubscribe)(\/|$)/.test(page),
+			filter: (page) => !/^https:\/\/buzzyfly\.com\/(admin|agent|app|demo|products|success|thank-you|unsubscribe)(\/|$)/.test(page),
 		}),
 	],
 	devToolbar: { enabled: false },

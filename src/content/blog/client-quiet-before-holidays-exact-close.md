@@ -122,6 +122,6 @@ Next action: day 5 nudge / onboarding opened / closed / parked for January
 
 You can paste it today. It works until a slammed Thursday with delivery on fire. Then the quiet file sits, the start date stays blocked, and by the last week of December you have already started work for someone else because the silence felt safer than sending the close.
 
-The day-3, day-7, day-14 proposal follow-ups, the Friday close, and the 20-minute Monday reset live inside the Buzzyfly Digital System so the quiet proposal still gets the next message when delivery is on fire and the holidays are coming. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Buzzyfly Digital System has the day-3, day-7 and day-14 proposal follow-ups and the 20-minute Monday reset in one place, so the next message is ready to copy when delivery is on fire and the holidays are coming. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)

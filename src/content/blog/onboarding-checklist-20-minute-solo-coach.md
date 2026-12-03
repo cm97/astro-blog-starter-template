@@ -149,7 +149,7 @@ Exact Friday close line you paste under the welcome:
 
 The welcome gets delayed until Thursday. The intake is reinvented. The kickoff slides. The client goes quiet because nothing arrived in the first hour after payment. The day-7 check never gets scheduled, so week two starts with you wondering if they are still there.
 
-The same checklist, next to the weekly reset and the follow-up lines, is inside the Buzzyfly Digital System so a slammed day still has the list to open. One-time $49. Opens in your browser. No download. No Excel. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Buzzyfly Digital System has its own 10-step onboarding plan (welcome and intake on day 0 through first delivery on day 10), next to the weekly reset and the follow-up emails, so a slammed day still has a list to open. One-time $49. Opens in your browser. No download. No Excel. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
 
