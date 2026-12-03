@@ -3,11 +3,11 @@ title: "Client Onboarding Checklist You Can Finish in 20 Minutes"
 seoTitle: "20-Minute Client Onboarding Checklist for Solo Coaches"
 description: "Exact 20-minute onboarding sequence after a client pays: welcome, intake, kickoff, and day-7 hold so week two does not go quiet."
 pubDate: 2026-11-02
-updatedDate: 2026-11-25
+updatedDate: 2026-12-03
 category: onboarding
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
-featuredProductDescription: Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed.
+featuredProductDescription: Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed. One-time. Opens in your browser.
 featuredProductUrl: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
 ---
 
@@ -152,3 +152,16 @@ The welcome gets delayed until Thursday. The intake is reinvented. The kickoff s
 The same checklist, next to the weekly reset and the follow-up lines, is inside the Buzzyfly Digital System so a slammed day still has the list to open. One-time $49. Opens in your browser. No download. No Excel. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
+
+## Extra phone-ready cash locks for the first hour
+
+- After the welcome leaves, immediately paste this into the same thread: "Intake link is above. Deadline is [date]. Kickoff is already on the calendar." One extra line keeps everything in one place.
+- If they reply "can we start Monday instead?" answer in one line: "Kickoff can move to Monday. Intake deadline stays Wednesday. Day-7 stays on the calendar." Do not open a new negotiation.
+- Write the exact dollar amount on the private note before you close the phone. "$49 paid in full on [date]" or whatever the number is. Missing numbers become missing invoices later.
+- Set the phone reminder for the day-7 email the same minute you book the hold. Title it "[Client] day-7 — send the one-liner". The body already has the text.
+- If two clients pay the same afternoon, run only the welcome + intake + kickoff for both. Park the private notes until the next Monday reset. One line on the reset sheet is enough.
+- Cap the open onboarding cards at five. Anything past that waits until the weekly reset clears one.
+- After you log the three sends, screenshot the fill-in card and drop it into the same note as last week's Friday close. Monday never starts from blank.
+- If the payment is a deposit, write "deposit $XX, balance due [date]" on the note the same minute. The weekly reset will ask for it.
+- Pre-write the day-2 intake nudge in Notes before you close the laptop. The calendar reminder only needs a paste.
+- When the intake comes back, open the private note first and copy the 30-day win sentence into the kickoff agenda. Do not invent a new one on the call.
