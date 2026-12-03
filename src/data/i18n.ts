@@ -16,6 +16,7 @@ export const HOME_ALTERNATES = [
 	{ hreflang: "en", href: `${site}/` },
 	{ hreflang: "es", href: `${site}/es/` },
 	{ hreflang: "pt", href: `${site}/pt/` },
+	{ hreflang: "fr", href: `${site}/fr/` },
 	{ hreflang: "x-default", href: `${site}/` },
 ];
 
@@ -32,6 +33,9 @@ export const GUARANTEE_SHORT_PT = "Reembolso em 30 dias se você não conseguir 
 /** Portuguese (Brazil) refund rule. Same meaning as BUZZYFLY_CONFIG.guarantee. */
 export const GUARANTEE_PT =
 	"Reembolso em até 30 dias se você não conseguir entrar no app ou se ele não for o que a descrição do produto dizia. Não há reembolso por mudança de ideia depois que você já teve acesso.";
+
+/** French short refund rule. Same meaning as BUZZYFLY_CONFIG.guaranteeShort. */
+export const GUARANTEE_SHORT_FR = "Remboursement sous 30 jours si vous ne pouvez pas accéder à l’app ou si elle n’est pas conforme à la description.";
 
 /** French refund rule. Same meaning as BUZZYFLY_CONFIG.guarantee. */
 export const GUARANTEE_FR =
