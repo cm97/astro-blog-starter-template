@@ -79,7 +79,7 @@ problems the Digital System solves. Keep each title under 60 characters (or add
 Checked against the blog folder: none has a post yet. Same rules as above (title under 60, description under 160, 2 related links, end on /store, CLAUDE.md rule 4 refund line, no outcome promises).
 
 1. **"Freelance contract checklist: 8 lines to include"** (carried over, topic 2): target "freelance contract checklist". Link `scope-creep-script` and `get-paid-before-you-start-deposit-script`. Not legal advice; say so.
-2. **"Freelance proposal template: what to put on one page"**: target "freelance proposal template". Link `monday-scan-for-quiet-proposals` and `interested-but-not-yet`-style follow-up posts; pitch the proposal follow-ups (days 3, 7, 14).
+2. **"Freelance proposal template: what to put on one page"**: target "freelance proposal template". Link `monday-scan-for-quiet-proposals` and `proposal-follow-up-cadence-freelancers`; pitch the proposal follow-ups (days 3, 7, 14).
 3. **"How much deposit should a freelancer ask for?"**: target "freelance deposit percentage". Link `get-paid-before-you-start-deposit-script` and `deposit-landed-client-quiet-5-day-check-in`.
 4. **"Client keeps changing their mind: the exact reply"**: target "client keeps changing their mind". Link `revisions-used-up-exact-reply` and `can-you-just-add-this-exact-reply`; pitch the change-order reply.
 5. **"How to quote a freelance project when you're not sure"**: target "how to quote a freelance project". Link `pricing-your-time-without-guessing` and the free rate tool; end on /store.
