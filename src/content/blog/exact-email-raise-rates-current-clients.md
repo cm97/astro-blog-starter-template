@@ -72,7 +72,7 @@ Either way works.
 
 The date never gets written down. The email gets rewritten three times and stays in drafts. The 5-day reminder never lands on the calendar. By the time you remember, the next project is already scoped at the old rate.
 
-A note in a folder still requires you to remember to open it. The $49 Digital System keeps the client list, the due dates, and the exact email drafts in one browser app. Open Today, copy the filled draft, send from your own inbox, mark done. The Monday reset sits next to it so the rate conversation does not die on a slammed week.
+A note in a folder still requires you to remember to open it. The $49 Digital System keeps the client list, the due dates and 21 built-in emails in one browser app. It has no rate-raise email built in, so save the one above as your own email next to them. Open Today, copy the filled draft, send it from your own inbox, mark it done. The Monday reset sits next to it, so the rate email is in front of you on a slammed week.
 
 One-time. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
