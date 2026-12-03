@@ -337,13 +337,13 @@ The day-14 note is the easiest one for them to answer.
 Buzzyfly shows which proposal follow-up is due today, with the email already written for that client. You copy it and send it yourself. $49 once, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=interested-but-not-yet
 
-### when-to-let-a-client-go | ready | facebook: professional portfolio
+### when-to-let-a-client-go | posted 2026-12-03, id 1115192551682116_122150830509356277 | facebook: professional portfolio
 Image: none
 A client is eating hours you're not paid for. Before you cut them loose, bill it once:
 
 "We're well past what the original fee covered: [the extra meetings, revisions, changes]. From here I'll bill additional time at [rate], with an estimate before each piece of work. Happy to keep going on that basis."
 
-If they say yes, the problem is solved and paid. If they push back hard, that's your answer. Finish the current phase cleanly and decline the next one.
+If they say yes, the extra work is paid from here on. If they push back hard, that's your answer. Finish the current phase cleanly and decline the next one.
 
 Try the free Buzzyfly demo: the scope and change-order replies are ready to copy, with sample clients, no sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=when-to-let-a-client-go
