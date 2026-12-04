@@ -566,3 +566,26 @@ The Buzzyfly Digital System's onboarding plan has a day-10 step to deliver the f
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-scattered-feedback
 $49 once. Browser app. No subscription.
+
+### paid-before-the-holidays | ready | facebook: professional portfolio
+Image: none
+Every December the same thing happens: work's done, invoices sent, and clients go quiet until "after New Year". Get ahead of it this week:
+
+1. Send every open invoice now. Bill this week's milestone, don't wait for month end.
+2. Email each client: "Before the holidays: invoice [#] for [amount] is due on [date]. If it needs approval before your team breaks, who should I send it to?"
+3. Ask their accounts team when the last payment run before the break is.
+4. Take a deposit on any new December work.
+
+Our free reminder writer drafts the polite version in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=paid-before-the-holidays
+
+### texted-changes | ready | facebook: professional portfolio
+Image: none
+Clients texting "one small change" is how scope creep hides. It never feels like a request.
+
+Reply to every text the same way: "Got it, thanks. I'll confirm by email so it's all in one place." Then email what they asked for, whether it fits the agreed revisions, and the price if it doesn't.
+
+30 seconds, and you have a record.
+
+Buzzyfly has the scope reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=texted-changes
