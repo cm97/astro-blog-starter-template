@@ -2,12 +2,12 @@
 title: "New Client Just Signed? Do This in the First 10 Minutes"
 description: "Exact sequence to run the moment a new client pays — welcome email, intake form, kickoff agenda, and calendar hold — so onboarding does not live in your head."
 pubDate: "Oct 16 2026"
-updatedDate: "Nov 24 2026"
+updatedDate: "Dec 04 2026"
 category: "onboarding"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
+featuredProductDescription: "Browser app: 10-step onboarding plan for every new client, Today screen with the email ready to copy, and 20-minute Monday reset. One-time $49. Opens after Stripe."
 ---
 
 A new client just paid. Your stomach drops because you know what comes next: digging through old emails for the welcome note, inventing an intake form on the spot, and hoping you remember to send the kickoff agenda before Thursday.
@@ -56,6 +56,10 @@ Invoice amount logged: yes / no
 > [Your name]
 
 Send it before you do anything else. The form and the calendar hold do the rest of the work.
+
+Phone paste (under 160 chars):
+
+> Hi [Name], payment in. Start [date]. Need intake by [date]. Kickoff [time]. This covers [deliverable]. Anything else is a separate quote.
 
 ## Exact intake fields
 
@@ -148,6 +152,16 @@ If the form is not back by the end of day 2:
 
 Send from the same thread. Do not open a new conversation. Log it on the private note under “Next check-in.”
 
+## First-client panic: the three lines that protect cash
+
+New clients are where free work starts. Lock these three before the laptop closes:
+
+1. Amount + status on the note: "$[exact] paid in full on [date]" or "deposit $[amount], balance due [date]".
+2. Scope sentence already in the welcome (see above). Repeat it if they reply with "also can you...".
+3. Day-2 nudge already on the calendar with the text filled. Unscheduled nudges die.
+
+If any of those three is missing, the first week is already leaking money.
+
 ## What still breaks when this lives only in your head
 
 You can copy the email above into a note right now. It works until the next client signs on a slammed Thursday. Then the welcome gets delayed, the intake is reinvented, and the kickoff slides to next week.
@@ -156,8 +170,10 @@ Client dates live in threads you will not reopen until they complain. The day-7 
 
 The words have to sit next to the weekly reset and the follow-up lines, in the same place, so a slammed week still has a list to open. That is the onboarding checklist inside the Digital System, with the weekly reset and the follow-up templates in the same app.
 
-The Digital System ($49) is the onboarding checklist plus weekly planning and follow-ups so a slammed week still has the list.
+The Digital System ($49) is the onboarding checklist plus weekly planning and follow-ups so a slammed week still has the list. Open it, see who is due, copy the email with the name filled in, send from your inbox, mark done.
 
 One-time payment. Yours to keep. Not a subscription. Not a coaching call. Opens in your browser after purchase. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
+
+Or the Complete Business Bundle ($97) if you want the full set of files plus the system: [Complete Business Bundle — $97](https://buy.stripe.com/bJeeVf3WU1sOgri5BsaVa08)
