@@ -275,7 +275,7 @@ New client said yes. Now what? The Buzzyfly Digital System gives every new clien
 
 https://www.buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=new-client-onboarding-image
 
-### demo-video-discount | posted 2026-11-15, youtube id Jn-cW92ib-4 (https://www.youtube.com/watch?v=Jn-cW92ib-4); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-discount | posted 2026-11-15, youtube id Jn-cW92ib-4 (https://www.youtube.com/watch?v=Jn-cW92ib-4); instagram tried 2026-12-04, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-discount.mp4
 Title: Client asks for a discount? Keep your price, cut the scope
 Client asks "can you do it cheaper?" You don't have to drop your rate. Keep the price for the work you quoted, and offer a smaller scope if the budget is tight. This is the real Buzzyfly app with sample clients: pick the client, pick the discount reply, and it's written with their name, project and price. Copy it and send it from your own inbox.
@@ -596,7 +596,7 @@ Project done. Client gone quiet? The Buzzyfly Digital System has a monthly retai
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=after-project-image
 
-### demo-video-revisions | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-revisions | posted 2026-12-04, youtube id 24CurTKwuKs (https://www.youtube.com/watch?v=24CurTKwuKs); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-revisions.mp4
 Title: Fourth round of changes? Send this short email
 The proposal said two rounds of changes. Now the client wants a fourth. You don't have to argue or quietly do it for free. This is the real Buzzyfly app with sample clients: pick the client and "Revisions are used up", and the email offers two choices: this round at your price, or lock in the current version. Fill the brackets, copy it and send it from your own inbox.
