@@ -20,12 +20,12 @@ const perSlide = Math.round((video.seconds / video.slides.length) * 1000);
 		<BaseHead title={`${video.title} — Buzzyfly`} description={video.description} />
 		<style>
 			body.yt-page { background:#0f0f0f; color:#f1f1f1; margin:0; font-family:system-ui,-apple-system,sans-serif; }
-			body.yt-page header { background:#0f0f0f !important; box-shadow:none !important; border-bottom:1px solid #272727; }
-			body.yt-page footer { background:#0f0f0f !important; border-top:1px solid #272727; }
-			body.yt-page header nav a,
-			body.yt-page header h2 a,
-			body.yt-page footer a,
-			body.yt-page footer p { color:#f1f1f1 !important; }
+			body.yt-page :global(header) { background:#0f0f0f !important; box-shadow:none !important; border-bottom:1px solid #272727; }
+			body.yt-page :global(footer) { background:#0f0f0f !important; border-top:1px solid #272727; }
+			body.yt-page :global(header nav a),
+			body.yt-page :global(header h2 a),
+			body.yt-page :global(footer a),
+			body.yt-page :global(footer p) { color:#f1f1f1 !important; }
 
 			.yt-wrap { width:100%; max-width:1280px; box-sizing:border-box; margin:0 auto; padding:16px 16px 48px; }
 			.yt-layout { display:grid; grid-template-columns:minmax(0,1fr) 402px; gap:24px; align-items:start; }
@@ -198,7 +198,8 @@ const perSlide = Math.round((video.seconds / video.slides.length) * 1000);
 				font-size:.85rem;
 				cursor:pointer;
 				text-decoration:underline;
-				padding:0;
+				padding:0 .6em;
+				min-height:44px;
 			}
 			.end-replay:hover { color:#fff; }
 
@@ -248,6 +249,9 @@ const perSlide = Math.round((video.seconds / video.slides.length) * 1000);
 				padding:0;
 				display:flex;
 				align-items:center;
+				justify-content:center;
+				min-width:44px;
+				min-height:44px;
 			}
 			.ctrl-btn svg { width:22px; height:22px; }
 			.ctrl-time {
@@ -324,6 +328,8 @@ const perSlide = Math.round((video.seconds / video.slides.length) * 1000);
 				cursor:pointer;
 				transition:background .15s;
 				text-decoration:none;
+				min-height:44px;
+				box-sizing:border-box;
 			}
 			.act-btn:hover { background:#3d3d3d; }
 			.act-btn svg { width:16px; height:16px; }
@@ -363,6 +369,10 @@ const perSlide = Math.round((video.seconds / video.slides.length) * 1000);
 				transition:background .15s;
 				white-space:nowrap;
 				text-decoration:none;
+				display:inline-flex;
+				align-items:center;
+				min-height:44px;
+				box-sizing:border-box;
 			}
 			.subscribe-btn:hover { background:#ccc; }
 
@@ -576,14 +586,14 @@ const perSlide = Math.round((video.seconds / video.slides.length) * 1000);
 								<div class="progress-fill" id="progressFill"></div>
 							</div>
 							<div class="controls-row">
-								<button class="ctrl-btn" id="ctrlPlayPause" title="Play / Pause">
+								<button class="ctrl-btn" id="ctrlPlayPause" title="Play / Pause" aria-label="Play or pause">
 									<!-- Pause icon by default (shown while playing) -->
 									<svg id="iconPause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
 									<svg id="iconPlay" viewBox="0 0 24 24" fill="currentColor" style="display:none"><polygon points="5,3 19,12 5,21"/></svg>
 								</button>
 								<span class="ctrl-time" id="ctrlTime">0:00 / {fmtTime(video.seconds)}</span>
 								<span class="ctrl-title">{video.title}</span>
-								<button class="ctrl-btn ctrl-fullscreen" id="ctrlFullscreen" title="Fullscreen">
+								<button class="ctrl-btn ctrl-fullscreen" id="ctrlFullscreen" title="Fullscreen" aria-label="Fullscreen">
 									<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
 								</button>
 							</div>
