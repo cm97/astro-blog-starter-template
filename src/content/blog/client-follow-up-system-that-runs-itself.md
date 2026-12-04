@@ -3,12 +3,12 @@ title: "The Client Follow-Up System That Runs Itself (Even on a Slammed Week)"
 seoTitle: "Client Follow-Up System That Runs Itself"
 description: "A 20-minute weekly process plus ready emails so follow-ups still happen when you are buried in delivery. Exact templates included."
 pubDate: "Nov 02 2026"
-updatedDate: "Nov 10 2026"
+updatedDate: "Dec 04 2026"
 heroImage: "/blog-placeholder-3.jpg"
 category: "follow-up"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
-featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed. One-time. Opens in your browser."
+featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email, plus a 10-step onboarding plan and a 20-minute Monday reset. One-time. Opens after checkout."
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 ---
 
@@ -174,6 +174,22 @@ Write these on the client or proposal note the same minute you send the follow-u
 - If no reply by ________, close or release the slot.
 
 If the number is not written, the follow-up is activity, not cash.
+
+## 48-hour money move after every follow-up
+
+After you hit send, do these three in under two minutes. No new email. Just the note.
+
+1. Write the exact dollar amount still open (or "none — already paid").
+2. Set the next hard check date (not "later"). Put it on the calendar or in the same note.
+3. If the proposal is older than 10 days, also write the break-up date in the same line so the loop closes itself.
+
+Example note line you can paste:
+
+```
+Follow-up sent [date] [time]. Open: $[amount]. Next check: [date]. Break-up if quiet: [date].
+```
+
+That turns the send into a cash decision instead of another open loop.
 
 ## What still breaks when templates live only in a doc
 
