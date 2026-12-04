@@ -131,6 +131,18 @@ const caption = async (page, text) => page.evaluate((t) => {
 		await scrollToButton('Copy email');
 		await caption(page, 'Fill the brackets. Copy it. Send it from your inbox.'); await shot(3.5);
 		await endCard();
+	} else if (scene === 'revisions') {
+		await page.setContent(card('Fourth round of changes?', 'When the included revisions are used up, say so in one short email. Real app, sample clients.'));
+		await page.evaluate(() => document.fonts.ready); await shot(3);
+		await page.goto(URL + '#emails'); await page.waitForTimeout(600); await hide();
+		await page.selectOption('select[data-action="email-client"]', 'demo-1'); await page.waitForTimeout(200);
+		await page.selectOption('select[data-action="email-template"]', 'revision-limit'); await page.waitForTimeout(300);
+		await caption(page, 'Revisions used up: pick the client and the revision reply.'); await shot(4);
+		await page.evaluate(() => window.scrollTo(0, 120));
+		await caption(page, 'This round at your price, or lock the current version.'); await shot(4.5);
+		await scrollToButton('Copy email');
+		await caption(page, 'Fill the brackets. Copy it. Send it from your inbox.'); await shot(3.5);
+		await endCard();
 	} else if (scene === 'onboarding') {
 		await page.setContent(card('New client just paid?', 'Welcome email, intake questions, kickoff. Real app, sample clients.'));
 		await page.evaluate(() => document.fonts.ready); await shot(3);

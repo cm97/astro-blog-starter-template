@@ -595,3 +595,11 @@ Image: https://buzzyfly.com/social/buzzyfly-after-project.jpg
 Project done. Client gone quiet? The Buzzyfly Digital System has a monthly retainer offer ready for when the project wraps, and puts a 30-day check-in on your Today list, with the email written and one line asking for a referral. You send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=after-project-image
+
+### demo-video-revisions | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-revisions.mp4
+Title: Fourth round of changes? Send this short email
+The proposal said two rounds of changes. Now the client wants a fourth. You don't have to argue or quietly do it for free. This is the real Buzzyfly app with sample clients: pick the client and "Revisions are used up", and the email offers two choices: this round at your price, or lock in the current version. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-revisions
+$49 once, no subscription.
