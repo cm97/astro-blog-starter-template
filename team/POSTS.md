@@ -589,3 +589,9 @@ Reply to every text the same way: "Got it, thanks. I'll confirm by email so it's
 
 Buzzyfly has the scope reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=texted-changes
+
+### after-project-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-after-project.jpg
+Project done. Client gone quiet? The Buzzyfly Digital System has a monthly retainer offer ready for when the project wraps, and puts a 30-day check-in on your Today list, with the email written and one line asking for a referral. You send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=after-project-image
