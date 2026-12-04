@@ -51,7 +51,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | cartoon-30-day-checkin, cartoon-lead-gone-quiet | YouTube Shorts | 2026-11-27, 2026-12-01 | ? | ? | ? |
 | Orders since 11-25 (Developer, LOG 11-27 to 12-01) | - | 11-26..12-01 | ? | ? | 0 new; the two 11-25 orders are still unconfirmed (owner tests or real?) |
 | deposit-before-you-draw, enquiry-to-booking | Facebook queue (POSTS.md, added 2026-12-02) | not posted yet | - | - | - |
-| Community replies R1 to R59 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| interested-but-not-yet, when-to-let-a-client-go | Facebook: professional portfolio | 2026-12-02, 2026-12-03 | ? | ? | ? |
+| cartoon-was-it-the-price, cartoon-scattered-feedback | YouTube Shorts | 2026-12-02, 2026-12-03 | ? | ? | ? |
+| paid-before-the-holidays, texted-changes | Facebook queue (POSTS.md, added 2026-12-04) | not posted yet | - | - | - |
+| Community replies R1 to R64 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-11-10) | YouTube Shorts, Instagram Reels, Facebook video | 2026-11-03 to 11-10 | site views 11-03..11-10: youtube 27, facebook 6, google 23, direct 61, other 9. YouTube views: proposal 3, invoice 0, scope 18, onboarding 4, pricing 7. Instagram insights: not available (permission) | 1 (direct) | 0 |
@@ -128,6 +131,11 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L57 | ~2026-12-02 (past week) | [r/artbusiness](https://www.reddit.com/r/artbusiness/comments/1ya7daa/clients_is_it_normal_to_get_a_lot_of_commission/) | "Is it normal to get a lot of commission enquiries but never ..." (title cut off in search) | warm | R57 | draft, owner posts |
 | L58 | ~2026-12-01 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y96p2m/whats_helped_you_get_customers_to_pay_their/) | "What's helped you get customers to pay their invoices faster? ... somehow still end up chasing payment 60 days later" | hot | R58 | draft, owner posts |
 | L59 | ~2026-11-18 (2 weeks) | [r/canadasmallbusiness](https://www.reddit.com/r/canadasmallbusiness/comments/1y02xoc/i_run_a_small_business_with_my_father_and_im_so/) | "I run a small business with my father and I'm so tired of it ... follow up with them or try to collect payment" | warm | R59 | draft, owner posts |
+| L60 | ~2026-12-04 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1ychmbs/how_do_you_get_clients_to_pay_before_everyone/) | "How do you get clients to pay before everyone disappears for holidays? ... the client goes quiet until 'after New Year'. Meanwhile, our own bills..." | hot | R60 | draft, owner posts |
+| L61 | ~2026-12-04 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yc7s6h/handling_scope_creep_when_clients_text_small/) | "Handling scope creep when clients text small changes instead of using email? Run a small client service shop. Contract has two revision..." | hot | R61 | draft, owner posts |
+| L62 | ~2026-12-03 (past week) | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yboljb/how_do_you_word_revision_limits_so_new_clients/) | "How do you word revision limits so new clients don't feel like you're being rigid?" | hot | R62 | draft, owner posts |
+| L63 | ~2026-12-02 (past week) | [r/Solopreneur](https://www.reddit.com/r/Solopreneur/comments/1yawz8q/how_do_you_keep_track_of_who_you_owe_a_followup_to/) (also in [r/salestechniques](https://www.reddit.com/r/salestechniques/comments/1yawzpd/how_do_you_keep_track_of_who_you_owe_a_followup_to/)) | "How do you keep track of who you owe a follow-up to? Been running my own thing for a while now (3 years) and the thing that keeps costing me is following up" | hot | R63 | draft, owner posts |
+| L64 | ~2026-11-30 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1ya2g7l/when_you_send_a_catalog_or_a_quote_how_do_you/) | "When you send a catalog or a quote, how do you know the customer looked at it?" (may be research for a tool) | warm | R64 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -572,6 +580,48 @@ And for new jobs, take a deposit. The customers who pay late are usually the one
 
 Best two to post first this round: **R56** (clear question, and the answer protects them on the very next commission) and **R58** (small business owners chasing payment, exactly the buyer).
 
+### Draft replies, round 12 (team A, role 4, 2026-12-04)
+
+Found 2026-12-04 by web search limited to the past week; redirect links resolved to the real
+post URLs. Same limits: titles and snippets only, the owner checks each thread and the sub's
+rules. No links on Reddit. Skipped: a months-old "$1,400 owed" post cross-posted to several subs.
+
+**R60 (L60, getting paid before clients disappear for the holidays).**
+What works is getting ahead of it this week, not chasing in January:
+1. Send every open invoice now, even for work finishing mid-December. Bill on completion of this week's milestone rather than at month end.
+2. Email each client with a date: "Quick note before the holidays: invoice [#] for [amount] is due on [date]. If it needs to go through approval before your team breaks, could you let me know who to send it to?" Naming the approval step is what moves it.
+3. Ask accounts payable directly when their last payment run before the break is, and get your invoice in before it.
+4. For new December work, take a deposit or bill 50% upfront. Holiday-season invoices are the ones that slip to February.
+5. Plan your own cash as if anything sent after about the 15th arrives in January.
+
+**R61 (L61, clients texting small changes instead of using email).**
+Texted changes are how scope creep hides, because they never feel like requests. Two moves:
+- Reply to every text the same way: "Got it, thanks. I'll confirm by email so it's in one place." Then email: "You asked for [change]. That's [within / beyond] the two rounds in our agreement. [If beyond: it's [price] and I'll start once you confirm.]" It takes 30 seconds and it creates a record.
+- At the next check-in, set the rule kindly: "To make sure nothing gets missed, could you send changes by email? I can't track texts reliably."
+Keep a simple log per client of every change and which round it counted against. When the third round comes, you can point to it, not argue about it.
+
+**R62 (L62, wording revision limits so they don't sound rigid).**
+Frame the limit as part of the process, not a restriction:
+"Your project includes two rounds of revisions. Most clients find the first round covers the big changes and the second fine-tunes the details. If you'd like more after that, extra rounds are [price] each, and I'll always tell you before we start one."
+Then count rounds out loud as you go: "Here's round 1. Send me everything you'd like changed in one list, and I'll handle it together." Asking for one consolidated list is the friendliest way to make each round count.
+
+**R63 (L63, keeping track of who you owe a follow-up to).**
+The trick that stuck for me: the follow-up gets a date the moment the conversation ends, and it all goes in one place you check every morning.
+- After every call, proposal or quote, write one line: person, what's next, date. Default: 3 days for a proposal, 7 days for "let me think about it".
+- One list, sorted by that date. Not the inbox (sorted by newest) and not memory.
+- 10 minutes first thing: send what's due today, give each one a new date.
+- Have the 3 or 4 follow-up messages you send most already written, so sending one takes a minute, not twenty.
+The list matters less than looking at it every day. Pick whatever you'll actually open.
+
+**R64 (L64, knowing whether a customer looked at a quote).**
+Honestly, you can't know reliably. Email read receipts and PDF trackers are blocked or misreport a lot. What works better is to assume they haven't really read it and follow up with something easy to answer:
+- Day 2: "Did the quote come through OK? Happy to talk through any line on a quick call."
+- Day 5: one specific question, like "Is [date] still your start date?"
+- Day 10: "Shall I close this quote for now?"
+A reply tells you far more than an open-tracking pixel. And sending the quote as a link or page with an "Accept" button usually gets more replies than a PDF attachment.
+
+Best two to post first this round: **R60** (timely, December, and they own a service business) and **R63** (exactly the problem the Today list solves).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -621,6 +671,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-11-27:** 0 businesses added. Questions answered above. No cold notes drafted.
 
 **2026-12-02:** 0 businesses added. Questions answered above. No cold notes drafted.
+
+**2026-12-04:** 0 businesses added. Questions answered above. No cold notes drafted.
 
 ## Partners
 
@@ -948,6 +1000,13 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "What gets invoices paid faster?" Already covered well in the queue. New angle: check whether a big customer needs a PO number.
 - "I'm tired of chasing payment with family in the business." FAQ angle: a fixed time slot for chasing plus pre-written messages takes the emotion out. That's what the app's reminders are for.
 - New buyer segment worth a post series: artists and illustrators on commission (r/artbusiness). The same follow-up and deposit problems, in their own words.
+
+### Added 2026-12-04 (from L60 to L64)
+- "Clients disappear for the holidays and don't pay." The most timely post this month: paid-before-the-holidays (POSTS.md). Post it in the first half of December.
+- "Clients text changes instead of emailing." Post idea: texted-changes (POSTS.md): "I'll confirm by email so it's in one place."
+- "How do I word revision limits without sounding rigid?" Covered by revision-limit-reply. New angle: ask for one consolidated list per round.
+- "I keep losing track of who I owe a follow-up." The core Buzzyfly problem, again in the buyer's own words.
+- "How do I know if they read my quote?" FAQ: you can't reliably. Follow up with an easy question instead.
 
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
