@@ -356,7 +356,7 @@ Project wrapped and you're about to start looking for the next client from zero?
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-retainer
 $49 once, no subscription.
 
-### onboarding-pack-free-tool | ready | facebook: professional portfolio
+### onboarding-pack-free-tool | posted 2026-12-04, id 1115192551682116_122151069807356277 | facebook: professional portfolio
 Image: none
 New client just said yes? The first week sets the tone, and most of it is the same four messages every time.
 

@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-04 social-poster: posted onboarding-pack-free-tool to Facebook "professional portfolio" (1115192551682116_122151069807356277) | claims checked against public/tools/client-onboarding.html | -
 2026-12-04 sales-a: (2) 5 new real leads (L60 to L64, past week: clients disappearing before the holidays without paying, scope changes by text, wording revision limits, losing track of follow-ups, quote tracking) with full draft replies; FAQ; scoreboard updated; ad set still parked; 2 new posts (paid-before-the-holidays: post in the first half of December; texted-changes) (PR #399) | December brings a fresh, timely pain (holiday non-payment) that our invoice reminders fit; 64 replies drafted, 0 posted | owner: post R60 this week while it's timely, and confirm the 11-25 Stripe orders
 SECURITY: direct pushes to main without a PR after the Test team's 12-04 run: 7ebc871 (it had to remove a disallowed $97 bundle link that a direct push put in a post), ff661cd, a42451d, 832081a, 6b10825, 378d7f6 (posts). src/ checked today: no banned items, only the 4 allowed Stripe links, refund lines come from the shared wording.
 2026-12-04 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280, /fr/ added). Fixed 4 direct-push posts: a short-form refund line in a post body (rule 4) and a missing "no day-10 email" note, plus three outcome promises. Stripe connector still refused.
