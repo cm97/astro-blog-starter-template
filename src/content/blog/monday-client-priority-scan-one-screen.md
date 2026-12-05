@@ -84,6 +84,6 @@ Copy, fill the blanks, send. Do not rewrite under pressure.
 
 The scan works Monday morning. By Wednesday three delivery fires hit and the priority note is buried under the inbox. You rebuild the ranking from memory, miss the day-7 follow-up, and the cash that was due this month slides to next month.
 
-The Monday reset, the Today view that surfaces who needs a follow-up, the onboarding steps with due dates, and the saved email templates all live inside the Buzzyfly Digital System. You open it on your phone, see the three priority rows, copy the email, and send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Monday reset, the Today view that surfaces who needs a follow-up, the onboarding steps with due dates, and the saved email templates all live inside the Buzzyfly Digital System. You open it on your phone, see who is due today and your #1 for the week, copy the email, and send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)

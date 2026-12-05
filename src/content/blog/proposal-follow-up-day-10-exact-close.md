@@ -111,7 +111,7 @@ The same close works on day 10 for every proposal. It does not need a new angle.
 
 ## Run it without rebuilding it every time
 
-The Buzzyfly Digital System keeps the follow-up dates for you. Open Today, see which proposals are on day 3, 7, or 14, copy the filled email, send it from your own inbox, mark it done. The 20-minute Monday reset has a follow-up step so the list is in front of you again next week. Onboarding and scope replies sit in the same app so a yes does not fall apart after the money lands.
+The Buzzyfly Digital System keeps the follow-up dates for you. Open Today, see which proposals are on day 3, 7, or 14, copy the filled email, send it from your own inbox, mark it done. The 20-minute Monday reset has a follow-up step so the list is in front of you again next week. The app has no day-10 email built in, so save the close above as one of your own. Onboarding and scope replies sit in the same app, so the welcome email is ready when a yes comes in.
 
 One payment of $49. No subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
