@@ -275,7 +275,7 @@ New client said yes. Now what? The Buzzyfly Digital System gives every new clien
 
 https://www.buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=new-client-onboarding-image
 
-### demo-video-discount | posted 2026-11-15, youtube id Jn-cW92ib-4 (https://www.youtube.com/watch?v=Jn-cW92ib-4); instagram tried 2026-12-04, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-discount | posted 2026-11-15, youtube id Jn-cW92ib-4 (https://www.youtube.com/watch?v=Jn-cW92ib-4); blocked for instagram: 4 tries on 2026-12-04 and 12-05 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-discount.mp4
 Title: Client asks for a discount? Keep your price, cut the scope
 Client asks "can you do it cheaper?" You don't have to drop your rate. Keep the price for the work you quoted, and offer a smaller scope if the budget is tight. This is the real Buzzyfly app with sample clients: pick the client, pick the discount reply, and it's written with their name, project and price. Copy it and send it from your own inbox.
@@ -604,7 +604,7 @@ The proposal said two rounds of changes. Now the client wants a fourth. You don'
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-revisions
 $49 once, no subscription.
 
-### demo-video-change-order | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-change-order | posted 2026-12-05, youtube id e5O01mQrm4k (https://www.youtube.com/watch?v=e5O01mQrm4k); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-change-order.mp4
 Title: "Can you also add this?" Confirm it in writing first
 A client asks for one more thing and you say yes on a call. Two weeks later nobody remembers the price or the new date. This is the real Buzzyfly app with sample clients: pick the client and "Confirm a change in writing", and the email lists what's added, the extra price and the new delivery date, and asks them to reply "approved" before you start. Fill the brackets, copy it and send it from your own inbox.
