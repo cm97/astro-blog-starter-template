@@ -126,6 +126,6 @@ You will remember it on a calm Tuesday. You will forget it on a slammed Thursday
 
 The words have to sit next to the weekly reset and the onboarding checklist so a slammed week still has the sequence. The Digital System keeps those pieces together.
 
-The Digital System ($49) puts paused clients and their hold dates on your Today list with the restart email filled in, next to the 10-step onboarding plan and the 20-minute weekly reset, so the list is waiting on a slammed Thursday. You still send each email yourself. Opens in your browser. No download. No Excel. One-time payment. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Digital System ($49) keeps every client on one list with their stage and date, shows who needs a follow-up today with the email filled in, and has the 10-step onboarding plan and the 20-minute weekly reset. Save the pause reply above as one of your own emails there, so it is waiting on a slammed Thursday. You still send each email yourself. Opens in your browser. No download. No Excel. One-time payment. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)

@@ -603,3 +603,11 @@ The proposal said two rounds of changes. Now the client wants a fourth. You don'
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-revisions
 $49 once, no subscription.
+
+### demo-video-change-order | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-change-order.mp4
+Title: "Can you also add this?" Confirm it in writing first
+A client asks for one more thing and you say yes on a call. Two weeks later nobody remembers the price or the new date. This is the real Buzzyfly app with sample clients: pick the client and "Confirm a change in writing", and the email lists what's added, the extra price and the new delivery date, and asks them to reply "approved" before you start. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-change-order
+$49 once, no subscription.
