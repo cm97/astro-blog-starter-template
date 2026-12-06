@@ -611,3 +611,11 @@ A client asks for one more thing and you say yes on a call. Two weeks later nobo
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-change-order
 $49 once, no subscription.
+
+### demo-video-lead-recap | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-lead-recap.mp4
+Title: Good first call? Send this short recap the next day
+A good first call, then nothing from either side. A short recap the next day keeps it moving. This is the real Buzzyfly app with sample clients: pick the lead and "Recap after a first conversation", and it's written with their name, project and the call date: what they want, what's in the way, their timeline, and an offer to send a short proposal. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-lead-recap
+$49 once, no subscription.
