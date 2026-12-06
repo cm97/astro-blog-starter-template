@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-06 social-poster: posted first-freelance-setup to Facebook "professional portfolio" (1115192551682116_122151475857356277) | claims checked against src/data/appContent.ts | -
 2026-12-06 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280). Fixed one outcome promise in a direct-push post ("the cadence still runs"). Stripe connector still refused.
 SECURITY: 2026-12-06 two commits went straight to main without a PR (2cad6ad, 5a3e89d), both posts. Build stayed green. Route posts through a PR.
 2026-12-05 video-poster: no ready YouTube video was left, so rendered demo-video-change-order from the real /demo ("Confirm a change in writing" email, sample clients) and fixed 2 direct-push post overclaims (PR #412); uploaded it to youtube (e5O01mQrm4k, https://www.youtube.com/watch?v=e5O01mQrm4k); instagram demo-video-discount: "still processing" on both tries, media list unchanged (latest 17917190661555270 from 11-25), now blocked for instagram after 4 tries; facebook skipped (social-poster posted today) | 6 Instagram videos in a row have stalled the same way, so the cause is the account or the Zapier connection, not the files | owner: reconnect Instagram for Business (SAMS Service) in Zapier, or check the Instagram app for a notice from Meta
