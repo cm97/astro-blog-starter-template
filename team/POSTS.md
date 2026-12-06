@@ -386,7 +386,7 @@ Then if a payment slips, you send a fact, not a favour: "Stage 2 is complete as 
 Buzzyfly shows which invoice is overdue and has the reminder written with the client's name and amount. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=milestone-payments
 
-### first-freelance-setup | ready | facebook: professional portfolio
+### first-freelance-setup | posted 2026-12-06, id 1115192551682116_122151475857356277 | facebook: professional portfolio
 Image: none
 Going freelance soon? You already know the work. Set up the parts your old employer handled:
 
