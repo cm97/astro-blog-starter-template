@@ -92,6 +92,6 @@ Sends today (max 2): ________
 
 You can paste it today. It works until a slammed Thursday. Then the window passes, the log is empty, and the proposal sits until January when the calendar is already full.
 
-The day-3, day-7 and day-14 proposal follow-ups (day 14 is the close-the-loop email), the onboarding plan and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save the close lines above as your own emails there, so the cadence still runs when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The day-3, day-7 and day-14 proposal follow-ups (day 14 is the close-the-loop email), the onboarding plan and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save the close lines above as your own emails there, so the next email is ready to copy when delivery is on fire. You send each one yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
