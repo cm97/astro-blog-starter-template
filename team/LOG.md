@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-06 developer: nothing shipped to the site. Health: last 10 Deploy runs green; /, /store, /blog, /jobs, /api/health 200 (/app 402 is the paywall), /api/health all true, /jobs shows 5 of 100 Jobicy jobs (paywall preview); build, tsc and all 7 test suites pass; only the 4 allowed Stripe links, no banned items, owner email not on any built page; open team/* PRs #275 and #165 green; the 3 posts changed since 12-05 all end on the $49 link or /store | nothing open on the site priorities | owner: re-authorize the Cloudflare connector (funnel unreadable since 12-01); confirm the 11-25 Stripe orders; review #200 and #184
 2026-12-06 social-poster: posted first-freelance-setup to Facebook "professional portfolio" (1115192551682116_122151475857356277) | claims checked against src/data/appContent.ts | -
 2026-12-06 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280). Fixed one outcome promise in a direct-push post ("the cadence still runs"). Stripe connector still refused.
 SECURITY: 2026-12-06 two commits went straight to main without a PR (2cad6ad, 5a3e89d), both posts. Build stayed green. Route posts through a PR.
