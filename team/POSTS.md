@@ -314,7 +314,7 @@ Sent a proposal and heard nothing? The hard part isn't the follow-up. It's knowi
 We made a free follow-up email writer for that. Pick the situation (a proposal gone quiet, a check-in, a referral ask or a project wrap-up), fill in two fields, and copy the email. No sign-up.
 https://buzzyfly.com/tools/follow-up-writer.html?utm_source=facebook&utm_medium=social&utm_campaign=follow-up-writer-free-tool
 
-### cartoon-late-invoice | posted 2026-11-17, youtube id 6drW5JjShVI (https://www.youtube.com/watch?v=6drW5JjShVI); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-late-invoice | posted 2026-11-17, youtube id 6drW5JjShVI (https://www.youtube.com/watch?v=6drW5JjShVI); instagram tried 2026-12-06, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-late-invoice.mp4
 Title: Invoice a week late? The polite reminder is already written
 Invoice sent. Due Friday. A week later you still haven't asked, because chasing money feels awkward.
@@ -612,7 +612,7 @@ A client asks for one more thing and you say yes on a call. Two weeks later nobo
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-change-order
 $49 once, no subscription.
 
-### demo-video-lead-recap | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-lead-recap | posted 2026-12-06, youtube id ceFFdU1k7rY (https://www.youtube.com/watch?v=ceFFdU1k7rY); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-lead-recap.mp4
 Title: Good first call? Send this short recap the next day
 A good first call, then nothing from either side. A short recap the next day keeps it moving. This is the real Buzzyfly app with sample clients: pick the lead and "Recap after a first conversation", and it's written with their name, project and the call date: what they want, what's in the way, their timeline, and an offer to send a short proposal. Fill the brackets, copy it and send it from your own inbox.
