@@ -2,7 +2,7 @@
 title: "The Monday Reset When You Are Already Behind"
 description: "A 20-minute Monday plan for the week that is already late — three priorities, client dates, and the two follow-ups that protect cash."
 pubDate: 2026-09-29
-updatedDate: 2026-11-20
+updatedDate: 2026-12-07
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -198,6 +198,25 @@ Invoice or close-out sent: ________
 4. Write tomorrow’s first move. Set one reminder. Close the note.
 
 Do not open other apps until the four steps are done.
+
+## 12-minute fire version (when the inbox is already burning)
+
+Skip the full scan. Do only this:
+
+1. Write the three priorities on the note (4 minutes).
+2. Send the two oldest follow-ups using the exact lines (5 minutes).
+3. Put one calendar block for the money priority and write tomorrow's first move (3 minutes).
+
+Exact 12-minute log:
+
+```
+Fire reset: ________
+Three: 1) ________ 2) ________ 3) ________
+Sent: ________ and ________
+Tomorrow first: ________
+```
+
+If a new fire arrives mid-reset, log it and finish the three. Do not switch.
 
 ## What still breaks if this only lives in your head
 
