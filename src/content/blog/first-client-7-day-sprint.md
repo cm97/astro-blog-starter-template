@@ -2,7 +2,7 @@
 title: 'The 7-Day Sprint to Land Your First Paying Client'
 description: 'No audience required. A day-by-day sprint to get one paying client, then run the same-day start line so week one does not die in your head.'
 pubDate: '2026-09-01'
-updatedDate: 'Dec 02 2026'
+updatedDate: 'Dec 08 2026'
 category: 'sales'
 heroImage: '/blog-placeholder-2.jpg'
 featuredProductTitle: 'Buzzyfly Digital System'
@@ -217,6 +217,16 @@ If a line is late, send the late version the same day. Never skip because you ar
 3. Pre-written day-2 nudge on calendar:
 
 > Hi [Name] — still need the intake so kickoff is useful. Link again: [link]. Deadline stays [date]. Reply if something is blocking it.
+
+## Tighter same-day cash locks (new)
+
+Do these three in under 90 seconds after the invoice clears. No new email. Just the note and calendar.
+
+1. Write the exact dollar amount and status on the client note the same minute: "$[number] paid in full [date]" or "deposit $[amount], balance due [date]".
+2. Put the Day-2 intake nudge on the calendar with the exact text already filled. Title: "Intake nudge — [Name]".
+3. Add one line to next Monday’s reset sheet: "First client [Name] — next date: ________".
+
+If any of those three is missing when you close the laptop, the first week is already leaking.
 
 ## Phone-only first-client sprint (from your phone, 15 minutes)
 
