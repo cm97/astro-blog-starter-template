@@ -158,7 +158,7 @@ const articleLd = JSON.stringify({
 						description={calloutProduct.title === featuredProductTitle ? featuredProductDescription : undefined}
 						url={featuredProductUrl}
 					/>
-					<p class="store-link">Not sure which one fits? <a href="/store">See every product in the store</a>.</p>
+					<p class="store-link">Not sure yet? <a href="/demo">Try the free demo first</a>, no sign-up. Or <a href="/store">see every product in the store</a>.</p>
 					{
 						(prev || next) && (
 							<nav class="nav-posts" aria-label="Post navigation">
@@ -201,9 +201,10 @@ const articleLd = JSON.stringify({
 		</main>
 		<Footer />
 		<div class="sticky-cta">
-			<span>The checklists for this are in the Digital System.</span>
-			<span class="price">{BUZZYFLY_CONFIG.defaultProductPrice}</span>
-			<a href="/store#digital-system">See the system</a>
+			<!-- ADVICE 2026-11-16: buy clicks come from /demo, so posts send readers there first. -->
+			<span>See who to follow up with today, with the email ready.</span>
+			<span class="price">{BUZZYFLY_CONFIG.defaultProductPrice} app</span>
+			<a href="/demo">Try the free demo</a>
 		</div>
 	</body>
 </html>
