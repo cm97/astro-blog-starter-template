@@ -3,7 +3,7 @@ title: "Client Follow-Up After No Response: Day 2 Exact Soft Nudge"
 seoTitle: "Client No Response Day 2: Exact Soft Nudge Email"
 description: "Paste-ready day-2 soft nudge when a client or lead goes silent so you reopen the thread without pressure or guessing."
 pubDate: 2026-12-02
-updatedDate: "Dec 2 2026"
+updatedDate: "Dec 8 2026"
 category: "sales"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -88,6 +88,31 @@ Next action: onboarding opened / day-3 escalate / released
 ## Why this works when “I’ll check back next week” fails
 
 “I’ll check back next week” keeps the file open and the hours blocked. The day-2 soft nudge names the next step and reopens the thread without pressure. You stop carrying the maybe into Monday. The clients who want the work reply. The ones who do not free you to escalate on schedule.
+
+## Phone-only day-2 sequence (4 minutes)
+
+When you are not at a desk.
+
+1. Open the log note. Fill the name and last message date.
+2. Paste the phone version. Swap the next step. Send before 11am.
+3. Set the 48-hour reminder titled with the name.
+4. Mark the log and close the app. Do not refresh the thread.
+
+Exact phone soft nudge variants:
+
+> Note from yesterday land ok? Still good for [next step]?
+
+> Checking the [project] note arrived. Move on [next step] or hold?
+
+## Recovery if day 2 is already late
+
+You missed the window. Send it today anyway. The soft version still works on day 3 or 4.
+
+Exact late soft line:
+
+> Hi [Name] — quick check the note from [day] landed. Still good to move on [next step]? Reply with any questions.
+
+Log it as “late day-2 sent” and keep the escalate clock from the original send date.
 
 ## What still breaks when the nudge only lives in a note
 
