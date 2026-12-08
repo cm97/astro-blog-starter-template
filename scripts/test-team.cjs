@@ -252,7 +252,7 @@ async function focusRing(page) {
 	note(10, Object.values(ed).every((x) => x.status === 200 && x.ok) && ed["/app/follow-ups"].shares && ed["/app/onboarding"].shares, ed);
 
 	// ---------- 11 / 12 / 13 pages ----------
-	const pages = ["/", "/store", "/blog/client-follow-up-system-that-runs-itself/", "/app", "/pt/", "/pt/store", "/fr/", "/fr/store", "/blog/", "/demo", "/tools/", "/tools/client-onboarding", "/tools/follow-up-writer", "/tools/weekly-reset"];
+	const pages = ["/", "/store", "/blog/client-follow-up-system-that-runs-itself/", "/app", "/pt/", "/pt/store", "/fr/", "/fr/store", "/blog/", "/demo", "/videos/", "/tools/", "/tools/client-onboarding", "/tools/follow-up-writer", "/tools/weekly-reset"];
 	const out = {};
 	for (const w of [375, 1280]) {
 		const c = await br.newContext({ viewport: { width: w, height: 900 } });
