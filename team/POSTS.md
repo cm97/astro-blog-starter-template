@@ -314,7 +314,7 @@ Sent a proposal and heard nothing? The hard part isn't the follow-up. It's knowi
 We made a free follow-up email writer for that. Pick the situation (a proposal gone quiet, a check-in, a referral ask or a project wrap-up), fill in two fields, and copy the email. No sign-up.
 https://buzzyfly.com/tools/follow-up-writer.html?utm_source=facebook&utm_medium=social&utm_campaign=follow-up-writer-free-tool
 
-### cartoon-late-invoice | posted 2026-11-17, youtube id 6drW5JjShVI (https://www.youtube.com/watch?v=6drW5JjShVI); instagram tried 2026-12-06, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-late-invoice | posted 2026-11-17, youtube id 6drW5JjShVI (https://www.youtube.com/watch?v=6drW5JjShVI); blocked for instagram: 4 tries on 2026-12-06 and 12-08 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-late-invoice.mp4
 Title: Invoice a week late? The polite reminder is already written
 Invoice sent. Due Friday. A week later you still haven't asked, because chasing money feels awkward.
@@ -620,7 +620,7 @@ A good first call, then nothing from either side. A short recap the next day kee
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-lead-recap
 $49 once, no subscription.
 
-### cartoon-midweek-checkin | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-midweek-checkin | posted 2026-12-08, youtube id Bx0XFAHIlxY (https://www.youtube.com/watch?v=Bx0XFAHIlxY); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-midweek-checkin.mp4
 Title: Client asking "any update?" Send this on day 7 instead
 Heads down on the work all week, no update sent. Then on day 7: "Any update?" Now you're explaining instead of working.
