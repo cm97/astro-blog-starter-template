@@ -619,3 +619,13 @@ A good first call, then nothing from either side. A short recap the next day kee
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-lead-recap
 $49 once, no subscription.
+
+### cartoon-midweek-checkin | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-midweek-checkin.mp4
+Title: Client asking "any update?" Send this on day 7 instead
+Heads down on the work all week, no update sent. Then on day 7: "Any update?" Now you're explaining instead of working.
+
+The Buzzyfly Digital System's onboarding plan puts a mid-week check-in on day 7, with the email already written: what's done, what's next, and the date you're on track for. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-midweek-checkin
+$49 once. Browser app. No subscription.
