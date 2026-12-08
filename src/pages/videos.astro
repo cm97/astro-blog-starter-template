@@ -297,7 +297,7 @@ const perSlide = Math.round((featured.seconds / featured.slides.length) * 1000);
 				<div class="ch-info">
 					<h1>Buzzyfly</h1>
 					<p class="ch-meta">{EXPLAINER_VIDEOS.length} videos · Official explainers</p>
-					<p class="ch-desc">Short explainers for the Buzzyfly system: $49 Digital System browser app, $15 Weekly Reset App, $29 Onboarding App, $19 Follow-Ups App. One-time. 30-day refund if you can't access the app or it isn't as described.</p>
+					<p class="ch-desc">Short explainers for the Buzzyfly apps: the $49 Digital System, the $15 Weekly Reset App, the $29 Onboarding App and the $19 Follow-Ups App. Browser apps, one-time payment, no download. 30-day refund if you can't get into the app or it isn't what the listing described.</p>
 				</div>
 			</div>
 
@@ -326,7 +326,7 @@ const perSlide = Math.round((featured.seconds / featured.slides.length) * 1000);
 						</div>
 					</div>
 					<h2 class="video-title">{featured.title}</h2>
-					<p class="video-stats">Buzzyfly · {featured.views} views · {featured.published}</p>
+					<p class="video-stats">Buzzyfly · {fmtTime(featured.seconds)}</p>
 				</div>
 
 				<aside class="sidebar">
@@ -340,7 +340,7 @@ const perSlide = Math.round((featured.seconds / featured.slides.length) * 1000);
 								</div>
 								<div>
 									<p class="qtitle">{v.title}</p>
-									<p class="qmeta">Buzzyfly · {v.views} views · {v.published}</p>
+									<p class="qmeta">Buzzyfly · {fmtTime(v.seconds)}</p>
 								</div>
 							</a>
 						))}
@@ -362,7 +362,7 @@ const perSlide = Math.round((featured.seconds / featured.slides.length) * 1000);
 							</div>
 						</div>
 						<p class="vtitle">{v.title}</p>
-						<p class="vmeta">Buzzyfly · {v.views} views · {v.published}</p>
+						<p class="vmeta">Buzzyfly · {fmtTime(v.seconds)}</p>
 					</a>
 				))}
 			</div>

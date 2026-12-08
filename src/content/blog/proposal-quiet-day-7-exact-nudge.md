@@ -89,6 +89,6 @@ Checking next week keeps the calendar blocked and the cash maybe. The day-7 nudg
 
 You can paste it today. It works until a slammed Thursday. Then the day-7 file sits, the start date stays blocked, and Friday arrives with the maybe still open because silence felt safer than sending.
 
-The day-3, day-5, day-7 and day-14 proposal follow-ups and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save this day-7 nudge as one of your own emails, so the quiet proposal still gets a next date when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The day-3, day-7 and day-14 proposal follow-ups and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save this day-7 nudge as one of your own emails, so the next email is ready to copy when delivery is on fire. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)

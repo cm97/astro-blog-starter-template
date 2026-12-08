@@ -26,6 +26,8 @@ const BANNED = [
 	["rule 5: there is no $97 bundle", /\$97\b|complete business bundle/i],
 	["no outcome promises", /reply-generating/i],
 	["products are web apps, not zip files", /\bin the zip\b/i],
+	// The videos page once showed made-up counts like `views: "9.4K"` and `published: "5 hours ago"`.
+	["no invented view counts or dates", /\bviews:\s*["'`]\d|\bpublished:\s*["'`]\d+ (hours?|days?|weeks?) ago/i],
 ];
 // Rule 3: the owner's inbox never appears on public pages.
 const PUBLIC = ["src/pages/", "src/components/", "src/layouts/", "src/content/"];

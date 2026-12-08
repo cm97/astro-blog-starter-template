@@ -8,86 +8,80 @@ export type ExplainerVideo = {
 	poster: string;
 	slides: ExplainerSlide[];
 	script: string;
-	views: string;
-	published: string;
 };
 
-// Product facts: Digital System $49 browser app, Weekly Reset $15, Onboarding App $29, Follow-Ups App $19. One-time. 30-day refund if you can't get into the app or it isn't as described.
+// What each explainer says on screen and reads aloud. It has to match the
+// live store: the $49 Digital System is a browser app (no download), the
+// $15/$19/$29 apps are sold on their own and also inside the $49 app (the
+// rendered video files predate 2026-11-03 and still say "coming soon"; the
+// live narration and scenes here say they're sold on their own), and the
+// refund rule is the one in CLAUDE.md. No view counts or upload dates: there
+// is no real audience data for these.
 export const EXPLAINER_VIDEOS: ExplainerVideo[] = [
 	{
 		slug: "meet-buzzyfly",
 		title: "Meet Buzzyfly — the $49 Digital System that holds a slammed week",
-		description: "Browser app for coaches and solo service providers. Today screen, onboarding, weekly reset, follow-ups. One-time $49.",
+		description: "A browser app for coaches and solo service providers: who to follow up with today, the email to send, onboarding for new clients and your Monday reset. One-time $49. No download.",
 		seconds: 32,
-		poster: "/videos/whats-inside-the-app.svg",
-		views: "9.4K",
-		published: "5 hours ago",
+		poster: "/videos/meet-buzzyfly.svg",
 		slides: [
-			["SYSTEM", "$49 one-time", "Browser app. No download."],
+			["SYSTEM", "$49 one-time", "A browser app. No download."],
 			["TODAY", "Who needs you", "And the email to send."],
-			["REFUND", "30 days", "If you can't access the app."],
+			["REFUND", "30 days", "If you can't get in or it isn't as described."],
 		],
-		script: "Buzzyfly is the forty-nine dollar Digital System. A browser app for coaches and solo service providers. It shows who to follow up with today and gives you the email. One-time payment. Opens after checkout.",
+		script: "Buzzyfly is the forty-nine dollar Digital System. A web app that opens in your browser, on your phone or computer. It shows who to follow up with today and fills in the email. New clients get the same onboarding every time. One-time payment. Thirty-day refund if you can't get into the app or it isn't what the listing described.",
 	},
 	{
 		slug: "whats-inside-the-app",
-		title: "Inside the $49 Digital System — Today, onboarding, reset, follow-ups",
-		description: "What the browser app does: follow-ups, onboarding steps, weekly reset.",
+		title: "Inside the $49 app — Today, clients, emails, reset, pricing",
+		description: "A tour of the Digital System's screens. Your data stays in your browser. No subscription.",
 		seconds: 28,
-		poster: "/videos/weekly-reset.svg",
-		views: "7.8K",
-		published: "1 day ago",
+		poster: "/videos/whats-inside-the-app.svg",
 		slides: [
-			["TODAY", "Due now", "Follow-up or onboarding step."],
-			["ONBOARD", "10 steps", "Same for every new client."],
-			["RESET", "Monday plan", "20-minute weekly reset."],
+			["TODAY", "One screen", "Follow-ups and onboarding steps due."],
+			["EMAILS", "Filled in for you", "Copy it, send it yourself."],
+			["RESET", "Monday, 20 minutes", "Score your tasks. Pick your #1."],
 		],
-		script: "Inside the forty-nine dollar Digital System. Today screen, onboarding plan, weekly reset and follow-up emails. Open it in your browser. One-time payment. No subscription.",
+		script: "Inside the forty-nine dollar app. The Today screen shows the follow-ups and onboarding steps that are due. The email writer fills in each client's name and project, and you copy and send it yourself. The Monday reset takes twenty minutes and picks your number one task. One-time payment. No subscription.",
 	},
 	{
 		slug: "weekly-reset",
-		title: "Weekly Reset App — $15 for a 20-minute Monday",
-		description: "The Monday reset checklist. Sold on its own for $15 or inside the $49 system.",
+		title: "Weekly Reset — a 20-minute Monday that still works by Thursday",
+		description: "The Monday reset, a priority scorer, a Thursday check-in and a Friday close. Inside the $49 Digital System today. A $15 version is also sold on its own.",
 		seconds: 30,
-		poster: "/videos/onboarding-kit.svg",
-		views: "6.5K",
-		published: "2 days ago",
+		poster: "/videos/weekly-reset.svg",
 		slides: [
-			["MONDAY", "20-minute reset", "Clear, prioritize, plan."],
-			["SCRIPTS", "Ready to use", "Same way every week."],
-			["PRICE", "$15 one-time", "Or inside the system."],
+			["MONDAY", "20-minute reset", "Score tasks. Pick your #1."],
+			["THURSDAY", "5-minute check", "Catch the week before it slips."],
+			["INSIDE", "The $49 system", "Or $15 on its own."],
 		],
-		script: "The Weekly Reset App is fifteen dollars. A twenty-minute Monday checklist so your week still works by Thursday. Get it on its own, or inside the Digital System.",
+		script: "The weekly reset. Twenty minutes on Monday to score your tasks and pick your number one. A five-minute check on Thursday, and a Friday close that goes into your weekly log. It's inside the forty-nine dollar Digital System today. Or get it on its own for fifteen dollars.",
 	},
 	{
 		slug: "onboarding-kit",
-		title: "Client Onboarding App — $29 so week one is documented",
-		description: "10-step onboarding plan for every new client. $29 one-time.",
+		title: "Client onboarding — the same first ten days for every new client",
+		description: "A 10-step plan for each new client, the welcome, intake and kickoff emails filled in, and your own intake questions. Inside the $49 Digital System today. A $29 version is also sold on its own.",
 		seconds: 34,
-		poster: "/videos/follow-up-emails.svg",
-		views: "8.1K",
-		published: "3 days ago",
+		poster: "/videos/onboarding-kit.svg",
 		slides: [
 			["WEEK ONE", "10 steps", "Welcome. Intake. Kickoff."],
 			["SAME", "Every client", "No rebuild from memory."],
-			["PRICE", "$29 one-time", "Or inside the system."],
+			["INSIDE", "The $49 system", "Or $29 on its own."],
 		],
-		script: "The Client Onboarding App is twenty-nine dollars. Ten-step plan so every new client gets the same first week. Welcome, intake, kickoff — ready to use. Or get it inside the Digital System.",
+		script: "Client onboarding. A ten-step plan for every new client, with the welcome, intake and kickoff emails filled in. You write your intake questions once and reuse them. It's inside the forty-nine dollar Digital System today. Or get it on its own for twenty-nine dollars.",
 	},
 	{
 		slug: "follow-up-templates",
-		title: "Follow-Ups App — $19, emails ready to send",
-		description: "Follow-up emails for quiet leads and late invoices. $19 one-time.",
+		title: "Follow-ups — who to nudge today and the email to send",
+		description: "Follow-up dates worked out for leads, proposals and late invoices, with 9 follow-up emails filled in. Inside the $49 Digital System today. A $19 version is also sold on its own.",
 		seconds: 26,
-		poster: "/videos/meet-buzzyfly.svg",
-		views: "5.9K",
-		published: "4 days ago",
+		poster: "/videos/follow-up-emails.svg",
 		slides: [
-			["FOLLOW-UP", "Emails ready", "Quiet lead. Late invoice."],
-			["SEND", "Copy and send", "No writing from scratch."],
-			["PRICE", "$19 one-time", "Or inside the system."],
+			["FOLLOW-UP", "Dates worked out", "Quiet lead. Late invoice."],
+			["SEND", "Filled in for you", "Copy it and send it."],
+			["INSIDE", "The $49 system", "Or $19 on its own."],
 		],
-		script: "Follow-Ups App is nineteen dollars. Ready-to-send emails for quiet leads, proposals and late invoices. Copy, personalize, send. Or get them inside the Digital System.",
+		script: "Follow-ups. The app works out who is due today, for quiet leads, proposals and late invoices, and fills in the email. You copy it and send it yourself. It's inside the forty-nine dollar Digital System today. Or get it on its own for nineteen dollars.",
 	},
 ];
 
