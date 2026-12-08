@@ -3,12 +3,12 @@ title: "Client Follow-Up After No Response: Exact Day-1 Nudge You Send Today"
 seoTitle: "Client Follow-Up After No Response Day 1 Exact Nudge"
 description: "Paste-ready day-1 follow-up email and SMS for when a client or proposal goes quiet right after you send. Stops the lead from dying in your head."
 pubDate: 2026-11-25
-updatedDate: 2026-12-01
+updatedDate: 2026-12-08
 category: follow-up
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email. Lead follow-ups on days 1 and 6, proposal follow-ups on days 3, 7 and 14, plus onboarding and weekly reset so the process still exists on the weeks you are slammed. One-time."
+featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
 ---
 
 You hit send on the proposal or the intake request. Twenty-four hours later the thread is silent. You open the email to check, rewrite a longer version in your head, then close the tab because you do not know what to say that does not sound desperate.
@@ -50,6 +50,17 @@ Phone SMS version (under 160 chars):
 
 > Checking the [proposal/intake] landed. Still holding [date] for [scope]. Reply yes or release?
 
+## Concrete steps to run the day-1 today (even if slammed)
+
+1. Open the original thread. Confirm the sent time is within 36 hours. If older, still send but note the real delay.
+2. Copy the exact email above. Replace every bracket with the numbers from your log. No new sentences.
+3. Send from the same thread. Do not start a new email.
+4. Immediately mark the log “day 1 sent” and set a day-3 reminder titled with the name and “or release.”
+5. Close the tab. Do not refresh for 24 hours.
+6. If three quiet threads exist, send the two oldest first. Park the newest until tomorrow.
+7. Pre-write the day-3 line in the same log before you close the app. Thursday will not invent a different version.
+8. On the next weekly reset, move any item still silent past day 3 into the park or close column.
+
 ## What you do the minute it leaves
 
 1. Mark the status “day 1 sent” in the log.
@@ -71,6 +82,8 @@ Phone SMS version (under 160 chars):
 - Log the exact dollar amount or “no charge” on the same card. Missing numbers become missing cash later.
 - If three threads go quiet the same day, send day-1 to the two oldest before noon. Park the third until tomorrow morning.
 - Pre-write the day-3 line the same minute day-1 leaves so Thursday cannot invent a different version.
+- Time-box the whole send to 4 minutes. If it takes longer you are rewriting instead of sending.
+- Screenshot the sent message and drop it in the same note. The proof lives next to the log.
 
 ## Fill-in after every send
 
