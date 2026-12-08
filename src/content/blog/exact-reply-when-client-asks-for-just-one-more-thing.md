@@ -5,7 +5,7 @@ pubDate: 2026-12-08
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
-featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
+featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email, plus a 10-step onboarding plan and a 20-minute Monday reset. One-time."
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 ---
 
@@ -52,7 +52,7 @@ Send it the same day. Waiting turns a 90-second boundary into a two-day negotiat
 
 You forget the original line. You invent a new price under pressure. You never write the next date, so the same client asks again next week and you say yes because you cannot remember you already said no.
 
-The reply has to sit next to the onboarding checklist and the weekly reset so a slammed afternoon still has the three lines and the log. That is the scope guard inside the Digital System, with the onboarding steps and the Monday reset in the same browser app.
+The reply has to sit next to the onboarding checklist and the weekly reset so a slammed afternoon still has the three lines and the log. The Digital System has a Scope guard set of emails (the outside-the-scope reply, confirm a change in writing, revisions used up), with the onboarding steps and the Monday reset in the same browser app. You can save these three lines there as your own email too.
 
 One-time payment. Yours to keep. Not a subscription. Opens in your browser after purchase. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 

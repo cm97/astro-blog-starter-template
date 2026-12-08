@@ -701,6 +701,8 @@ unlock key for the $49 Digital System that you create for them.
 | P14 | Abbey Ashley, founder of [The Virtual Savvy](https://thevirtualsavvy.com/) (VA training), host of [Work From Anywhere with The Virtual Savvy](https://podcasts.apple.com/us/podcast/work-from-anywhere-with-the-virtual-savvy/id1877168630) | Women starting and growing virtual assistant businesses | New VAs set up their client systems from scratch: proposals, onboarding, invoices. A ready follow-up list fits that first-year setup. | [thevirtualsavvy.com/contact](https://thevirtualsavvy.com/contact) | PP14 below | not sent (found 2026-12-03) |
 | P15 | Ben Robinson, founder of [Bookkeeper Launch](https://bookkeepers.com/bookkeeper-launch/) ([bookkeepers.com](https://bookkeepers.com/our-story/)) | People starting virtual bookkeeping businesses | His program teaches "systems, and marketing" alongside bookkeeping. New bookkeepers need to follow up on proposals and onboard clients. | [bookkeepers.com/contact](https://bookkeepers.com/contact) | PP15 below | not sent (found 2026-12-03) |
 | P16 | Michael Palmer, host of [The Successful Bookkeeper podcast](https://www.thesuccessfulbookkeeper.com/podcast) | Bookkeeping firm owners | His guests talk about systems for running the firm (Ben Robinson was EP60). Client onboarding and chasing late documents fit the app. | [thesuccessfulbookkeeper.com/contact](https://www.thesuccessfulbookkeeper.com/contact) | PP16 below | not sent (found 2026-12-03) |
+| P17 | Colie James, [coliejames.com](https://coliejames.com/) (Dubsado Certified Specialist, client-experience and workflow coaching for photographers, with a [podcast](https://coliejames.com/podcast)) | Photographers setting up their client workflow | She teaches inquiry-to-booking systems and client emails. Buzzyfly's follow-ups and onboarding plan suit photographers who aren't ready for a full CRM setup. | [coliejames.com/contact](https://coliejames.com/contact) | PP17 below | not sent (found 2026-12-08) |
+| P18 | Erin and Ben Youngren, [The Youngrens](https://theyoungrens.com/photographers/creativerising/cr-107/), hosts of the [Creative Rising podcast](https://podcasts.apple.com/us/podcast/creative-rising/id1464017907) | Wedding and portrait photographers | Their episode 107 is about following up on inquiries several times over 30 to 60 days, which is the app's Today list. | contact page on theyoungrens.com (it blocked our checker with a 403; open it in a browser) or their listed Facebook group | PP18 below | not sent (found 2026-12-08) |
 
 ### Partner pitches (role 12)
 
@@ -785,6 +787,16 @@ Subject: A small tool for onboarding and follow-ups, to review
 Hi Michael, your show is about running a bookkeeping firm with good systems. I make Buzzyfly, a small browser app for solo service businesses: each day it lists who needs a follow-up or an onboarding step, and the email is already written with their name and project. They copy it and send it from their own inbox. Client data stays in the browser. I'd like to give you a free copy to try, no obligation. If it suits your listeners, I'd offer a referral share on terms we agree. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=successfulbookkeeper&utm_medium=partner&utm_campaign=partner-successfulbookkeeper
 Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
 
+**PP17 (Colie James).**
+Subject: A lighter follow-up tool for photographers not ready for a CRM
+Hi Colie, you help photographers build their client systems in Dubsado. Some of the photographers you talk to aren't ready for a full CRM yet but still lose inquiries to slow follow-up. I make Buzzyfly, a small browser app: it lists who needs a follow-up today and has the email ready with their name and project, from the first inquiry recap to day 3, 7 and 14 proposal follow-ups and a 10-step onboarding plan. They copy it and send it from their own inbox. I'd like to give you a free copy to review, no obligation, and a referral share on terms we agree if you'd point people to it. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=coliejames&utm_medium=partner&utm_campaign=partner-coliejames
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP18 (Erin and Ben Youngren, Creative Rising).**
+Subject: Your inquiry follow-up episode, as a daily list
+Hi Erin and Ben, your Creative Rising episode on turning inquiries into bookings made the case for following up several times over weeks. I make Buzzyfly, a browser app that puts those follow-ups on a Today list with the email already written: a recap after the first call, then the day 3, 7 and 14 proposal follow-ups, with the client's name and project filled in. The photographer copies it and sends it from their own inbox. I'd like to give you a free copy to try, no obligation, and a referral share on terms we agree if it suits your listeners. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=creativerising&utm_medium=partner&utm_campaign=partner-creativerising
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
 ## Newsletters (role 13)
 
 Checked on each newsletter's own booking page on 2026-11-03. Numbers are what the publisher
@@ -796,6 +808,16 @@ states, not ours. **Every one is paid placement: it needs the owner's yes and bu
 | N1 | The Freelance Gig | "12,000+ freelancers", weekly on Fridays; states 47.3% open rate, 4% click rate | "Bonus Points" link, **$27**: a link to a blog post or social post of ours | Participating Sponsor $197, Premier Headlining Sponsor $277, 4-issue packages $597 / $947 | [passionfroot.me/the-freelance-gig](https://www.passionfroot.me/the-freelance-gig) |
 | N2 | All Things Freelance Writing (founder Jessica Walrack) | Weekly jobs email to freelance writers; page states "over 7,400 subscribers" | Primary sponsorship, one week (image, up to 50 words, one link; price shown only at booking) | Primary sponsorship one month $1,500; LinkedIn sponsored post $600 | [passionfroot.me/all-things-freelance-writing](https://www.passionfroot.me/all-things-freelance-writing) |
 | N3 | Letters for Creatives (Celeste Tsang, Substack) | Creatives and writers; page states 634 subscribers, 35% open rate (page last updated 2025-02-03, so confirm) | Sponsorship from **$15** | Up to $80 | [celestetsang.substack.com/p/sponsorship](https://celestetsang.substack.com/p/sponsorship) |
+
+### Free guest-post outlets (no payment, found 2026-12-08)
+
+The owner said no paid ads, so these are free places to publish a useful article with one link.
+
+| # | Outlet | What they take | How to pitch | Cost |
+|---|---|---|---|---|
+| G1 | [Make a Living Writing](https://makealivingwriting.com/guest-post-guidelines/) | Guest posts for freelance writers on marketing, getting clients and the business of freelancing; they prefer about 1,200 words with first-hand, practical advice | Email editor@makealivingwriting.com with a headline and outline in the body (per their guidelines page) | Free. Their page says some guest posts are unpaid, and it lists no fee to submit |
+
+**G1 pitch (owner sends):** Headline: "The 3 follow-up emails freelance writers skip, and the exact words to send". Outline: day-3, day-7 and day-14 proposal follow-ups, the 1, 7 and 14 day overdue-invoice reminders, and how to keep them on one list. One link at the end: https://buzzyfly.com/overdue-invoice-email?utm_source=makealivingwriting&utm_medium=guest&utm_campaign=guest-malw (the free tool, not the store). The article must stand on its own as advice.
 
 Recommendation if the owner wants one cheap test: **N1 "Bonus Points" at $27**, linking the
 free tool post (people click free tools), with
