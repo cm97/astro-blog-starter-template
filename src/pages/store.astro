@@ -133,6 +133,7 @@ const FAQ: { q: string; a: string; link?: { href: string; label: string } }[] = 
 			.store-lede { max-width: 32em; margin: 0 auto 1.6em; color: rgb(var(--gray-dark)); font-size: 1.05em; }
 			.store-shot { margin: 2em auto 0; max-width: 460px; }
 			.store-shot img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 750; border-radius: 12px; border: 1px solid rgb(var(--gray-light)); box-shadow: 0 8px 24px rgba(15, 18, 40, 0.08); }
+			.store-shot figcaption { margin: 0.6em auto 0; max-width: 34em; font-size: 0.85em; color: rgb(var(--gray-dark)); text-align: center; line-height: 1.4; }
 			@media (max-width: 720px) { .store-shot { max-width: 320px; margin-top: 1.6em; } }
 			.store-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 90px; max-width: 100%; white-space: normal; text-align: center; padding: 1.4em 3.6em; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 800; font-size: 2.1em; text-decoration: none; box-shadow: 0 6px 18px rgba(35, 55, 255, 0.35); transition: background-color 0.15s ease-in-out, transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out; }
 			.store-cta:hover { background: var(--accent-dark); color: #fff; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 13, 138, 0.4); }
@@ -209,6 +210,7 @@ const FAQ: { q: string; a: string; link?: { href: string; label: string } }[] = 
 
 			<figure class="store-shot">
 				<img src="/images/today-dashboard.jpg" srcset="/images/today-dashboard-640.jpg 640w, /images/today-dashboard-960.jpg 960w, /images/today-dashboard.jpg 1200w" sizes="(max-width: 340px) calc(100vw - 34px), (max-width: 799px) 322px, 462px" width="1200" height="750" loading="lazy" alt="The Buzzyfly Today list with example clients: two follow-ups due, a proposal and a week-overdue invoice, each with a Write the email button." decoding="async" />
+				<figcaption>The app's Today list, shown with example clients: who to follow up with today, each with the email ready to copy.</figcaption>
 			</figure>
 
 			<div class="featured-wrap" id="digital-system">
