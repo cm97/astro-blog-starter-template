@@ -1,5 +1,6 @@
 ---
 title: "Proposal Quiet After 10 Days? Exact Close Email That Gets a Decision or Frees the Slot"
+seoTitle: "Proposal Quiet After 10 Days? The Exact Close Email"
 description: "Paste-ready close when a proposal sits silent for 10 days so you stop waiting and either get the yes or open the calendar."
 pubDate: 2026-12-08
 category: sales
@@ -15,7 +16,7 @@ Most people either send one more soft "just checking in" or quietly leave the fi
 
 The reply that ends the silence is one clear close: reply by [date] or I release the start date. No new pitch. No apology.
 
-Run this the next time a proposal hits day 10. It takes under five minutes. If you want the same close sitting next to the day-3 and day-7 nudges and the Monday reset, that is the Digital System, $49.
+Run this the next time a proposal hits day 10. It takes under five minutes. If you want the day-3, day-7 and day-14 proposal follow-ups (day 14 closes the loop) written for you next to the Monday reset, that is the Digital System, $49. You can save this day-10 close there as one of your own emails.
 
 ## Why another soft nudge loses the month
 

@@ -8,7 +8,7 @@ category: follow-up
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
+featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email, plus a 10-step onboarding plan and a 20-minute Monday reset. One-time."
 ---
 
 You hit send on the proposal or the intake request. Twenty-four hours later the thread is silent. You open the email to check, rewrite a longer version in your head, then close the tab because you do not know what to say that does not sound desperate.
