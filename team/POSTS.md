@@ -629,3 +629,28 @@ The Buzzyfly Digital System's onboarding plan puts a mid-week check-in on day 7,
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-midweek-checkin
 $49 once. Browser app. No subscription.
+
+### rush-request-unpaid | ready | facebook: professional portfolio
+Image: none
+Client went quiet for two months. Invoice still unpaid. Now it's December and they need something rushed.
+
+You're in the strongest spot you'll be in all year. Reply kindly and set the terms:
+
+"Happy to help. Before I start, could you settle invoice [#]? Because this is a rush over the holidays, I'll need payment upfront, and I can deliver by [date]."
+
+Don't discount the rush to win them back. If they pay, you've lost nothing.
+
+Need the reminder for that old invoice? Our free writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=rush-request-unpaid
+
+### just-checking-in | ready | facebook: professional portfolio
+Image: none
+"Just checking in" gets ignored because there's nothing to answer.
+
+Ask one question they can answer in a few words:
+Day 3: "Did the proposal make sense? Is there a line you'd like me to explain?"
+Day 7: "Is [start date] still the plan, or has the timing moved?"
+Day 14: "Shall I close this for now? Happy to reopen whenever suits."
+
+Buzzyfly puts each one on your Today list on the right day, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=just-checking-in
