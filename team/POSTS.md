@@ -429,7 +429,7 @@ Writing a proposal email and it's turning into an essay? Keep it short. This is 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-send
 $49 once, no subscription.
 
-### weekly-reset-free-tool | ready | facebook: professional portfolio
+### weekly-reset-free-tool | posted 2026-12-09, id 1115192551682116_122152119921356277 | facebook: professional portfolio
 Image: none
 Monday already feels behind by 10am? A short reset first thing makes the week easier to steer.
 

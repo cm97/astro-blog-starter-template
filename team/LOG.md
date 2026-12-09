@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-09 social-poster: posted weekly-reset-free-tool to Facebook "professional portfolio" (1115192551682116_122152119921356277) | claims checked against public/tools/weekly-reset.html | -
 2026-12-09 sales-a: 6 new real leads L65 to L70 with replies R65 to R70 (UK overdue retainer, Upwork late pay, "just checking in" ignored, small follow-ups slipping, ghost-then-December-rush, hard negotiators), FAQ, scoreboard rows for 8 posts since 12-04, 2 posts queued (rush-request-unpaid, just-checking-in), ad set still parked (#430) | December posts are mostly about getting paid before the break and rush requests; follow-up threads keep asking what to say on day 3/7/14 | owner: post R69 and R67 (0 of 70 replies posted so far); confirm the 11-25 Stripe orders
 SECURITY: 2026-12-09 three more blog commits went straight to main without a PR (d6055f1, 5506b12, cbc11a8). Checked: no banned items, only the 4 allowed Stripe links. Route posts through a PR.
 2026-12-09 Test team: 20 of 20 checks pass after fixes (scripts/test-team.cjs, local D1, Playwright 375/1280). Fixed: /videos/ footer separators at contrast 1.32 (dark on the dark footer, missed by #402), and two outcome promises in direct-push posts ("the follow-up still happens", "stops scope creep without losing the client"). Stripe connector still refused.
