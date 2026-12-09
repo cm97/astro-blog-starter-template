@@ -3,6 +3,36 @@
 Proof the product works as the listing says. Rerun this before any ad or big
 push, and after any change to `/app`. Add the newest run at the top.
 
+## 2026-12-09, Test team: 20 daily checks
+
+How: `node scripts/test-team.cjs <system-key> <reset-key>` against a local
+`wrangler dev` (local D1 with every migration, test keys in the LOCAL
+`download_tokens` only, Playwright at 375px and 1280px, an uncommitted config copy
+without the `ai` binding). The Stripe connector refused its saved sign-in again, so check 16 read `src/`.
+
+| # | Check | Result | Evidence |
+|---|---|---|---|
+| 1 | Lock | PASS | `/app` with no key or a bad key: 402. The system key opens `/app`. A $15 key opens only `/app/reset`, and the other three stay at 402. |
+| 2 | Today list | PASS | Proposal 5 days ago: "First proposal follow-up". Invoice due 9 days ago: overdue. New client today: "Send the welcome email" and "Send the intake questions" only. |
+| 3 | Email writer | PASS | All 21 emails fill in name, project and sign-off, with no raw `{placeholders}`. |
+| 4 | Copy / open in email app | PASS | The clipboard and the `mailto:` link carry the same filled subject and body. |
+| 5 | Mark sent | PASS | The item clears from Today. The client page shows "Second proposal follow-up" next. |
+| 6 | Weekly reset counts | PASS | 1 open invoice ($800), 1 follow-up due, 2 onboarding steps, matching the test clients. |
+| 7 | Scope and proposal replies | PASS | All 6 open and fill. |
+| 8 | Pricing maths | PASS | App: $72/h, $1,300 and $750, then $94, $1,700 and $950 at 80k. `/hourly-rate-calculator` gives $72, then $94. |
+| 9 | Data, backup, restore | PASS | Clients survive reload. The backup has 3 clients and the sign-off. Restore works. |
+| 10 | Smaller apps | PASS | The system key opens all 3 (200) with the right edition. Follow-Ups (9 emails) and Onboarding (6) share the clients. Reset has no emails. |
+| 11 | Phone 375px | PASS | No sideways scroll and 0 targets under 44px on 15 pages: `/`, `/store`, a post, `/app`, `/pt/`, `/pt/store`, `/fr/`, `/fr/store`, `/blog/`, `/demo`, `/videos/`, `/tools/` and the 3 free tools. |
+| 12 | Desktop 1280px | PASS | No sideways scroll and no JS errors on the same 15 pages. |
+| 13 | Accessibility | PASS (fixed) | `/videos/` (new in the harness) had footer "·" separators in dark grey on its near-black footer (contrast 1.32). #402 lightened the footer links but missed these. They are now #aaa at full opacity. After the fix: one H1, no heading skips, no missing alt, no low contrast and a focus ring, on all 15 pages at both widths. |
+| 14 | Speed | PASS | `/` is 137 KB over 19 requests and `/store` 142 KB over 21 (fonts and images included). DOM-ready in about 0.5 s on a simulated slow line. |
+| 15 | Links | PASS | 178 internal links from `/`, `/store`, `/blog/` and 121 posts: 0 broken (`/kids` gives 503 locally only, because it is the KIDS worker). Every post ends on a buy link or `/store`. |
+| 16 | Buy path | PASS (links only) | `src/` has only the 4 links rule 5 allows (`bJebJ3…` ×197, `5kQ7sN…`, `fZubJ3…`, `3cI8wR…`), and `check-live-rules` passes. Each `/buy/<id>` gives a 302 to its own link. The Stripe connector refused its sign-in. |
+| 17 | Thank-you page | PASS | Paid test session: "Your app is ready." and `/app` opens. Unknown session: "Checking your payment…", then "We can't confirm this payment yet." Missing session: "Already bought a Buzzyfly app?". |
+| 18 | Copy check | PASS (fixed) | 4 posts were pushed straight to main (2f39609, 6ada98a, 5a5a7b3, 4d53451). `client-follow-up-after-no-response-day-1-exact-nudge` promised "the follow-up still happens"; it now says you send it yourself. `exact-reply-when-client-asks-for-just-one-more-thing` had a description promising it "stops scope creep without losing the client"; it now just describes the reply. The other two match the app (the "Scope guard" email group is real). |
+| 19 | Rules check | PASS | `check-live-rules` passes, including the new no-invented-views guard. No "instant" claims, no `eVq4gB` or `bJeeVf`, no $97, no `coachmanager@` in rendered HTML, and one refund wording. `/videos/` still shows durations, not view counts. |
+| 20 | Search check | PASS | 154 sitemap URLs, all 200: one title, one description and one H1 each, with no duplicates. JSON-LD on 130. |
+
 ## 2026-12-08, Test team: 20 daily checks
 
 How: `node scripts/test-team.cjs <system-key> <reset-key>` against a local
@@ -185,36 +215,6 @@ binding. The Stripe connector refused its saved sign-in again, so check 16 read 
 | 18 | Copy check | PASS (fixed) | 8 commits went straight to main. The 4 homepage and store commits only make the $49 buttons bigger. Of the 4 posts, `exact-email-raise-rates-current-clients` implied the app has a rate-raise email, which it doesn't; it now says to save that email as your own. `onboarding-checklist-20-minute-solo-coach` called the post's checklist "the same" as the app's; it now names the app's 10-step plan. `client-quiet-before-holidays-exact-close` dropped a "still gets the next message" promise. The fourth matches the app. |
 | 19 | Rules check | PASS | `check-live-rules` passes. No "instant" claims, no `eVq4gB` or `bJeeVf` link, no $97, no "zip", no `coachmanager@` in rendered HTML, one refund wording, and the liability section is present. |
 | 20 | Search check | PASS (fixed) | 141 sitemap URLs, all 200: one title, one description and one H1 each, with no duplicates. Fixed: the sitemap listed `/products/` (a 301 to `/store`) and the 3 free tools as `.html` URLs that redirect (307). Their canonical tags pointed at the redirects too. All now use the final URLs. |
-
-## 2026-12-02, Test team: 20 daily checks
-
-How: same as 2026-12-01 (local D1 with every migration, test keys in the LOCAL
-`download_tokens` only, Playwright at 375px and 1280px, an uncommitted config copy
-without the `ai` binding). The Stripe connector refused its saved sign-in again, so
-check 16 read `src/`.
-
-| # | Check | Result | Evidence |
-|---|---|---|---|
-| 1 | Lock | PASS | `/app` with no key or a bad key: 402. The system key opens `/app`. A $15 key opens only `/app/reset`, and the other three stay at 402. |
-| 2 | Today list | PASS | Proposal 5 days ago: "First proposal follow-up". Invoice due 9 days ago: "a week overdue". New client today: welcome and intake only. |
-| 3 | Email writer | PASS | All 21 emails fill in name, project, date and sign-off, with no raw `{placeholders}`. |
-| 4 | Copy / open in email app | PASS | The clipboard and the `mailto:` link carry the same filled subject and body. |
-| 5 | Mark sent | PASS | The item clears. "Second proposal follow-up" comes up next. |
-| 6 | Weekly reset counts | PASS | 1 open invoice ($800), 1 follow-up due, 2 onboarding steps, matching the test clients. |
-| 7 | Scope and proposal replies | PASS | All 6 open and fill. |
-| 8 | Pricing maths | PASS | App: $72/h, $1,300 and $750, then $94, $1,700 and $950 at 80k. `/hourly-rate-calculator` gives $72, then $94. |
-| 9 | Data, backup, restore | PASS | Clients survive reload. The backup has 3 clients and the sign-off. Restore works. |
-| 10 | Smaller apps | PASS | The system key opens all 3 (200) with shared clients. Follow-Ups has 9 emails, Onboarding 6, and Reset shows Monday, This week and Log. |
-| 11 | Phone 375px | PASS | No sideways scroll and 0 targets under 44px on `/`, `/store`, a post, `/app`, `/pt/`, `/pt/store`, `/fr/store`, `/blog/` and the free tools. The homepage Today screenshot loads (313px wide), and the first $49 link is at the top of the page. |
-| 12 | Desktop 1280px | PASS | No sideways scroll and no JS errors on `/`, `/store`, a post, `/app` and `/fr/store` (`lang=fr`, one H1). |
-| 13 | Accessibility | PASS | One H1, no heading skips, no missing alt text, no low contrast found (the footer contrast fix in #368 holds), and focus rings show. |
-| 14 | Speed | PASS | `/` is 90 KB over 10 requests and `/store` 39 KB over 11. DOM-ready in about 1.5 s on a simulated slow line. |
-| 15 | Links | PASS | 172 internal links from `/`, `/store`, `/blog/` and 105 posts: 0 broken (`/kids` gives 503 locally only, because it is the KIDS worker). Every post ends on a buy link or `/store`. |
-| 16 | Buy path | PASS (links only) | `src/` has only the 4 links rule 5 allows (`bJebJ3…` ×166, `5kQ7sN…`, `fZubJ3…`, `3cI8wR…`), and `check-live-rules` passes. Each `/buy/<id>` goes to its own link. The new demo offer (#374) reuses the demo bar's $49 link. The Stripe connector refused its sign-in. |
-| 17 | Thank-you page | PASS | Paid test session: "Your app is ready." and `/app` opens. Unknown session: "Checking your payment…", then "We can't confirm this payment yet." Missing session: "Already bought a Buzzyfly app?". |
-| 18 | Copy check | PASS (fixed) | 5 posts were pushed straight to main (1d21333, 26dd495, 6a90cbe, e6526f9, f870653). `proposal-that-closes` said its day-3/day-6 notes are "the same set" as the app's; it now gives the app's real days 3, 7 and 14. `client-asks-to-move-kickoff-after-deposit-exact-reply` said the app keeps "the start date locked", which it doesn't do; it now says the date and next steps sit in one plan. `end-of-day-10-minute-scan-unpaid-and-quiet` said "the sends still happen"; it now says the list is waiting and you send each email yourself. The other two match the app. |
-| 19 | Rules check | PASS | `check-live-rules` passes. No "instant" claims, no `eVq4gB` or `bJeeVf` link, no $97, no "zip", no `coachmanager@` in rendered HTML, one refund wording, and the liability section is present. |
-| 20 | Search check | PASS | 108 pages: one title, one description and one H1 each, with no duplicates. JSON-LD on 107 (not on the `/blog/` index). The new post's seoTitle is 53 characters. |
 
 ## 2026-11-02, SEO Master: $49 Digital System, full buyer walk-through
 

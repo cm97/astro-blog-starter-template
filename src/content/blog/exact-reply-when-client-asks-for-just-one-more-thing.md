@@ -1,6 +1,6 @@
 ---
 title: "Exact Reply When a Client Asks for Just One More Thing"
-description: "The three-line reply that stops scope creep without losing the client — plus the checklist that keeps the rest of the week from sliding."
+description: "The three-line reply for when a client asks for just one more thing, plus a checklist for the rest of the week."
 pubDate: 2026-12-08
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
