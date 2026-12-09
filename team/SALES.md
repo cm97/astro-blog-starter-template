@@ -54,7 +54,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | interested-but-not-yet, when-to-let-a-client-go | Facebook: professional portfolio | 2026-12-02, 2026-12-03 | ? | ? | ? |
 | cartoon-was-it-the-price, cartoon-scattered-feedback | YouTube Shorts | 2026-12-02, 2026-12-03 | ? | ? | ? |
 | paid-before-the-holidays, texted-changes | Facebook queue (POSTS.md, added 2026-12-04) | not posted yet | - | - | - |
-| Community replies R1 to R64 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| onboarding-pack-free-tool, milestone-payments, first-freelance-setup, pricing-image | Facebook: professional portfolio | 2026-12-04..08 | ? | ? | ? |
+| demo-video-revisions, demo-video-change-order, demo-video-lead-recap, cartoon-midweek-checkin | YouTube Shorts | 2026-12-04..08 | ? | ? | ? |
+| rush-request-unpaid, just-checking-in | Facebook queue (POSTS.md, added 2026-12-09) | not posted yet | - | - | - |
+| Community replies R1 to R70 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-11-10) | YouTube Shorts, Instagram Reels, Facebook video | 2026-11-03 to 11-10 | site views 11-03..11-10: youtube 27, facebook 6, google 23, direct 61, other 9. YouTube views: proposal 3, invoice 0, scope 18, onboarding 4, pricing 7. Instagram insights: not available (permission) | 1 (direct) | 0 |
@@ -136,6 +139,12 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L62 | ~2026-12-03 (past week) | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yboljb/how_do_you_word_revision_limits_so_new_clients/) | "How do you word revision limits so new clients don't feel like you're being rigid?" | hot | R62 | draft, owner posts |
 | L63 | ~2026-12-02 (past week) | [r/Solopreneur](https://www.reddit.com/r/Solopreneur/comments/1yawz8q/how_do_you_keep_track_of_who_you_owe_a_followup_to/) (also in [r/salestechniques](https://www.reddit.com/r/salestechniques/comments/1yawzpd/how_do_you_keep_track_of_who_you_owe_a_followup_to/)) | "How do you keep track of who you owe a follow-up to? Been running my own thing for a while now (3 years) and the thing that keeps costing me is following up" | hot | R63 | draft, owner posts |
 | L64 | ~2026-11-30 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1ya2g7l/when_you_send_a_catalog_or_a_quote_how_do_you/) | "When you send a catalog or a quote, how do you know the customer looked at it?" (may be research for a tool) | warm | R64 | draft, owner posts |
+| L65 | ~2026-12-04 (past week) | [r/smallbusinessuk](https://www.reddit.com/r/smallbusinessuk/comments/1ycnlz9/uk_client_has_gone_silent_and_wont_pay_an_overdue/) | "UK client has gone silent and won't pay an overdue invoice ... on a monthly retainer with a financial services firm for most of this year" | hot | R65 | draft, owner posts |
+| L66 | ~2026-12-07 (past week) | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yftwh2/freelancers_how_do_you_manage_late_payments_and/) | "Freelancers, how do you manage late payments and unpaid invoices?" | warm | R66 | draft, owner posts |
+| L67 | ~2026-12-07 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yftarw/what_followup_message_actually_gets_a_reply_when/) | "What follow-up message actually gets a reply ... Generic follow-ups like 'just checking in' seem to get ignored" | hot | R67 | draft, owner posts |
+| L68 | ~2026-12-07 (past week) | [r/smallbusinessowner](https://www.reddit.com/r/smallbusinessowner/comments/1yfv52b/how_do_you_stop_small_follow_ups_from_slipping/) | "How do you stop small follow ups from slipping through ... all tiny follow up after client calls, quotes and invoices" | hot | R68 | draft, owner posts |
+| L69 | ~2026-12-06 (past week) | [r/freelancing](https://www.reddit.com/r/freelancing/comments/1yep1gq/client_ghosts_for_two_months_then_drops_a/) | "Client ghosts for two months then drops a December rush request. Sent the final invoice for phase one back in October. Radio silence on phase two." | hot | R69 | draft, owner posts |
+| L70 | ~2026-12-08 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yg8m0t/clients_who_negotiate_the_hardest_always_seem_to/) | "Clients who negotiate the hardest always seem to pay late and expand scope. How do you protect yourself without losing the work?" | hot | R70 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -622,6 +631,59 @@ A reply tells you far more than an open-tracking pixel. And sending the quote as
 
 Best two to post first this round: **R60** (timely, December, and they own a service business) and **R63** (exactly the problem the Today list solves).
 
+### Draft replies, round 13 (team A, role 4, 2026-12-09)
+
+Found 2026-12-09 by web search limited to the past week; redirect links resolved to the real
+post URLs by exact-title search. Same limits: titles and snippets only, the owner checks each
+thread and the sub's rules. No links on Reddit. Skipped: a tool launch, a "first client" post
+(not our problem), and a $3,800 unpaid post with no date we could confirm.
+
+**R65 (L65, UK retainer client gone silent on an overdue invoice).**
+For a business-to-business debt in the UK you have more leverage than it feels like:
+1. Pause retainer work today, politely: "I'm pausing work on [project] until invoice [#] is settled. Happy to restart as soon as it's paid."
+2. Send a formal reminder that names the Late Payment of Commercial Debts (Interest) Act 1998. You can claim statutory interest (8% over the Bank of England base rate) plus a fixed £40 to £100 per invoice depending on its size. Saying you will add it usually gets an answer.
+3. Go over your contact's head: email their finance or accounts team directly with the invoice attached. Silence is often one person, not the company.
+4. If 14 days pass, send a letter before action, then Money Claim Online (England and Wales) for small amounts. Many firms pay at the letter stage.
+Check the exact figures on gov.uk before you send. It's not legal advice, just what usually moves it.
+
+**R66 (L66, managing late payments as a freelancer).**
+What stopped most of mine from going late:
+- Deposit or milestone payments before work starts, so you're never owed the whole thing.
+- Reminders on a fixed schedule, not when you remember: a friendly note on the due date, a firmer one a week late, a final one at two weeks with a date work pauses.
+- Every invoice has a due date and a named person who approves it.
+- On Upwork, keep everything in fixed-price milestones funded up front. Don't start a milestone that isn't funded.
+The schedule matters more than the wording. Most late payers are disorganised, not hostile.
+
+**R67 (L67, follow-ups that actually get a reply).**
+"Just checking in" gets ignored because there's nothing to answer. Ask one question they can answer in a few words:
+- Day 3: "Did the quote make sense? Is there a line you'd like me to explain?"
+- Day 7: "Is [start date] still the plan, or has the timing moved?"
+- Day 14: "Shall I close this for now? Happy to reopen whenever suits."
+The last one often gets a reply, because "close it" is easy to say yes or no to. Each message should be short enough to read on a phone.
+
+**R68 (L68, small follow-ups slipping through the cracks).**
+The small ones slip because they never get a date. What fixed it for me:
+- End every call, quote or invoice by writing one line: who, what's next, when.
+- One list sorted by date, checked first thing every morning. Not the inbox.
+- Have your 4 or 5 most common follow-ups already written, so sending one takes a minute.
+- Once a week, 20 minutes to clear anything older than a week: send it, reschedule it or drop it.
+It's boring, but the list you look at daily beats any clever system you don't.
+
+**R69 (L69, client who ghosted then wants a December rush).**
+You're in the strongest position you'll be in all year: they need you now. Something like:
+"Happy to help with phase two. Before I start, could you settle invoice [#] from October? Because this is a rush over the holidays, I'll need [50% / full payment] upfront and the timeline is [date]."
+Don't discount the rush to win them back. If they pay the old invoice, you've lost nothing. If they won't, the rush job would have gone the same way.
+
+**R70 (L70, hard negotiators who pay late and expand scope).**
+You don't have to turn them away. Just set the terms they test before you start:
+- Deposit before kickoff, milestones after. Hard negotiators respect the paperwork.
+- Write the scope as a list of what's included and what isn't, with the price of extras.
+- When they ask for more, reply the same day: "Happy to. That's outside the agreed scope, so it's [price]. Shall I add it?"
+- If they push hard on price, trade scope for price ("I can do it for that if we drop [item]") rather than cutting your rate.
+Clients who argue price but accept firm terms are often fine. The ones who won't accept a deposit tell you early.
+
+Best two to post first this round: **R69** (timely and specific) and **R67** (exactly the follow-up problem the app's day 3, 7 and 14 emails cover).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -673,6 +735,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-02:** 0 businesses added. Questions answered above. No cold notes drafted.
 
 **2026-12-04:** 0 businesses added. Questions answered above. No cold notes drafted.
+
+**2026-12-09:** 0 businesses added. Questions answered above (L65 to L70). No cold notes drafted.
 
 ## Partners
 
@@ -1030,9 +1094,17 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "I keep losing track of who I owe a follow-up." The core Buzzyfly problem, again in the buyer's own words.
 - "How do I know if they read my quote?" FAQ: you can't reliably. Follow up with an easy question instead.
 
+### Added 2026-12-09 (from L65 to L70)
+- "UK client gone silent on an overdue invoice." FAQ: pause work, name the Late Payment Act, email their finance team directly. Our free reminder writer drafts the email.
+- "Late payments as a freelancer." Same answer as L2 and L3: deposits, milestones and a fixed reminder schedule (due date, 1 week, 2 weeks), which the app's invoice reminders follow.
+- "'Just checking in' gets ignored." Post idea: just-checking-in (POSTS.md). Ask one easy question. The day-14 "shall I close this?" email is the easiest to answer.
+- "Small follow-ups slip through." The core Buzzyfly problem again: one dated list, checked daily.
+- "Client ghosted, now wants a December rush." Post idea: rush-request-unpaid (POSTS.md). Old invoice first, rush paid upfront.
+- "Hard negotiators pay late and expand scope." Covered by deposit-before-start and before-you-sign-scope. New angle: trade scope for price instead of cutting your rate.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked: the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-09): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg
