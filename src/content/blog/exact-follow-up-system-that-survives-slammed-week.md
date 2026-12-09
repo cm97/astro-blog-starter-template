@@ -1,0 +1,87 @@
+---
+title: "The Exact Follow-Up System That Survives a Slammed Week"
+description: "Know who to email today and the exact message to send so proposals and quiet clients do not die in your inbox."
+category: systems
+pubDate: Dec 09 2026
+featuredProductTitle: Buzzyfly Digital System
+featuredProductPrice: $49
+featuredProductDescription: Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed.
+featuredProductUrl: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+---
+
+You sent a proposal. The client said they would review it. Ten days later the thread is silent and you are drafting a new follow-up from memory while three other things are on fire.
+
+This is the failure mode. The follow-up does not die because you are bad at sales. It dies because the next step lives only in your head. On a slammed week the head is full. The proposal sits. Cash does not land.
+
+Here is the system that still runs when the week is already full.
+
+## The 6-step follow-up checklist that runs in 15 minutes
+
+Do this every weekday before you open the full inbox. Time box: 15 minutes.
+
+1. Open the list of open proposals and quiet clients. Write the next follow-up date next to each name if it is missing.
+2. Sort by date. Only the ones due today or overdue stay on the working list.
+3. For each name, pick the matching email from the set below. Fill the three blanks only: name, project, last date.
+4. Copy the draft. Send it from your normal email. Do not rewrite it.
+5. Mark the date sent and set the next reminder (usually +3 or +7 days).
+6. Close the list. The rest of the inbox waits.
+
+If you have more than five due today, run only the three oldest. Park the rest until tomorrow. Completing three is better than rewriting five and sending none.
+
+## Exact emails you can paste today
+
+**Day 3 after proposal (soft nudge)**
+
+Subject: Quick check on the [project] proposal
+
+Hi [Name],
+
+Sent the proposal on [date]. Wanted to make sure it landed and see if any questions came up while you reviewed it.
+
+Happy to answer anything specific or adjust the timeline if useful.
+
+[Your name]
+
+**Day 7 (clear next step)**
+
+Subject: Re: [project] proposal
+
+Hi [Name],
+
+Following up on the proposal from [date]. If it is still a fit, reply with any open questions and I will lock the start date.
+
+If timing has shifted, a one-line note is enough and I will close the file for now.
+
+[Your name]
+
+**Day 14 (final close)**
+
+Subject: Closing the [project] file
+
+Hi [Name],
+
+No reply on the proposal, so I am closing the file on my side. If the timing opens up later, reply here and we can restart from the same numbers.
+
+Either way works.
+
+[Your name]
+
+**Quiet active client (mid-project check)**
+
+Subject: Quick status on [project]
+
+Hi [Name],
+
+Checking in on [project]. On track for the next piece on [date]? Anything blocked on your side that I should know about?
+
+[Your name]
+
+## What still breaks when this only lives in your head
+
+The dates never get written. You open the inbox, see a new request, and the old proposal disappears. The Day 7 email gets rewritten three times and stays in drafts. By the time you remember, the client has already moved on or the project has drifted.
+
+A note in a folder still requires you to remember to open it. The $49 Digital System keeps the client list, the due dates, and 21 built-in emails in one browser app. Open Today, see who is due, copy the filled draft, send it from your own inbox, mark it done. The Monday reset sits next to it, so the follow-ups still happen on the weeks you are slammed.
+
+One-time. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+
+[Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
