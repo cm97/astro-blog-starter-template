@@ -2,7 +2,7 @@
 title: "The Monday Reset When You Are Already Behind"
 description: "A 20-minute Monday plan for the week that is already late — three priorities, client dates, and the two follow-ups that protect cash."
 pubDate: 2026-09-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-09
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -217,6 +217,34 @@ Tomorrow first: ________
 ```
 
 If a new fire arrives mid-reset, log it and finish the three. Do not switch.
+
+## Cash-protect blocks that survive a slammed Monday (add these)
+
+When the week is already late, these three blocks stop the biggest leaks before you touch delivery.
+
+1. **Open invoice scan (2 minutes).** List every invoice older than 7 days with the exact amount. If the list is not empty, priority 3 is the oldest one. Exact line to send:
+
+> Invoice for [deliverable] is still open. Due [date]. Attached again. Reply if the address is wrong or you need a new one.
+
+2. **Quiet proposal close (3 minutes).** Any proposal older than 10 days with no reply gets this line today:
+
+> Still want me to hold the [date] start, or should I release the slot? One line is enough.
+
+Log the send time. Next touch is Friday if no reply.
+
+3. **Paid client next-date lock (2 minutes).** For every paid client without a written next date, write one before you leave the reset. If you cannot name it, they get a one-line check today:
+
+> Quick status: next piece is [deliverable] on [date]. Anything blocked on your side?
+
+These three happen inside the existing 20 minutes. They do not add steps. They replace the blank spots where cash dies.
+
+Exact phone log for the three blocks:
+
+```
+Invoices >7 days: ________ amount ________
+Proposals >10 days: ________ sent [time]
+Clients no next date: ________ next date written or check sent
+```
 
 ## What still breaks if this only lives in your head
 
