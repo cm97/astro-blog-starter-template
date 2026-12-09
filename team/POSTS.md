@@ -654,3 +654,11 @@ Day 14: "Shall I close this for now? Happy to reopen whenever suits."
 
 Buzzyfly puts each one on your Today list on the right day, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=just-checking-in
+
+### demo-video-welcome | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-welcome.mp4
+Title: New client said yes? Send this welcome email the same day
+A new client said yes. Now they're waiting to hear what happens next. This is the real Buzzyfly app with sample clients: pick the client and "Welcome a new client", and it's written with their name and project: intake questions today, a kickoff call this week, a written summary with dates, and the start date. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-welcome
+$49 once, no subscription.
