@@ -143,6 +143,6 @@ If more than 36 hours have passed and you never sent day 1, send the same line t
 - When a partner needs to see it: “Holding [date] until [day 3]. Reply by then with yes or I release the slot.”
 - When the price is the only objection: restate the original number. Do not cut it. “Price stays [number]. Yes holds [date].”
 
-Lead follow-ups on days 1 and 6, proposal follow-ups on days 3, 7 and 14, the onboarding checklist and the 20-minute Monday reset live inside the Buzzyfly Digital System, so the follow-up still happens when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+Lead follow-ups on days 1 and 6, proposal follow-ups on days 3, 7 and 14, the onboarding checklist and the 20-minute Monday reset live inside the Buzzyfly Digital System, so the next email is ready to copy when delivery is on fire. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
