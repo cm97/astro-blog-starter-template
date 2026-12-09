@@ -16,12 +16,13 @@ const perSlide = Math.round((featured.seconds / featured.slides.length) * 1000);
 		<BaseHead title="Buzzyfly Videos" description="Short explainer videos for every part of the Buzzyfly system." />
 		<style>
 			body.yt-page { background:#0f0f0f; color:#f1f1f1; margin:0; font-family:system-ui,-apple-system,sans-serif; }
-			body.yt-page header { background:#0f0f0f !important; box-shadow:none !important; border-bottom:1px solid #272727; }
-			body.yt-page footer { background:#0f0f0f !important; border-top:1px solid #272727; }
-			body.yt-page header nav a,
-			body.yt-page header h2 a,
-			body.yt-page footer a,
-			body.yt-page footer p { color:#f1f1f1 !important; }
+			body.yt-page :global(header) { background:#0f0f0f !important; box-shadow:none !important; border-bottom:1px solid #272727; }
+			body.yt-page :global(footer) { background:#0f0f0f !important; border-top:1px solid #272727; }
+			body.yt-page :global(header nav a),
+			body.yt-page :global(header h2 a),
+			body.yt-page :global(footer a),
+			body.yt-page :global(footer p) { color:#f1f1f1 !important; }
+			body.yt-page :global(footer .sep) { color:#aaa !important; opacity:1 !important; }
 
 			.yt { width:100%; max-width:1280px; box-sizing:border-box; margin:0 auto; padding:0 16px 48px; }
 
@@ -49,24 +50,6 @@ const perSlide = Math.round((featured.seconds / featured.slides.length) * 1000);
 			.ch-meta { font-size:.82rem; color:#aaa; margin:0 0 8px; }
 			.ch-desc { font-size:.85rem; color:#ccc; margin:0; max-width:500px; line-height:1.4; }
 
-			.filters {
-				display:flex;
-				gap:8px;
-				margin-bottom:20px;
-				flex-wrap:wrap;
-			}
-			.pill {
-				padding:.3em .9em;
-				border-radius:999px;
-				font-size:.82rem;
-				font-weight:600;
-				background:#272727;
-				color:#f1f1f1;
-				border:none;
-				cursor:pointer;
-				transition:background .15s;
-			}
-			.pill.active, .pill:hover { background:#f1f1f1; color:#0f0f0f; }
 
 			.yt-layout { display:grid; grid-template-columns:minmax(0,1fr) 402px; gap:24px; align-items:start; margin-bottom:40px; }
 
@@ -315,15 +298,8 @@ const perSlide = Math.round((featured.seconds / featured.slides.length) * 1000);
 				<div class="ch-info">
 					<h1>Buzzyfly</h1>
 					<p class="ch-meta">{EXPLAINER_VIDEOS.length} videos · Official explainers</p>
-					<p class="ch-desc">Short explainers for the Buzzyfly Digital System, a $49 browser app for coaches and solo service providers. No download. No subscription.</p>
+					<p class="ch-desc">Short explainers for the Buzzyfly apps: the $49 Digital System, the $15 Weekly Reset App, the $29 Onboarding App and the $19 Follow-Ups App. Browser apps, one-time payment, no download. 30-day refund if you can't get into the app or it isn't what the listing described.</p>
 				</div>
-			</div>
-
-			<div class="filters">
-				<button class="pill active">All</button>
-				<button class="pill">Systems</button>
-				<button class="pill">Templates</button>
-				<button class="pill">Quick tips</button>
 			</div>
 
 			<div class="yt-layout">

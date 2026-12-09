@@ -123,6 +123,26 @@ comes from you.
 - **Day 7:** ask for honest feedback ("What did it fix for you, and what's
   missing?"). Testimonials only with written permission.
 
+## Check-in drafts for the 2026-11-25 orders (Sales B, 2026-12-01)
+
+Two Stripe orders on 11-25 are in the fulfillments table: one $49 Digital System and one $15
+Weekly Reset App (2026-11-26 developer log). Nobody has confirmed yet whether they are real
+buyers or the owner's tests. **Owner: check Stripe first.** Only if they are real, send these
+yourself from support@buzzyfly.com to the email on the Stripe payment. No names are kept in
+this repo.
+
+**$49 Digital System buyer (day 7):**
+Subject: Is Buzzyfly working for you?
+Hi [first name], it's been about a week since you got the Buzzyfly Digital System. Is the Today list showing the right clients? If anything was confusing (adding clients, your sign-off name, the Monday reset), reply and I'll help. And if you have a minute, I'd value one honest line: what's useful so far, and what's missing? Thanks, [owner name], Buzzyfly
+
+**$15 Weekly Reset App buyer (day 7):**
+Subject: How was your first Monday reset?
+Hi [first name], you've had the Buzzyfly Weekly Reset App for about a week. Did the 20-minute reset fit into your Monday? If anything didn't work, reply and I'll help. One honest line on what's useful and what's missing would help me a lot.
+If new clients are also taking up your week, the $29 Onboarding App gives each one a 10-step plan with the welcome, intake and kickoff emails written. Your data carries over if you add it: https://buzzyfly.com/store?utm_source=email&utm_medium=checkin&utm_campaign=reset-to-onboarding . No pressure, the reset app is yours either way.
+Thanks, [owner name], Buzzyfly
+
+Testimonials only with written permission (TEAM.md role 18). Log any reply in the Feedback log above.
+
 ## Feedback log
 
 | Date | Customer (first name or anonymous) | What happened or what they asked for | Category (access, data, feature, billing, copy) | Action |

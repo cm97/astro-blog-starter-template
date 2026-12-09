@@ -70,6 +70,22 @@ The Design Lead adds page and component specs here.
   `--gray` on white (AA for large text only).
 
 Reviews:
+- 2026-12-05 (Mobile & Access): blog-post date contrast. `BlogPost.astro`'s
+  `.date` (publish / "last updated" date on every post) used `--gray` (#60739f),
+  4.43:1 on the post's tinted background — just under WCAG AA 4.5 for normal
+  text. Changed it to `--gray-dark` (now 13.7:1); the date stays secondary via
+  its size and position. Touches the App &amp; Blog layout, so flagging here.
+  (The `--gray`-on-tinted-background pattern keeps turning up — footer last week,
+  post date this week — so the Design Lead backlog item to review `--gray`
+  usage still stands.)
+- 2026-11-28 (Mobile & Access): fixed footer text contrast. `Footer.astro`'s
+  base `color` was `--gray` (#60739f), inherited by the refund/guarantee line
+  (4.44:1) and the copyright line — below WCAG AA (4.5) for normal text on the
+  footer's tinted background. Changed the footer base color to `--gray-dark`
+  (the token the footer links already use), so all footer text now passes AA;
+  the `.sep` dividers keep their decorative `opacity: 0.5` look. Shared
+  component, so flagging here for the Design Lead. (Backlog note about `--gray`
+  contrast on tinted backgrounds still stands for other surfaces.)
 - 2026-11-02 (Design Lead): reconciled DESIGN.md to the real shipped tokens
   (Atkinson font, `#2337ff` accent) and added the `.prose` type-rhythm spec with
   the shipped change.

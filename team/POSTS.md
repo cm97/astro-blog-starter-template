@@ -163,7 +163,7 @@ The Buzzyfly demo is the real app with three sample clients: a proposal that wen
 
 Try the free demo: https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=free-demo-try
 
-### cartoon-close-the-loop | posted 2026-11-12, youtube id _TU1x57QMnw (https://www.youtube.com/watch?v=_TU1x57QMnw); instagram tried 2026-11-22 and 2026-11-24, both "still processing", not live (media checked before and after); ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-close-the-loop | posted 2026-11-12, youtube id _TU1x57QMnw (https://www.youtube.com/watch?v=_TU1x57QMnw); posted 2026-11-25, instagram id 17917190661555270 (https://www.instagram.com/reel/DgLtBM2hMtf/), on the retry after "still processing"; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-close-the-loop.mp4
 Title: Client ghosted your proposal? Send this on day 14
 Proposal sent. Then silence. Two weeks of checking your inbox and wondering if one more chase is too pushy.
@@ -204,7 +204,7 @@ A 20-minute Monday reset for people who run client work on their own. Check the 
 
 https://www.buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=monday-reset-image
 
-### cartoon-messy-onboarding | posted 2026-11-13, youtube id k8KLRZUdo1U (https://www.youtube.com/watch?v=k8KLRZUdo1U); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-messy-onboarding | posted 2026-11-13, youtube id k8KLRZUdo1U (https://www.youtube.com/watch?v=k8KLRZUdo1U); blocked for instagram: 4 tries on 2026-11-27 and 12-01 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-messy-onboarding.mp4
 Title: New client said yes? Don't let onboarding get messy
 A new client said yes. Then the first week gets messy: no kickoff booked, no logins, no files, and you can't remember if the welcome email went out.
@@ -241,7 +241,7 @@ Client asks for "one small extra" that isn't in the project? You have three poli
 We made a free reply writer for that moment. Pick the situation, and it gives you a short, friendly reply you can copy. No sign-up. Nothing leaves your browser.
 https://buzzyfly.com/scope-creep-reply?utm_source=facebook&utm_medium=social&utm_campaign=scope-reply-free-tool
 
-### cartoon-chaotic-week | posted 2026-11-14, youtube id ICKQ9a4AcjY (https://www.youtube.com/watch?v=ICKQ9a4AcjY); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-chaotic-week | posted 2026-11-14, youtube id ICKQ9a4AcjY (https://www.youtube.com/watch?v=ICKQ9a4AcjY); blocked for instagram: 4 tries on 2026-12-02 and 12-03 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-chaotic-week.mp4
 Title: Chaotic week? Try this 20-minute Monday reset
 Monday starts with everything at once. By Wednesday you've been busy all week and the one big thing still isn't started.
@@ -269,13 +269,13 @@ The safest way to get paid is to be paid before you start. Take a deposit of 30 
 Buzzyfly's onboarding plan puts "Confirm the deposit is paid" on day 1 for every new client, right after the welcome and intake emails, so it doesn't get skipped in a busy week. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=deposit-before-start
 
-### new-client-onboarding-image | ready | facebook: professional portfolio
+### new-client-onboarding-image | posted 2026-11-26, id 1115192551682116_122149314135356277 | facebook: professional portfolio
 Image: https://buzzyfly.com/social/buzzyfly-new-client-onboarding.jpg
 New client said yes. Now what? The Buzzyfly Digital System gives every new client the same 10-step onboarding plan, from day 0 to day 10: welcome email and intake questions, deposit confirmed, kickoff booked, kickoff summary and timeline, first delivery date in writing. The emails are written with the client's name filled in, and you send them yourself. $49 once, works in your browser, no subscription.
 
 https://www.buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=new-client-onboarding-image
 
-### demo-video-discount | posted 2026-11-15, youtube id Jn-cW92ib-4 (https://www.youtube.com/watch?v=Jn-cW92ib-4); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-discount | posted 2026-11-15, youtube id Jn-cW92ib-4 (https://www.youtube.com/watch?v=Jn-cW92ib-4); blocked for instagram: 4 tries on 2026-12-04 and 12-05 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-discount.mp4
 Title: Client asks for a discount? Keep your price, cut the scope
 Client asks "can you do it cheaper?" You don't have to drop your rate. Keep the price for the work you quoted, and offer a smaller scope if the budget is tight. This is the real Buzzyfly app with sample clients: pick the client, pick the discount reply, and it's written with their name, project and price. Copy it and send it from your own inbox.
@@ -283,9 +283,9 @@ Client asks "can you do it cheaper?" You don't have to drop your rate. Keep the 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-discount
 $49 once, no subscription.
 
-### after-project-30-day | ready | facebook: professional portfolio
+### after-project-30-day | posted 2026-11-27, id 1115192551682116_122149523979356277 | facebook: professional portfolio
 Image: none
-The project is delivered and the client is happy. Then you never hear from them again. One email 30 days later fixes most of that:
+The project is delivered and the client is happy. Then you never hear from them again. One short email 30 days later keeps the door open:
 
 "Hi [name], it's been about a month since we wrapped [project]. How is it working for you? If anything needs a tweak, tell me. And if you know someone who needs similar help, I'd be glad to talk to them."
 
@@ -294,7 +294,7 @@ Then offer the next thing by name, not "let me know if you need anything".
 Buzzyfly has this 30-day check-in and a retainer offer email ready to copy, with the client's name and project filled in. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=after-project-30-day
 
-### unhappy-but-wont-say | ready | facebook: professional portfolio
+### unhappy-but-wont-say | posted 2026-11-28, id 1115192551682116_122149711827356277 | facebook: professional portfolio
 Image: none
 Client says it's "not quite right" but can't say why? Don't ask "what do you think?" Ask three specific questions:
 
@@ -307,14 +307,14 @@ Then offer a 15-minute call where they react while you scroll through it. People
 Buzzyfly keeps every client's next step and follow-up emails on one Today list. Try the free demo, no sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=unhappy-but-wont-say
 
-### follow-up-writer-free-tool | ready | facebook: professional portfolio
+### follow-up-writer-free-tool | posted 2026-12-01, id 1115192551682116_122150352933356277 | facebook: professional portfolio
 Image: none
 Sent a proposal and heard nothing? The hard part isn't the follow-up. It's knowing what to write without sounding pushy.
 
 We made a free follow-up email writer for that. Pick the situation (a proposal gone quiet, a check-in, a referral ask or a project wrap-up), fill in two fields, and copy the email. No sign-up.
 https://buzzyfly.com/tools/follow-up-writer.html?utm_source=facebook&utm_medium=social&utm_campaign=follow-up-writer-free-tool
 
-### cartoon-late-invoice | posted 2026-11-17, youtube id 6drW5JjShVI (https://www.youtube.com/watch?v=6drW5JjShVI); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-late-invoice | posted 2026-11-17, youtube id 6drW5JjShVI (https://www.youtube.com/watch?v=6drW5JjShVI); blocked for instagram: 4 tries on 2026-12-06 and 12-08 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-late-invoice.mp4
 Title: Invoice a week late? The polite reminder is already written
 Invoice sent. Due Friday. A week later you still haven't asked, because chasing money feels awkward.
@@ -324,7 +324,7 @@ The Buzzyfly Digital System puts the overdue invoice on your Today list at 1 day
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-late-invoice
 $49 once. Browser app. No subscription.
 
-### interested-but-not-yet | ready | facebook: professional portfolio
+### interested-but-not-yet | posted 2026-12-02, id 1115192551682116_122150604135356277 | facebook: professional portfolio
 Image: none
 A prospect said "sounds interesting" and then nothing? Follow up on a schedule, not on a feeling:
 
@@ -332,18 +332,18 @@ Day 3: "Any questions I can answer about [project]?"
 Day 7: one useful thing about their situation, in two lines.
 Day 14: "Shall I close this off for now? Happy to pick it up whenever suits you."
 
-The day-14 note gets the most replies, because it's the easiest one to answer.
+The day-14 note is the easiest one for them to answer.
 
 Buzzyfly shows which proposal follow-up is due today, with the email already written for that client. You copy it and send it yourself. $49 once, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=interested-but-not-yet
 
-### when-to-let-a-client-go | ready | facebook: professional portfolio
+### when-to-let-a-client-go | posted 2026-12-03, id 1115192551682116_122150830509356277 | facebook: professional portfolio
 Image: none
 A client is eating hours you're not paid for. Before you cut them loose, bill it once:
 
 "We're well past what the original fee covered: [the extra meetings, revisions, changes]. From here I'll bill additional time at [rate], with an estimate before each piece of work. Happy to keep going on that basis."
 
-If they say yes, the problem is solved and paid. If they push back hard, that's your answer. Finish the current phase cleanly and decline the next one.
+If they say yes, the extra work is paid from here on. If they push back hard, that's your answer. Finish the current phase cleanly and decline the next one.
 
 Try the free Buzzyfly demo: the scope and change-order replies are ready to copy, with sample clients, no sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=when-to-let-a-client-go
@@ -356,7 +356,7 @@ Project wrapped and you're about to start looking for the next client from zero?
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-retainer
 $49 once, no subscription.
 
-### onboarding-pack-free-tool | ready | facebook: professional portfolio
+### onboarding-pack-free-tool | posted 2026-12-04, id 1115192551682116_122151069807356277 | facebook: professional portfolio
 Image: none
 New client just said yes? The first week sets the tone, and most of it is the same four messages every time.
 
@@ -373,7 +373,7 @@ The Buzzyfly Digital System keeps a Scope guard set of emails ready: the outside
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-scope-creep
 $49 once. Browser app. No subscription.
 
-### milestone-payments | ready | facebook: professional portfolio
+### milestone-payments | posted 2026-12-05, id 1115192551682116_122151284685356277 | facebook: professional portfolio
 Image: none
 A client paid the deposit, then nothing for weeks while you kept working? Tie payment to stages, not to the end:
 
@@ -386,7 +386,7 @@ Then if a payment slips, you send a fact, not a favour: "Stage 2 is complete as 
 Buzzyfly shows which invoice is overdue and has the reminder written with the client's name and amount. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=milestone-payments
 
-### first-freelance-setup | ready | facebook: professional portfolio
+### first-freelance-setup | posted 2026-12-06, id 1115192551682116_122151475857356277 | facebook: professional portfolio
 Image: none
 Going freelance soon? You already know the work. Set up the parts your old employer handled:
 
@@ -399,7 +399,7 @@ Going freelance soon? You already know the work. Set up the parts your old emplo
 Buzzyfly is that last list, with the follow-up and onboarding emails already written. Try the free demo first, no sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=first-freelance-setup
 
-### pricing-image | ready | facebook: professional portfolio
+### pricing-image | posted 2026-12-08, id 1115192551682116_122151934329356277 | facebook: professional portfolio
 Image: https://buzzyfly.com/social/buzzyfly-pricing.jpg
 Stop guessing what to charge. Put in your take-home goal, your business costs and your billable hours, and the Buzzyfly Digital System works out your hourly floor, a project price with a buffer for surprises, and a monthly retainer. When a client pushes back, the discount reply that trades scope for price is right there. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
 
@@ -429,14 +429,14 @@ Writing a proposal email and it's turning into an essay? Keep it short. This is 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-send
 $49 once, no subscription.
 
-### weekly-reset-free-tool | ready | facebook: professional portfolio
+### weekly-reset-free-tool | posted 2026-12-09, id 1115192551682116_122152119921356277 | facebook: professional portfolio
 Image: none
 Monday already feels behind by 10am? A short reset first thing makes the week easier to steer.
 
 We made a free, working version of a 20-minute Monday reset: four timed passes that clear the decks, close last week, pick one priority and block the week. No sign-up.
 https://buzzyfly.com/tools/weekly-reset.html?utm_source=facebook&utm_medium=social&utm_campaign=weekly-reset-free-tool
 
-### cartoon-30-day-checkin | ready (youtube tried 2026-11-24, Zapier 429 Too Many Requests twice, not uploaded: checked the channel uploads list after each) | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-30-day-checkin | posted 2026-11-27, youtube id ffPxoWJ7JaY (https://www.youtube.com/watch?v=ffPxoWJ7JaY) after 429s on 11-24 and 11-25; ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-30-day-checkin.mp4
 Title: Project done? Don't forget the 30-day check-in
 Project delivered. On to the next one. A month later you never asked how it went, and now it feels too late.
@@ -471,3 +471,186 @@ Great at the work, lost when it comes to getting paid? The simplest setup that w
 
 Our free reminder writer drafts the polite late-payment email for you in 30 seconds. No sign-up needed.
 https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=simple-invoice-setup
+
+### free-tools-hub | ready | facebook: professional portfolio
+Image: none
+Six free tools for freelancers, in one place. No sign-up for any of them.
+
+Write a late-invoice reminder. Reply to a scope-creep request. Work out your lowest hourly rate. Draft a follow-up when a client goes quiet. Put together an onboarding pack for a new client. Run a 20-minute Monday reset.
+
+Each one opens in your browser and you keep what you write.
+https://buzzyfly.com/tools/?utm_source=facebook&utm_medium=social&utm_campaign=free-tools-hub
+
+### cartoon-lead-gone-quiet | posted 2026-12-01, youtube id L3xVTxpRI4U (https://www.youtube.com/watch?v=L3xVTxpRI4U); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-lead-gone-quiet.mp4
+Title: "Let me think about it" then silence? Send this on day 6
+Great call. Then "let me think about it." Six days later, nothing.
+
+The Buzzyfly Digital System puts the second nudge on your Today list on day 6, with one easy question already written: do you still want help with the project, or has it moved down the list? You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-lead-gone-quiet
+$49 once. Browser app. No subscription.
+
+### quote-follow-up-schedule | ready | facebook: professional portfolio
+Image: none
+Half your quotes go unanswered? Most people aren't saying no. They're busy. A short schedule wins a good share back:
+
+Day 2: "Just checking the quote came through OK. Any questions about what's included?"
+Day 5: "We have an opening on [day]. Would you like me to hold it for you?"
+Day 10: "Shall I close this quote for now? Happy to pick it up whenever suits."
+
+A concrete slot on day 5 gets far more replies than "just following up".
+
+Buzzyfly shows which proposal follow-up is due today, on day 3, 7 and 14, with the email written. You copy it and send it. $49 once, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=quote-follow-up-schedule
+
+### waiting-on-client-clause | ready | facebook: professional portfolio
+Image: none
+Project stuck because the client won't send feedback or content? Put one line in every contract:
+
+"Timelines assume feedback and content within 3 working days. Client-side delays move the deadline by the same amount."
+
+Then when it happens, send a fact, not a complaint: "I'll pause [project] until I have your notes, and launch moves by the same number of days."
+
+Try the free Buzzyfly demo, no sign-up: the follow-up emails for quiet clients are already written.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=waiting-on-client-clause
+
+### scope-creep-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-scope-creep.jpg
+"Can you just add this?" The Buzzyfly Digital System has the replies ready: quote out-of-scope work separately with a price and new timeline, confirm any change in writing (what's added, price, new date), and offer a paid round or lock the version when revisions are used up. They fill in the client's name and project, and you send them yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=scope-creep-image
+
+### cartoon-was-it-the-price | posted 2026-12-02, youtube id FzJVQMe9p5A (https://www.youtube.com/watch?v=FzJVQMe9p5A); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-was-it-the-price.mp4
+Title: Proposal quiet for a week? Don't guess the price, ask this
+Proposal sent. A week of quiet. Was it the price? The scope? The timing? So you guess, or you cut your price.
+
+The Buzzyfly Digital System puts the day-7 proposal follow-up on your Today list, already written: if something doesn't fit, like the scope, the price or the timing, tell me which part and I'll adjust it. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-was-it-the-price
+$49 once. Browser app. No subscription.
+
+### deposit-before-you-draw | ready | facebook: professional portfolio
+Image: none
+Spent days on a commission and the client vanished? Never be more than one stage ahead of the money:
+
+1. 50% upfront before you start.
+2. Work-in-progress previews only, watermarked.
+3. Final full-res files after the final payment. Every time.
+
+Say it before you start: "50% now books your slot, 50% before final files. Includes 2 rounds of changes."
+
+Buzzyfly's onboarding plan puts "Confirm the deposit is paid" on day 1 for every new client, so it never gets skipped. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=deposit-before-you-draw
+
+### enquiry-to-booking | ready | facebook: professional portfolio
+Image: none
+Lots of enquiries, hardly any bookings? Three fixes:
+
+1. Reply within a few hours. People message several people at once.
+2. Give a starting price in your first reply.
+3. End with one easy question: "Would you like the first slot on [date]? I'll hold it for 48 hours."
+
+Then follow up once on day 2 and once on day 5. Quiet isn't always a no.
+
+Try the free Buzzyfly demo: it shows which follow-up is due today, with the email written. No sign-up.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=enquiry-to-booking
+
+### cartoon-scattered-feedback | posted 2026-12-03, youtube id X7WO8S10u3w (https://www.youtube.com/watch?v=X7WO8S10u3w); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-scattered-feedback.mp4
+Title: Client feedback in six places? Ask for one list, by one date
+First draft sent. "Just a few notes…" Then the notes arrive in six places: a text, an email, a comment, a voice note.
+
+The Buzzyfly Digital System's onboarding plan has a day-10 step to deliver the first piece and ask for feedback, with the email already written: one list of changes, in one reply, by one date. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-scattered-feedback
+$49 once. Browser app. No subscription.
+
+### paid-before-the-holidays | ready | facebook: professional portfolio
+Image: none
+Every December the same thing happens: work's done, invoices sent, and clients go quiet until "after New Year". Get ahead of it this week:
+
+1. Send every open invoice now. Bill this week's milestone, don't wait for month end.
+2. Email each client: "Before the holidays: invoice [#] for [amount] is due on [date]. If it needs approval before your team breaks, who should I send it to?"
+3. Ask their accounts team when the last payment run before the break is.
+4. Take a deposit on any new December work.
+
+Our free reminder writer drafts the polite version in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=paid-before-the-holidays
+
+### texted-changes | ready | facebook: professional portfolio
+Image: none
+Clients texting "one small change" is how scope creep hides. It never feels like a request.
+
+Reply to every text the same way: "Got it, thanks. I'll confirm by email so it's all in one place." Then email what they asked for, whether it fits the agreed revisions, and the price if it doesn't.
+
+30 seconds, and you have a record.
+
+Buzzyfly has the scope reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=texted-changes
+
+### after-project-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-after-project.jpg
+Project done. Client gone quiet? The Buzzyfly Digital System has a monthly retainer offer ready for when the project wraps, and puts a 30-day check-in on your Today list, with the email written and one line asking for a referral. You send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=after-project-image
+
+### demo-video-revisions | posted 2026-12-04, youtube id 24CurTKwuKs (https://www.youtube.com/watch?v=24CurTKwuKs); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-revisions.mp4
+Title: Fourth round of changes? Send this short email
+The proposal said two rounds of changes. Now the client wants a fourth. You don't have to argue or quietly do it for free. This is the real Buzzyfly app with sample clients: pick the client and "Revisions are used up", and the email offers two choices: this round at your price, or lock in the current version. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-revisions
+$49 once, no subscription.
+
+### demo-video-change-order | posted 2026-12-05, youtube id e5O01mQrm4k (https://www.youtube.com/watch?v=e5O01mQrm4k); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-change-order.mp4
+Title: "Can you also add this?" Confirm it in writing first
+A client asks for one more thing and you say yes on a call. Two weeks later nobody remembers the price or the new date. This is the real Buzzyfly app with sample clients: pick the client and "Confirm a change in writing", and the email lists what's added, the extra price and the new delivery date, and asks them to reply "approved" before you start. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-change-order
+$49 once, no subscription.
+
+### demo-video-lead-recap | posted 2026-12-06, youtube id ceFFdU1k7rY (https://www.youtube.com/watch?v=ceFFdU1k7rY); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-lead-recap.mp4
+Title: Good first call? Send this short recap the next day
+A good first call, then nothing from either side. A short recap the next day keeps it moving. This is the real Buzzyfly app with sample clients: pick the lead and "Recap after a first conversation", and it's written with their name, project and the call date: what they want, what's in the way, their timeline, and an offer to send a short proposal. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-lead-recap
+$49 once, no subscription.
+
+### cartoon-midweek-checkin | posted 2026-12-08, youtube id Bx0XFAHIlxY (https://www.youtube.com/watch?v=Bx0XFAHIlxY); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-midweek-checkin.mp4
+Title: Client asking "any update?" Send this on day 7 instead
+Heads down on the work all week, no update sent. Then on day 7: "Any update?" Now you're explaining instead of working.
+
+The Buzzyfly Digital System's onboarding plan puts a mid-week check-in on day 7, with the email already written: what's done, what's next, and the date you're on track for. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-midweek-checkin
+$49 once. Browser app. No subscription.
+
+### rush-request-unpaid | ready | facebook: professional portfolio
+Image: none
+Client went quiet for two months. Invoice still unpaid. Now it's December and they need something rushed.
+
+You're in the strongest spot you'll be in all year. Reply kindly and set the terms:
+
+"Happy to help. Before I start, could you settle invoice [#]? Because this is a rush over the holidays, I'll need payment upfront, and I can deliver by [date]."
+
+Don't discount the rush to win them back. If they pay, you've lost nothing.
+
+Need the reminder for that old invoice? Our free writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=rush-request-unpaid
+
+### just-checking-in | ready | facebook: professional portfolio
+Image: none
+"Just checking in" gets ignored because there's nothing to answer.
+
+Ask one question they can answer in a few words:
+Day 3: "Did the proposal make sense? Is there a line you'd like me to explain?"
+Day 7: "Is [start date] still the plan, or has the timing moved?"
+Day 14: "Shall I close this for now? Happy to reopen whenever suits."
+
+Buzzyfly puts each one on your Today list on the right day, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=just-checking-in

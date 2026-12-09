@@ -77,15 +77,27 @@ const articleLd = JSON.stringify({
 			.prose { width: 720px; max-width: calc(100% - 2em); margin: auto; padding: 1em; color: rgb(var(--gray-dark)); }
 			.title { margin-bottom: 1em; padding: 1em 0; text-align: center; line-height: 1; }
 			.title h1 { margin: 0 0 0.5em 0; }
+			/* A short centered brand rule reads as a deliberate title treatment,
+			   where the old full-width default <hr> looked like a generic page
+			   divider. Scoped to the title so dividers in the article body are
+			   untouched. */
+			.title hr { width: 60px; height: 4px; margin: 0.2em auto 0; border: 0; border-radius: 999px; background: var(--accent); }
 			@media (max-width: 640px) { .title { padding: 0.5em 0; } .title h1 { font-size: 2rem; line-height: 1.15; } }
-			.date { margin-bottom: 0.5em; color: rgb(var(--gray)); }
+			.date { margin-bottom: 0.5em; color: rgb(var(--gray-dark)); }
 			.last-updated-on { font-style: italic; }
 			.tag-line { text-align: center; margin-bottom: 0.5em; }
 			.tag-line span { display: inline-block; padding: 0.2em 0.7em; border-radius: 999px; background: rgb(var(--gray-light)); color: rgb(var(--gray-dark)); font-size: 0.75em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-			.nav-posts { display: flex; justify-content: space-between; gap: 1em; margin: 2.5em 0 1em; padding-top: 1.5em; border-top: 1px solid rgb(var(--gray-light)); }
-			.nav-posts a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.95em; }
-			.nav-posts a:hover { text-decoration: underline; }
-			.nav-posts .dir { display: block; font-size: 0.75em; color: rgb(var(--gray)); font-weight: 400; margin-bottom: 0.2em; }
+			/* Previous/next as "keep reading" cards, matching the related-reads
+			   cards below, so the whole post tail reads as one set of next steps
+			   instead of plain links next to cards. */
+			.nav-posts { display: flex; gap: 0.9em; margin: 2.5em 0 1em; }
+			.nav-posts .np { flex: 1; display: flex; flex-direction: column; gap: 0.25em; min-height: 44px; padding: 0.9em 1em; border: 1px solid rgb(var(--gray-light)); border-radius: 12px; background: #fff; color: rgb(var(--black)); text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
+			.nav-posts .np:hover { transform: translateY(-2px); box-shadow: var(--box-shadow); border-color: var(--accent); color: rgb(var(--black)); }
+			.nav-posts .np.next { text-align: right; }
+			.nav-posts .dir { font-size: 0.72em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); }
+			.nav-posts .np-title { font-weight: 700; font-size: 0.95em; line-height: 1.3; }
+			@media (max-width: 560px) { .nav-posts { flex-direction: column; } .nav-posts .np.next { text-align: left; } }
+			@media (prefers-reduced-motion: reduce) { .nav-posts .np { transition: none; } }
 			.related { margin: 2em 0; }
 			.related h3 { font-size: 1.2em; margin-bottom: 0.8em; }
 			/* Related reads as small cards: a plain title list was easy to skim
@@ -146,16 +158,22 @@ const articleLd = JSON.stringify({
 						description={calloutProduct.title === featuredProductTitle ? featuredProductDescription : undefined}
 						url={featuredProductUrl}
 					/>
-					<p class="store-link">Not sure which one fits? <a href="/store">See every product in the store</a>.</p>
+					<p class="store-link">Not sure yet? <a href="/demo">Try the free demo first</a>, no sign-up. Or <a href="/store">see every product in the store</a>.</p>
 					{
 						(prev || next) && (
 							<nav class="nav-posts" aria-label="Post navigation">
-								<div>
-									{prev && <><span class="dir">← Previous</span><a href={`/blog/${prev.id}/`}>{prev.data.title}</a></>}
-								</div>
-								<div style="text-align:right">
-									{next && <><span class="dir">Next →</span><a href={`/blog/${next.id}/`}>{next.data.title}</a></>}
-								</div>
+								{prev && (
+									<a class="np prev" href={`/blog/${prev.id}/`}>
+										<span class="dir">← Previous</span>
+										<span class="np-title">{prev.data.title}</span>
+									</a>
+								)}
+								{next && (
+									<a class="np next" href={`/blog/${next.id}/`}>
+										<span class="dir">Next →</span>
+										<span class="np-title">{next.data.title}</span>
+									</a>
+								)}
 							</nav>
 						)
 					}
@@ -183,9 +201,10 @@ const articleLd = JSON.stringify({
 		</main>
 		<Footer />
 		<div class="sticky-cta">
-			<span>The checklists for this are in the Digital System.</span>
-			<span class="price">{BUZZYFLY_CONFIG.defaultProductPrice}</span>
-			<a href="/store#digital-system">See the system</a>
+			<!-- ADVICE 2026-11-16: buy clicks come from /demo, so posts send readers there first. -->
+			<span>See who to follow up with today, with the email ready.</span>
+			<span class="price">{BUZZYFLY_CONFIG.defaultProductPrice} app</span>
+			<a href="/demo">Try the free demo</a>
 		</div>
 	</body>
 </html>

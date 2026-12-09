@@ -200,6 +200,20 @@ function demoState(): State {
 }
 
 let state = DEMO ? demoState() : load();
+
+// /demo only: after the visitor's first real action (copy an email, mark a
+// follow-up sent), offer the same checkout link the demo bar shows. The href is
+// read from the demo bar so it keeps any traffic-source tag added at page load.
+let demoNudge = false;
+function demoNudgeHtml(): string {
+	if (!DEMO || !demoNudge) return "";
+	const buy = document.querySelector<HTMLAnchorElement>(".demo-bar a.btn");
+	if (!buy) return "";
+	return `<aside class="callout demo-nudge" aria-label="Get the app"><span><strong>That's the loop:</strong> see who's due, copy the email, send it, mark it done. The full app does this with your own clients.</span><a class="btn" href="${esc(buy.href)}">${esc((buy.textContent ?? "").trim())}</a></aside>`;
+}
+function showDemoNudge(): void {
+	if (DEMO) demoNudge = true;
+}
 let saveFailed = false;
 
 function save(): void {
@@ -718,6 +732,7 @@ function render(): void {
 	};
 	root.innerHTML =
 		(saveFailed ? `<p class="callout">This browser isn't saving your changes, so they'll be lost when you close it. Turn off private browsing, or download a backup.</p>` : "") +
+		demoNudgeHtml() +
 		renderers[view]();
 	document.querySelectorAll<HTMLElement>("[data-nav]").forEach((el) => {
 		if (el.dataset.nav === view) el.setAttribute("aria-current", "page");
@@ -815,6 +830,7 @@ document.addEventListener("click", async (event) => {
 		case "mark-sent":
 			if (client && key) {
 				markSent(client, key);
+				showDemoNudge();
 				render();
 				announce("Marked as sent");
 			}
@@ -834,6 +850,11 @@ document.addEventListener("click", async (event) => {
 		case "copy-email": {
 			const { subject, body } = emailText();
 			announce((await copy(`Subject: ${subject}\n\n${body}`)) ? "Email copied" : "Couldn't copy. Select the text and copy it by hand.");
+			if (DEMO && !demoNudge) {
+				showDemoNudge();
+				// No re-render here: it would throw away edits in the email box.
+				target.closest(".actions")?.insertAdjacentHTML("afterend", demoNudgeHtml());
+			}
 			break;
 		}
 		case "email-done": {
@@ -844,6 +865,7 @@ document.addEventListener("click", async (event) => {
 				save();
 			}
 			email = { ...email, followUpKey: null, onboardingStep: null };
+			showDemoNudge();
 			announce("Marked as sent");
 			go("today");
 			break;

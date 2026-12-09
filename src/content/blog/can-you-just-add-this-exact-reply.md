@@ -3,12 +3,12 @@ title: "Client Says \"Can You Just Add This?\" — Send This Exact Reply"
 seoTitle: "Client Says Can You Just Add This? Exact Reply"
 description: "Paste-ready reply that protects the scope you already sold without sounding defensive or killing the relationship."
 pubDate: 2026-10-31
-updatedDate: 2026-11-12
+updatedDate: 2026-12-03
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Onboarding, weekly reset, and the exact scope reply so the process still exists on the weeks you are slammed. One-time."
+featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Onboarding, weekly reset, scope-creep replies, and room to save your own. One-time."
 ---
 
 They already paid. The work is underway. Then the message lands: “Can you just add this one thing?”
@@ -88,6 +88,47 @@ Attach nothing. The four lines are the document. After payment lands, update the
 8. Screenshot the original proposal or contract into the project note the day you start. Memory of what you sold is not a boundary.
 9. Log every scope ask the same hour it arrives. Blank log means the boundary dies on a slammed day.
 10. On the next weekly reset, move every closed change-order request older than 7 days out of the active list. The list is for cash still open, not for ghosts.
+11. Pre-price three common add-ons (30 min, 60 min, 90 min) and keep the numbers in the same note as the weekly reset. Looking up a rate under pressure is how you discount.
+12. If the ask arrives as a text after 4pm, send only the pause line. Price it next morning. Evening yeses become free work.
+13. Cap open scope asks at three. A fourth means you are rewriting the engagement. Close or re-scope the whole job the same day.
+14. After any written yes, write the invoice line the same hour. The file does not open until the line is on the invoice.
+15. At Friday close, mark every parked ask with a date or mark it declined. Unmarked parks become free work next month.
+16. Screenshot or copy the filled two-option card into the same note the Monday reset opens. Sent mail is not a system.
+17. If they reply with a counter-price, do not negotiate in the same thread. One line: “Original price stands. Add it or park it.” Then wait.
+18. Never start the extra work because they said “yes, send the invoice later.” Invoice first, then open the file.
+19. On the next weekly reset, add one row: “Open scope asks waiting on written yes: [count].” Zero is the goal.
+20. If three asks land the same week, run only the pause + two options for the first two. Park the third until Monday.
+21. Phone-only: dictate the two-option reply into Notes, paste, send, mark the card. The 60-minute timer still has to exist.
+22. When a new client pays, write the original scope sentence into the onboarding log before the welcome email leaves. That sentence is what the later reply points at.
+23. Keep the scope reply, the onboarding checklist, and the Monday reset sheet in one note. One open, all three available when Thursday is on fire.
+
+## When they say “it’s only 10 minutes” or “just this once”
+
+Do not argue the time. Restate the binary with a concrete price and date. The 10-minute claim is the test of whether the boundary is real.
+
+Exact reply:
+
+> Understood it feels small. It still sits outside the original scope. Change order for [price] by [date], or we keep the plan as written. Which works?
+
+Log it the same way. Do not start the work.
+
+## Phone-only scope reply (under 90 seconds)
+
+When you are not at a desk. Same binary. No new app.
+
+1. Open the original thread or Notes where the log lives.
+2. Dictate or paste the SMS version. Fill the brackets. Send.
+3. Immediately set a phone reminder for 48 hours titled “[Name] scope decision or close.”
+4. Mark the log “reply sent” and close the thread. Do not refresh it.
+
+Phone log you keep at the top of Notes:
+
+```
+[Name] scope ask [time]
+Original: ________ Request: ________
+Reply sent: yes
+48h reminder: set
+```
 
 ## Fill-in after every send or reply
 
@@ -107,6 +148,6 @@ Change order paid: yes / no
 
 You can paste it today. It works until a slammed Thursday. Then the request sits in the inbox, the original scope sentence is gone, and by Friday you have already started the extra work because saying no felt harder than doing it.
 
-The out-of-scope reply, the change-confirmation email and the 20-minute Monday reset live inside the Buzzyfly Digital System so the boundary still holds when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The out-of-scope reply, the change-confirmation email, the onboarding checklist, and the 20-minute Monday reset live inside the Buzzyfly Digital System, so the words are ready to copy when delivery is on fire. You send them yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)

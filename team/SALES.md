@@ -42,7 +42,22 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | revision-limit-reply, rate-floor-free-tool, scope-reply-free-tool, feedback-chase-no-nag | Facebook: professional portfolio | 2026-11-20..24 | ? | ? | ? |
 | demo-video-checkin, demo-video-kickoff, demo-video-proposal-send | YouTube Shorts | 2026-11-20..22 | ? | ? | ? |
 | one-list-follow-ups, simple-invoice-setup | Facebook queue (POSTS.md, added 2026-11-25) | not posted yet | - | - | - |
-| Community replies R1 to R49 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| deposit-before-start | Facebook: professional portfolio | 2026-11-25 | ? | ? | ? |
+| new-client-onboarding-image | Facebook: professional portfolio (#353) | 2026-11-26 | ? | ? | ? |
+| **First Stripe orders (Developer, LOG 2026-11-26)** | source unknown (no client_reference_id) | 2026-11-25 | 2 /thank-you returns | 1 (/store) | **2: $49 Digital System + $15 Weekly Reset. Unconfirmed: may be the owner's own tests. Owner to check in Stripe** |
+| quote-follow-up-schedule, waiting-on-client-clause | Facebook queue (POSTS.md, added 2026-11-27) | not posted yet | - | - | - |
+| after-project-30-day, unhappy-but-wont-say | Facebook: professional portfolio | 2026-11-27, 2026-11-28 | ? | ? | ? |
+| follow-up-writer-free-tool | Facebook: professional portfolio (#373) | 2026-12-01 | ? | ? | ? |
+| cartoon-30-day-checkin, cartoon-lead-gone-quiet | YouTube Shorts | 2026-11-27, 2026-12-01 | ? | ? | ? |
+| Orders since 11-25 (Developer, LOG 11-27 to 12-01) | - | 11-26..12-01 | ? | ? | 0 new; the two 11-25 orders are still unconfirmed (owner tests or real?) |
+| deposit-before-you-draw, enquiry-to-booking | Facebook queue (POSTS.md, added 2026-12-02) | not posted yet | - | - | - |
+| interested-but-not-yet, when-to-let-a-client-go | Facebook: professional portfolio | 2026-12-02, 2026-12-03 | ? | ? | ? |
+| cartoon-was-it-the-price, cartoon-scattered-feedback | YouTube Shorts | 2026-12-02, 2026-12-03 | ? | ? | ? |
+| paid-before-the-holidays, texted-changes | Facebook queue (POSTS.md, added 2026-12-04) | not posted yet | - | - | - |
+| onboarding-pack-free-tool, milestone-payments, first-freelance-setup, pricing-image | Facebook: professional portfolio | 2026-12-04..08 | ? | ? | ? |
+| demo-video-revisions, demo-video-change-order, demo-video-lead-recap, cartoon-midweek-checkin | YouTube Shorts | 2026-12-04..08 | ? | ? | ? |
+| rush-request-unpaid, just-checking-in | Facebook queue (POSTS.md, added 2026-12-09) | not posted yet | - | - | - |
+| Community replies R1 to R70 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-11-10) | YouTube Shorts, Instagram Reels, Facebook video | 2026-11-03 to 11-10 | site views 11-03..11-10: youtube 27, facebook 6, google 23, direct 61, other 9. YouTube views: proposal 3, invoice 0, scope 18, onboarding 4, pricing 7. Instagram insights: not available (permission) | 1 (direct) | 0 |
@@ -109,6 +124,27 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L47 | ~2026-11-23 (past week) | [r/indianstartups](https://www.reddit.com/r/indianstartups/comments/1y49z1d/service_founders_how_do_you_handle_scope_creep/) | "how do you handle scope creep without souring the client? ... I handle operations and close mandates at a small consulting firm" | hot | R47 | draft, owner posts |
 | L48 | ~2026-11-18 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y050ni/how_do_you_track_multiple_clients_retainers_and/) | "How do you currently track client hours, payments, retainers and monthly workload? I'm exploring..." (may be someone researching a tool) | warm | R48 | draft, owner posts |
 | L49 | ~2026-11-21 (past week) | [r/Invoice](https://www.reddit.com/r/Invoice/comments/1y2pedm/whats_the_simplest_way_to_send_invoices_accept/) | "What's the simplest way to send invoices, accept payments and track ... ask me how to organise customer payments and I'm suddenly out of my depth" | hot | R49 | draft, owner posts |
+| L50 | ~2026-11-24 (past week) | [r/smallbusinessowner](https://www.reddit.com/r/smallbusinessowner/comments/1y4e4eh/how_do_you_keep_leads_from_falling_through_the/) | "How do you keep leads from falling through the cracks? ... Work comes in, everybody is busy, and a name you..." | hot | R50 | draft, owner posts |
+| L51 | ~2026-11-26 (past week) | [r/growmybusiness](https://www.reddit.com/r/growmybusiness/comments/1y5asyo/two_person_cleaning_business_half_our_quotes_go/) | "Two person cleaning business, half our quotes go ..." (title cut off in search) | hot | R51 | draft, owner posts |
+| L52 | ~2026-11-26 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y57m0l/how_do_you_deal_with_clients_who_delay_projects/) | "How do you deal with clients who delay projects by not responding? I work in web development ... waiting for client feedback, content" | hot | R52 | draft, owner posts |
+| L53 | ~2026-11-26 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y5elkp/how_do_you_handle_clients_disputing_refusing/) | "How do you handle clients disputing / refusing payment? ... First year in business but 8 years as a freelancer prior (Filmmaker...)" | hot | R53 | draft, owner posts |
+| L54 | ~2026-11-21 (past week) | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1y18z7y/how_do_i_find_a_lawyer_for_a_client_that_wont_pay/) | "How do i find a lawyer for a client that won't pay me? ... contract work with a pretty big beauty company at the end of July. To date, they have not paid a single invoice" | hot | R54 | draft, owner posts |
+| L55 | ~2026-11-22 (past week) | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1y25vlw/starting_a_freelance_business_what_tools_do_you/) (also posted in [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y25twi/starting_a_freelance_business_what_tools_do_you/)) | "Starting a freelance business, what tools do you actually use to manage ... a couple of ongoing retainer clients and one-off projects" | hot | R55 | draft, owner posts |
+| L56 | ~2026-12-01 (past week) | [r/artbusiness](https://www.reddit.com/r/artbusiness/comments/1y9w32v/clients_how_do_you_protect_yourself_from_clients/) | "How do you protect yourself from clients who don't pay? ... I'm a freelance 2D artist ... spending days working on a commission just to..." | hot | R56 | draft, owner posts |
+| L57 | ~2026-12-02 (past week) | [r/artbusiness](https://www.reddit.com/r/artbusiness/comments/1ya7daa/clients_is_it_normal_to_get_a_lot_of_commission/) | "Is it normal to get a lot of commission enquiries but never ..." (title cut off in search) | warm | R57 | draft, owner posts |
+| L58 | ~2026-12-01 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1y96p2m/whats_helped_you_get_customers_to_pay_their/) | "What's helped you get customers to pay their invoices faster? ... somehow still end up chasing payment 60 days later" | hot | R58 | draft, owner posts |
+| L59 | ~2026-11-18 (2 weeks) | [r/canadasmallbusiness](https://www.reddit.com/r/canadasmallbusiness/comments/1y02xoc/i_run_a_small_business_with_my_father_and_im_so/) | "I run a small business with my father and I'm so tired of it ... follow up with them or try to collect payment" | warm | R59 | draft, owner posts |
+| L60 | ~2026-12-04 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1ychmbs/how_do_you_get_clients_to_pay_before_everyone/) | "How do you get clients to pay before everyone disappears for holidays? ... the client goes quiet until 'after New Year'. Meanwhile, our own bills..." | hot | R60 | draft, owner posts |
+| L61 | ~2026-12-04 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yc7s6h/handling_scope_creep_when_clients_text_small/) | "Handling scope creep when clients text small changes instead of using email? Run a small client service shop. Contract has two revision..." | hot | R61 | draft, owner posts |
+| L62 | ~2026-12-03 (past week) | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yboljb/how_do_you_word_revision_limits_so_new_clients/) | "How do you word revision limits so new clients don't feel like you're being rigid?" | hot | R62 | draft, owner posts |
+| L63 | ~2026-12-02 (past week) | [r/Solopreneur](https://www.reddit.com/r/Solopreneur/comments/1yawz8q/how_do_you_keep_track_of_who_you_owe_a_followup_to/) (also in [r/salestechniques](https://www.reddit.com/r/salestechniques/comments/1yawzpd/how_do_you_keep_track_of_who_you_owe_a_followup_to/)) | "How do you keep track of who you owe a follow-up to? Been running my own thing for a while now (3 years) and the thing that keeps costing me is following up" | hot | R63 | draft, owner posts |
+| L64 | ~2026-11-30 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1ya2g7l/when_you_send_a_catalog_or_a_quote_how_do_you/) | "When you send a catalog or a quote, how do you know the customer looked at it?" (may be research for a tool) | warm | R64 | draft, owner posts |
+| L65 | ~2026-12-04 (past week) | [r/smallbusinessuk](https://www.reddit.com/r/smallbusinessuk/comments/1ycnlz9/uk_client_has_gone_silent_and_wont_pay_an_overdue/) | "UK client has gone silent and won't pay an overdue invoice ... on a monthly retainer with a financial services firm for most of this year" | hot | R65 | draft, owner posts |
+| L66 | ~2026-12-07 (past week) | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yftwh2/freelancers_how_do_you_manage_late_payments_and/) | "Freelancers, how do you manage late payments and unpaid invoices?" | warm | R66 | draft, owner posts |
+| L67 | ~2026-12-07 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yftarw/what_followup_message_actually_gets_a_reply_when/) | "What follow-up message actually gets a reply ... Generic follow-ups like 'just checking in' seem to get ignored" | hot | R67 | draft, owner posts |
+| L68 | ~2026-12-07 (past week) | [r/smallbusinessowner](https://www.reddit.com/r/smallbusinessowner/comments/1yfv52b/how_do_you_stop_small_follow_ups_from_slipping/) | "How do you stop small follow ups from slipping through ... all tiny follow up after client calls, quotes and invoices" | hot | R68 | draft, owner posts |
+| L69 | ~2026-12-06 (past week) | [r/freelancing](https://www.reddit.com/r/freelancing/comments/1yep1gq/client_ghosts_for_two_months_then_drops_a/) | "Client ghosts for two months then drops a December rush request. Sent the final invoice for phase one back in October. Radio silence on phase two." | hot | R69 | draft, owner posts |
+| L70 | ~2026-12-08 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yg8m0t/clients_who_negotiate_the_hardest_always_seem_to/) | "Clients who negotiate the hardest always seem to pay late and expand scope. How do you protect yourself without losing the work?" | hot | R70 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -465,6 +501,189 @@ That's it. Fancy features don't matter until those five are a habit.
 
 Best two to post first this round: **R49** (exactly our buyer: a small service owner who says they're "out of my depth" with payments) and **R47** (scope creep at a consulting firm).
 
+### Draft replies, round 10 (team A, role 4, 2026-11-27)
+
+Found 2026-11-27 by web search limited to the past week, with redirect links resolved to the
+real post URLs. Same limits: titles and snippets only, the owner checks each thread and the
+sub's rules. No links on Reddit except where noted.
+
+**R50 (L50, keeping leads from falling through the cracks).**
+Leads fall through because nobody owns "what happens next" for each one. Three habits fix most of it:
+1. Every lead gets a next step and a date the moment it comes in, even if it's just "reply by tomorrow".
+2. One list, sorted by that date, checked first thing every day. Not the inbox, because the inbox sorts by newest, not by what's due.
+3. A fixed follow-up rhythm for quotes and proposals: day 3, day 7, day 14, then close it politely.
+Whoever opens the list in the morning owns it that day. When the list is short and sorted by date, nobody has to remember anything.
+
+**R51 (L51, two-person cleaning business, half the quotes go unanswered).**
+That's normal for quotes. Most people aren't saying no, they're busy. A short follow-up schedule usually wins a good share back:
+- Day 2: "Hi [name], just checking the quote came through OK. Any questions about what's included?"
+- Day 5: "We have an opening on [day]. Would you like me to hold it for you?" A concrete slot gets answers.
+- Day 10: "Shall I close this quote for now? Happy to pick it up whenever suits."
+Decide who sends them (one of you, every morning), and keep one list of open quotes with the date each follow-up is due. The day-10 message gets surprisingly many replies.
+
+**R52 (L52, clients delaying projects by not responding).**
+Make the client's part of the timeline visible and written down:
+- In the contract: "Timelines assume feedback and content within [3] working days. Delays on the client side move the deadline by the same amount."
+- When you send something: give a date. "Could you send feedback by Thursday?"
+- The day after: "Is Thursday still OK, or would Monday work better?" Two options are easier to answer.
+- After 3 to 4 days more: "I'll pause [project] until I have your notes, and launch moves by the same number of days. Happy to do a 10-minute call instead."
+And invoice on milestones, not on launch, so a silent client doesn't hold up your money too.
+
+**R53 (L53, clients disputing or refusing payment, first year in business).**
+Two parts: getting paid now, and making disputes rarer.
+Now: ask them to put the problem in writing. "Could you list what you feel wasn't delivered as agreed? I'll look at each point." Real issues get fixed, and vague refusals usually shrink once they have to be specific. If they still won't pay for delivered work, send a dated final notice, then small claims (in the UK, a letter before action first).
+Next time: written sign-off at each stage ("Happy with the rough cut? Reply yes and I'll move to the edit"), a deposit before you start, and final files released on final payment. Disputes are much harder when every stage was approved in writing.
+
+**R54 (L54, big company hasn't paid a single invoice since July).**
+For a lawyer: your state bar association runs a lawyer referral service with low-cost first consultations, and many business lawyers will send a demand letter for a flat fee. Before that, and while you look:
+- Send a formal demand yourself: list every invoice, date and amount, the total, and a pay-by date 10 to 14 days out. Address it to their accounts payable team and your main contact.
+- Big companies often have a vendor or AP portal. Ask whether you're set up as a vendor. Unpaid invoices at large companies are often stuck in onboarding paperwork, not refused.
+- Keep every email where they asked for or approved the work.
+If the total is under your state's small claims limit, you can file without a lawyer.
+
+**R55 (L55, starting a freelance business: what tools to use).**
+Keep it to as few as possible. For a mix of retainers and one-off projects you really need:
+1. Invoicing with card payments (Stripe Invoicing, Wave, or your accounting software).
+2. A calendar, and a time tracker for the retainer clients (Toggl's free plan is fine).
+3. One place that tells you what's due today: follow-ups on proposals, invoice reminders, onboarding steps for new clients. A spreadsheet sorted by next step date works if you actually open it every morning.
+4. Saved email templates for the messages you send over and over: welcome, kickoff, feedback chaser, invoice reminder, scope reply.
+Only if the sub allows tool mentions, add with disclosure: "Disclosure, I make a small browser app for #3 and #4 (follow-ups, onboarding and reminders, with the emails written): https://buzzyfly.com/demo?utm_source=reddit&utm_medium=community&utm_campaign=reddit-freelancers-tools. There's a free demo." Otherwise post without it.
+
+Best two to post first this round: **R55** (someone choosing tools right now, so a disclosed mention fits if allowed) and **R51** (a two-person service business, exactly the buyer).
+
+### Draft replies, round 11 (team A, role 4, 2026-12-02)
+
+Found 2026-12-02 by web search limited to the past week (the 11-30 run was delivered 2 days
+late and is folded in). Redirect links were resolved to the real post URLs. Same limits: titles
+and snippets only, the owner checks each thread and the sub's rules first. No links on Reddit.
+Skipped: an r/logodesign post that shares a script rather than asking for help.
+
+**R56 (L56, freelance artist protecting against clients who don't pay).**
+The fix is to never be more than one stage ahead of the money:
+1. 50% upfront before you sketch anything. For new clients, consider 100% upfront on small pieces.
+2. Show work in progress as low-res or watermarked previews only.
+3. The final full-res files go after the final payment, every time, no exceptions for "nice" clients.
+4. Put it in writing before you start, even in a DM: "50% now to book your slot, 50% before final files. Includes 2 rounds of changes."
+If someone pushes back on a deposit, that's useful information before you've spent days on it.
+
+**R57 (L57, lots of commission enquiries but none convert).**
+Usually it's one of three things, and they're all fixable:
+- Reply speed. Answer within a few hours, because people message several artists at once.
+- No price early. Put a starting price in your first reply ("Full-body pieces start at $X. Here's what changes the price"). People who vanish after hearing the price weren't going to book anyway, and you find out faster.
+- No next step. End with one easy question: "Would you like the first slot on [date]? I'll hold it for 48 hours."
+Then follow up once on day 2 and once on day 5: "Still keen on the piece? Happy to hold your slot until Friday." Quiet enquiries aren't always a no.
+
+**R58 (L58, getting customers to pay invoices faster).**
+The things that reliably shorten it:
+- Invoice the same day you deliver, with a "Pay now" card link in the email, not just a PDF.
+- Shorter terms: 7 or 14 days instead of 30. Most people pay near the due date, whatever it is.
+- Reminders on a schedule: 3 days before due, on the due date, 7 days after, then a phone call.
+- For repeat customers who are always late, take a deposit or move them to payment on delivery.
+- Check whether they need a PO number or a vendor form. Big customers often sit on invoices missing one.
+
+**R59 (L59, running a small business with a parent, tired of chasing payment and follow-ups).**
+That sounds exhausting, especially when the chasing falls on you. Two things that take the emotion out of it:
+1. Split the roles. One person owns "money and follow-ups" for an hour every Monday and Thursday, and the other doesn't touch it. Doing it at a fixed time beats chasing whenever you remember.
+2. Write the messages once. A polite reminder for 1 day late, a firmer one for 1 week, and a "we'll pause work" note for 2 weeks. Then chasing is copy, paste, send, not a fresh argument every time.
+And for new jobs, take a deposit. The customers who pay late are usually the ones who never paid anything upfront.
+
+Best two to post first this round: **R56** (clear question, and the answer protects them on the very next commission) and **R58** (small business owners chasing payment, exactly the buyer).
+
+### Draft replies, round 12 (team A, role 4, 2026-12-04)
+
+Found 2026-12-04 by web search limited to the past week; redirect links resolved to the real
+post URLs. Same limits: titles and snippets only, the owner checks each thread and the sub's
+rules. No links on Reddit. Skipped: a months-old "$1,400 owed" post cross-posted to several subs.
+
+**R60 (L60, getting paid before clients disappear for the holidays).**
+What works is getting ahead of it this week, not chasing in January:
+1. Send every open invoice now, even for work finishing mid-December. Bill on completion of this week's milestone rather than at month end.
+2. Email each client with a date: "Quick note before the holidays: invoice [#] for [amount] is due on [date]. If it needs to go through approval before your team breaks, could you let me know who to send it to?" Naming the approval step is what moves it.
+3. Ask accounts payable directly when their last payment run before the break is, and get your invoice in before it.
+4. For new December work, take a deposit or bill 50% upfront. Holiday-season invoices are the ones that slip to February.
+5. Plan your own cash as if anything sent after about the 15th arrives in January.
+
+**R61 (L61, clients texting small changes instead of using email).**
+Texted changes are how scope creep hides, because they never feel like requests. Two moves:
+- Reply to every text the same way: "Got it, thanks. I'll confirm by email so it's in one place." Then email: "You asked for [change]. That's [within / beyond] the two rounds in our agreement. [If beyond: it's [price] and I'll start once you confirm.]" It takes 30 seconds and it creates a record.
+- At the next check-in, set the rule kindly: "To make sure nothing gets missed, could you send changes by email? I can't track texts reliably."
+Keep a simple log per client of every change and which round it counted against. When the third round comes, you can point to it, not argue about it.
+
+**R62 (L62, wording revision limits so they don't sound rigid).**
+Frame the limit as part of the process, not a restriction:
+"Your project includes two rounds of revisions. Most clients find the first round covers the big changes and the second fine-tunes the details. If you'd like more after that, extra rounds are [price] each, and I'll always tell you before we start one."
+Then count rounds out loud as you go: "Here's round 1. Send me everything you'd like changed in one list, and I'll handle it together." Asking for one consolidated list is the friendliest way to make each round count.
+
+**R63 (L63, keeping track of who you owe a follow-up to).**
+The trick that stuck for me: the follow-up gets a date the moment the conversation ends, and it all goes in one place you check every morning.
+- After every call, proposal or quote, write one line: person, what's next, date. Default: 3 days for a proposal, 7 days for "let me think about it".
+- One list, sorted by that date. Not the inbox (sorted by newest) and not memory.
+- 10 minutes first thing: send what's due today, give each one a new date.
+- Have the 3 or 4 follow-up messages you send most already written, so sending one takes a minute, not twenty.
+The list matters less than looking at it every day. Pick whatever you'll actually open.
+
+**R64 (L64, knowing whether a customer looked at a quote).**
+Honestly, you can't know reliably. Email read receipts and PDF trackers are blocked or misreport a lot. What works better is to assume they haven't really read it and follow up with something easy to answer:
+- Day 2: "Did the quote come through OK? Happy to talk through any line on a quick call."
+- Day 5: one specific question, like "Is [date] still your start date?"
+- Day 10: "Shall I close this quote for now?"
+A reply tells you far more than an open-tracking pixel. And sending the quote as a link or page with an "Accept" button usually gets more replies than a PDF attachment.
+
+Best two to post first this round: **R60** (timely, December, and they own a service business) and **R63** (exactly the problem the Today list solves).
+
+### Draft replies, round 13 (team A, role 4, 2026-12-09)
+
+Found 2026-12-09 by web search limited to the past week; redirect links resolved to the real
+post URLs by exact-title search. Same limits: titles and snippets only, the owner checks each
+thread and the sub's rules. No links on Reddit. Skipped: a tool launch, a "first client" post
+(not our problem), and a $3,800 unpaid post with no date we could confirm.
+
+**R65 (L65, UK retainer client gone silent on an overdue invoice).**
+For a business-to-business debt in the UK you have more leverage than it feels like:
+1. Pause retainer work today, politely: "I'm pausing work on [project] until invoice [#] is settled. Happy to restart as soon as it's paid."
+2. Send a formal reminder that names the Late Payment of Commercial Debts (Interest) Act 1998. You can claim statutory interest (8% over the Bank of England base rate) plus a fixed £40 to £100 per invoice depending on its size. Saying you will add it usually gets an answer.
+3. Go over your contact's head: email their finance or accounts team directly with the invoice attached. Silence is often one person, not the company.
+4. If 14 days pass, send a letter before action, then Money Claim Online (England and Wales) for small amounts. Many firms pay at the letter stage.
+Check the exact figures on gov.uk before you send. It's not legal advice, just what usually moves it.
+
+**R66 (L66, managing late payments as a freelancer).**
+What stopped most of mine from going late:
+- Deposit or milestone payments before work starts, so you're never owed the whole thing.
+- Reminders on a fixed schedule, not when you remember: a friendly note on the due date, a firmer one a week late, a final one at two weeks with a date work pauses.
+- Every invoice has a due date and a named person who approves it.
+- On Upwork, keep everything in fixed-price milestones funded up front. Don't start a milestone that isn't funded.
+The schedule matters more than the wording. Most late payers are disorganised, not hostile.
+
+**R67 (L67, follow-ups that actually get a reply).**
+"Just checking in" gets ignored because there's nothing to answer. Ask one question they can answer in a few words:
+- Day 3: "Did the quote make sense? Is there a line you'd like me to explain?"
+- Day 7: "Is [start date] still the plan, or has the timing moved?"
+- Day 14: "Shall I close this for now? Happy to reopen whenever suits."
+The last one often gets a reply, because "close it" is easy to say yes or no to. Each message should be short enough to read on a phone.
+
+**R68 (L68, small follow-ups slipping through the cracks).**
+The small ones slip because they never get a date. What fixed it for me:
+- End every call, quote or invoice by writing one line: who, what's next, when.
+- One list sorted by date, checked first thing every morning. Not the inbox.
+- Have your 4 or 5 most common follow-ups already written, so sending one takes a minute.
+- Once a week, 20 minutes to clear anything older than a week: send it, reschedule it or drop it.
+It's boring, but the list you look at daily beats any clever system you don't.
+
+**R69 (L69, client who ghosted then wants a December rush).**
+You're in the strongest position you'll be in all year: they need you now. Something like:
+"Happy to help with phase two. Before I start, could you settle invoice [#] from October? Because this is a rush over the holidays, I'll need [50% / full payment] upfront and the timeline is [date]."
+Don't discount the rush to win them back. If they pay the old invoice, you've lost nothing. If they won't, the rush job would have gone the same way.
+
+**R70 (L70, hard negotiators who pay late and expand scope).**
+You don't have to turn them away. Just set the terms they test before you start:
+- Deposit before kickoff, milestones after. Hard negotiators respect the paperwork.
+- Write the scope as a list of what's included and what isn't, with the price of extras.
+- When they ask for more, reply the same day: "Happy to. That's outside the agreed scope, so it's [price]. Shall I add it?"
+- If they push hard on price, trade scope for price ("I can do it for that if we drop [item]") rather than cutting your rate.
+Clients who argue price but accept firm terms are often fine. The ones who won't accept a deposit tell you early.
+
+Best two to post first this round: **R69** (timely and specific) and **R67** (exactly the follow-up problem the app's day 3, 7 and 14 emails cover).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -511,6 +730,14 @@ No cold notes drafted.
 (ThreadLeads, Distrarc) listing the same Reddit questions as "buyers for your tool", so other
 sellers are reaching these threads too. Answer fast and helpfully, or not at all.
 
+**2026-11-27:** 0 businesses added. Questions answered above. No cold notes drafted.
+
+**2026-12-02:** 0 businesses added. Questions answered above. No cold notes drafted.
+
+**2026-12-04:** 0 businesses added. Questions answered above. No cold notes drafted.
+
+**2026-12-09:** 0 businesses added. Questions answered above (L65 to L70). No cold notes drafted.
+
 ## Partners
 
 Found by Sales team B on 2026-11-03 (roles 11 and 12). Every name was confirmed on its own
@@ -532,6 +759,14 @@ unlock key for the $49 Digital System that you create for them.
 | P8 | Stephanie Manley, [Rescue My Bookkeeping Business](https://www.rescuemybookkeepingbusiness.com/) (coaching and community for women bookkeepers, with a [podcast](https://open.spotify.com/show/4A6VdNXMr3sUSS8raXxop1)) | Women running bookkeeping firms | Her pitch is "building real systems" so the owner stops being the bottleneck. Ready-made client emails (onboarding, late invoices, follow-ups) are exactly that kind of system. | Site menu on rescuemybookkeepingbusiness.com (no contact link on the home page), or the podcast page | PP8 | draft, owner sends (added 2026-11-19) |
 | P9 | Nicki Krawczyk and Kate Sitarz, [Build Your Copywriting Business podcast](https://filthyrichwriter.com/podcast/) on Filthy Rich Writer (weekly, latest episode 2026-11-18) | New and working freelance copywriters | Copywriters chase proposals and invoices like everyone else. A ready follow-up email fits their "business side" episodes. | Contact page on filthyrichwriter.com (not linked from the podcast page; check the site menu), or @nickicopy on X | PP9 | draft, owner sends (added 2026-11-19) |
 | P10 | Christine Gomolka, [The Paid Copywriter Podcast](https://podcasts.apple.com/us/podcast/the-paid-copywriter-podcast/id1600276887) and paidcopywriter.com | Freelance writers getting their first paying clients | Her audience is landing first clients, which is when the proposal follow-up and onboarding emails matter most. | [LinkedIn](https://www.linkedin.com/in/christinegomolka) or the contact page on paidcopywriter.com | PP10 | draft, owner sends (added 2026-11-19) |
+| P11 | Steve Folland, [Being Freelance](https://www.beingfreelance.com/) podcast (since 2015, [Apple Podcasts](https://podcasts.apple.com/us/podcast/being-freelance/id959401077)) and a paid [freelancer community](https://www.beingfreelance.com/freelancer-community), plus a [YouTube channel](https://www.youtube.com/stevefolland) | Self-employed creatives, mostly UK | He talks to freelancers every week about the business side: getting clients, chasing money, staying organised. A ready follow-up email fits his "you're not alone" angle. | [stevefolland.com/contact](https://stevefolland.com/contact) (beingfreelance.com has no contact page) | PP11 below | not sent (found 2026-11-26) |
+| P12 | Frankie Tortora, founder of [Doing It For The Kids](https://www.doingitforthekids.net/) (community for freelance parents, £14/month; co-hosts the [DIFTK podcast](https://open.spotify.com/show/6MOvDpM9muSyadKGtrxdEl) with Steve Folland) | Freelancers working around children | Parents freelance in short, broken blocks of time. A list that says who to email today, with the email written, suits a 20-minute window. | community@doingitforthekids.net (on the home page); [work-with-me page](https://www.doingitforthekids.net/work-with-me/) | PP12 below | not sent (found 2026-11-26) |
+| P13 | Holly Copsey, [The Visionary VA Podcast](https://podcasts.apple.com/us/podcast/the-visionary-va-podcast/id1773112684) (latest episode Nov 19), runs [Virtually Priceless](https://virtuallypriceless.co.uk/) | Virtual assistants building their own business | Her episodes cover clients, pricing and systems. VAs chase proposals, invoices and onboarding for themselves and for their clients. | No public email found; message through the podcast's listed socials. Don't use the Calendly link on her site, which is for client consults | PP13 below | not sent (found 2026-11-26) |
+| P14 | Abbey Ashley, founder of [The Virtual Savvy](https://thevirtualsavvy.com/) (VA training), host of [Work From Anywhere with The Virtual Savvy](https://podcasts.apple.com/us/podcast/work-from-anywhere-with-the-virtual-savvy/id1877168630) | Women starting and growing virtual assistant businesses | New VAs set up their client systems from scratch: proposals, onboarding, invoices. A ready follow-up list fits that first-year setup. | [thevirtualsavvy.com/contact](https://thevirtualsavvy.com/contact) | PP14 below | not sent (found 2026-12-03) |
+| P15 | Ben Robinson, founder of [Bookkeeper Launch](https://bookkeepers.com/bookkeeper-launch/) ([bookkeepers.com](https://bookkeepers.com/our-story/)) | People starting virtual bookkeeping businesses | His program teaches "systems, and marketing" alongside bookkeeping. New bookkeepers need to follow up on proposals and onboard clients. | [bookkeepers.com/contact](https://bookkeepers.com/contact) | PP15 below | not sent (found 2026-12-03) |
+| P16 | Michael Palmer, host of [The Successful Bookkeeper podcast](https://www.thesuccessfulbookkeeper.com/podcast) | Bookkeeping firm owners | His guests talk about systems for running the firm (Ben Robinson was EP60). Client onboarding and chasing late documents fit the app. | [thesuccessfulbookkeeper.com/contact](https://www.thesuccessfulbookkeeper.com/contact) | PP16 below | not sent (found 2026-12-03) |
+| P17 | Colie James, [coliejames.com](https://coliejames.com/) (Dubsado Certified Specialist, client-experience and workflow coaching for photographers, with a [podcast](https://coliejames.com/podcast)) | Photographers setting up their client workflow | She teaches inquiry-to-booking systems and client emails. Buzzyfly's follow-ups and onboarding plan suit photographers who aren't ready for a full CRM setup. | [coliejames.com/contact](https://coliejames.com/contact) | PP17 below | not sent (found 2026-12-08) |
+| P18 | Erin and Ben Youngren, [The Youngrens](https://theyoungrens.com/photographers/creativerising/cr-107/), hosts of the [Creative Rising podcast](https://podcasts.apple.com/us/podcast/creative-rising/id1464017907) | Wedding and portrait photographers | Their episode 107 is about following up on inquiries several times over 30 to 60 days, which is the app's Today list. | contact page on theyoungrens.com (it blocked our checker with a 403; open it in a browser) or their listed Facebook group | PP18 below | not sent (found 2026-12-08) |
 
 ### Partner pitches (role 12)
 
@@ -586,6 +821,46 @@ Hi Nicki and Kate, your show covers the business side of copywriting, and one ga
 Subject: For writers landing their first clients
 Hi Christine, your audience is getting their first paying clients, which is exactly when the follow-up email gets skipped. I make Buzzyfly, a small browser app that shows who needs a nudge today and has the email written with their name and project: proposal follow-ups, invoice reminders, welcome and intake emails. I'd like to give you a free copy, no obligation. Try it first with sample clients: https://buzzyfly.com/demo?utm_source=paidcopywriter&utm_medium=partner&utm_campaign=partner-paidcopywriter. If you'd ever mention it, I can set up a referral share on terms we agree. [Owner name], support@buzzyfly.com
 
+**PP11 (Steve Folland, Being Freelance).**
+Subject: A small tool for the follow-ups freelancers put off
+Hi Steve, I've been listening to Being Freelance. One thing guests keep coming back to is the email they meant to send and didn't: the quiet proposal, the late invoice. I make Buzzyfly, a small browser app for solo freelancers. Each day it lists who needs a follow-up, and the email is already written with the client's name and project. They copy it and send it from their own inbox. I'd like to give you a free copy to try, no obligation. If you think it suits the community, I'd offer a referral share on terms we agree. You can try it first with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=beingfreelance&utm_medium=partner&utm_campaign=partner-beingfreelance
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP12 (Frankie Tortora, Doing It For The Kids).**
+Subject: For freelance parents with 20 minutes between pickups
+Hi Frankie, DIFTK members work in short blocks around their kids, and the admin is what slips: the follow-up on a quote, the invoice reminder, the welcome email for a new client. I make Buzzyfly, a small browser app. It shows who needs an email today and has it written, with the client's name and project filled in, so a 20-minute window is enough. I'd like to give you a free copy to try, no obligation. If it suits your members, I'd offer a referral share on terms we agree. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=diftk&utm_medium=partner&utm_campaign=partner-diftk
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP13 (Holly Copsey, The Visionary VA Podcast).**
+Subject: Free review copy: VA follow-ups, already written
+Hi Holly, your show is for VAs building a business that works for them, and the client admin is a big part of that. I make Buzzyfly, a browser app that lists who needs a follow-up today and has the email ready: proposal follow-ups on day 3, 7 and 14, late-invoice reminders, onboarding emails and scope-creep replies. The VA copies it and sends it from their own inbox. I'd like to give you a free copy to try, no obligation, and a referral share on terms we agree if you'd recommend it. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=visionaryva&utm_medium=partner&utm_campaign=partner-visionaryva
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP14 (Abbey Ashley, The Virtual Savvy).**
+Subject: A free tool for your VAs' client follow-ups
+Hi Abbey, your students are setting up their client systems from scratch, and the follow-up after a proposal or an unpaid invoice is often the part that slips. I make Buzzyfly, a small browser app that lists who needs a follow-up today and has the email ready with the client's name and project filled in: proposal follow-ups on day 3, 7 and 14, late-invoice reminders, and a 10-step onboarding plan for new clients. The VA copies it and sends it from their own inbox. I'd like to give you a free copy to review, no obligation, and a referral share on terms we agree if you'd recommend it. Try it first with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=thevirtualsavvy&utm_medium=partner&utm_campaign=partner-thevirtualsavvy
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP15 (Ben Robinson, Bookkeeper Launch).**
+Subject: Client follow-ups for new bookkeepers, already written
+Hi Ben, Bookkeeper Launch teaches systems as well as the books. One system new bookkeepers often skip is the follow-up: the proposal that went quiet, the welcome and intake emails for a new client. I make Buzzyfly, a browser app that shows who needs an email today and has it written, with the client's name and project filled in. I'd like to give you a free copy to review, no obligation, and a referral share on terms we agree if it suits your students. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=bookkeeperlaunch&utm_medium=partner&utm_campaign=partner-bookkeeperlaunch
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP16 (Michael Palmer, The Successful Bookkeeper).**
+Subject: A small tool for onboarding and follow-ups, to review
+Hi Michael, your show is about running a bookkeeping firm with good systems. I make Buzzyfly, a small browser app for solo service businesses: each day it lists who needs a follow-up or an onboarding step, and the email is already written with their name and project. They copy it and send it from their own inbox. Client data stays in the browser. I'd like to give you a free copy to try, no obligation. If it suits your listeners, I'd offer a referral share on terms we agree. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=successfulbookkeeper&utm_medium=partner&utm_campaign=partner-successfulbookkeeper
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP17 (Colie James).**
+Subject: A lighter follow-up tool for photographers not ready for a CRM
+Hi Colie, you help photographers build their client systems in Dubsado. Some of the photographers you talk to aren't ready for a full CRM yet but still lose inquiries to slow follow-up. I make Buzzyfly, a small browser app: it lists who needs a follow-up today and has the email ready with their name and project, from the first inquiry recap to day 3, 7 and 14 proposal follow-ups and a 10-step onboarding plan. They copy it and send it from their own inbox. I'd like to give you a free copy to review, no obligation, and a referral share on terms we agree if you'd point people to it. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=coliejames&utm_medium=partner&utm_campaign=partner-coliejames
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP18 (Erin and Ben Youngren, Creative Rising).**
+Subject: Your inquiry follow-up episode, as a daily list
+Hi Erin and Ben, your Creative Rising episode on turning inquiries into bookings made the case for following up several times over weeks. I make Buzzyfly, a browser app that puts those follow-ups on a Today list with the email already written: a recap after the first call, then the day 3, 7 and 14 proposal follow-ups, with the client's name and project filled in. The photographer copies it and sends it from their own inbox. I'd like to give you a free copy to try, no obligation, and a referral share on terms we agree if it suits your listeners. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=creativerising&utm_medium=partner&utm_campaign=partner-creativerising
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
 ## Newsletters (role 13)
 
 Checked on each newsletter's own booking page on 2026-11-03. Numbers are what the publisher
@@ -597,6 +872,16 @@ states, not ours. **Every one is paid placement: it needs the owner's yes and bu
 | N1 | The Freelance Gig | "12,000+ freelancers", weekly on Fridays; states 47.3% open rate, 4% click rate | "Bonus Points" link, **$27**: a link to a blog post or social post of ours | Participating Sponsor $197, Premier Headlining Sponsor $277, 4-issue packages $597 / $947 | [passionfroot.me/the-freelance-gig](https://www.passionfroot.me/the-freelance-gig) |
 | N2 | All Things Freelance Writing (founder Jessica Walrack) | Weekly jobs email to freelance writers; page states "over 7,400 subscribers" | Primary sponsorship, one week (image, up to 50 words, one link; price shown only at booking) | Primary sponsorship one month $1,500; LinkedIn sponsored post $600 | [passionfroot.me/all-things-freelance-writing](https://www.passionfroot.me/all-things-freelance-writing) |
 | N3 | Letters for Creatives (Celeste Tsang, Substack) | Creatives and writers; page states 634 subscribers, 35% open rate (page last updated 2025-02-03, so confirm) | Sponsorship from **$15** | Up to $80 | [celestetsang.substack.com/p/sponsorship](https://celestetsang.substack.com/p/sponsorship) |
+
+### Free guest-post outlets (no payment, found 2026-12-08)
+
+The owner said no paid ads, so these are free places to publish a useful article with one link.
+
+| # | Outlet | What they take | How to pitch | Cost |
+|---|---|---|---|---|
+| G1 | [Make a Living Writing](https://makealivingwriting.com/guest-post-guidelines/) | Guest posts for freelance writers on marketing, getting clients and the business of freelancing; they prefer about 1,200 words with first-hand, practical advice | Email editor@makealivingwriting.com with a headline and outline in the body (per their guidelines page) | Free. Their page says some guest posts are unpaid, and it lists no fee to submit |
+
+**G1 pitch (owner sends):** Headline: "The 3 follow-up emails freelance writers skip, and the exact words to send". Outline: day-3, day-7 and day-14 proposal follow-ups, the 1, 7 and 14 day overdue-invoice reminders, and how to keep them on one list. One link at the end: https://buzzyfly.com/overdue-invoice-email?utm_source=makealivingwriting&utm_medium=guest&utm_campaign=guest-malw (the free tool, not the store). The article must stand on its own as advice.
 
 Recommendation if the owner wants one cheap test: **N1 "Bonus Points" at $27**, linking the
 free tool post (people click free tools), with
@@ -611,7 +896,30 @@ No sign-up." Link: https://buzzyfly.com/overdue-invoice-email
 |---|---|---|---|
 | Indie Hackers | yes (below, 2026-11-12) | owner posts any weekday; free | - |
 | Product Hunt | yes (below) | owner picks; schedule up to 1 month ahead | - |
+| BetaList | yes (below, 2026-11-26) | owner submits any day; use the free queue | - |
 | Show HN | yes (below, 2026-11-05): `/demo` is live with no sign-up, which is what HN's rules ask for | owner picks a weekday morning US time | - |
+
+### BetaList launch kit (role 15, 2026-11-26)
+
+Checked on [betalist.com/criteria](https://betalist.com/criteria) (2026-11-26). BetaList takes
+software that is new to its readers, including "a launched product that's live but hasn't had
+much exposure yet", which fits Buzzyfly. Each startup can be featured at most twice (pre-launch
+and launch), so this is our one launch slot. They want a distinct landing page (not a template,
+not a free subdomain) with a clear way in. We have that: /demo opens the real app with no
+sign-up. The criteria page doesn't state a wait time or price. If the submit form offers a paid
+faster slot, skip it: the owner said no paid ads.
+
+- **Name:** Buzzyfly
+- **URL:** https://buzzyfly.com/demo?utm_source=betalist&utm_medium=launch&utm_campaign=betalist
+- **One-liner:** "Know which client to follow up with today, with the email already written"
+- **Description:** "Buzzyfly is a browser app for freelancers, VAs and coaches. Add a client and where they are (proposal sent, invoiced, new). Each day the Today list shows who needs you and has the email ready: day 3, 7 and 14 proposal follow-ups, late-invoice reminders at 1, 7 and 14 days, onboarding emails and scope-creep replies, with the client's name and project filled in. You copy it and send it from your own inbox. Client data stays in your browser. Try it with sample clients, no sign-up. $49 once, no subscription."
+- **Images:** https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/launch/ph-gallery-1.jpg, then ph-gallery-2.jpg (same folder)
+- **Topics:** Productivity, Freelance, Email
+- **Checklist:**
+  1. Owner: open /demo on a phone that day and check it loads with no "Just a moment..." screen.
+  2. Owner: sign in at betalist.com and submit at betalist.com/submit with the fields above. Free queue only.
+  3. When BetaList emails a feature date, add it to the Launches table. Reply to any comments yourself.
+  4. Next week: log visits and buy clicks for `betalist` on the scoreboard.
 
 ### Indie Hackers launch kit (role 15, 2026-11-12)
 
@@ -764,9 +1072,39 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "What's the simplest way to invoice and get paid?" Post idea: simple-invoice-setup (POSTS.md).
 - Competition note: lead-finder services now list these same Reddit threads to tool sellers. Replies that are fast, complete and link-free will stand out from the pitches.
 
+### Added 2026-11-27 (from L50 to L55)
+- "Leads fall through the cracks when we're busy." FAQ for /store: the Today list exists for exactly this.
+- "Half our quotes go unanswered." Post idea: quote-follow-up-schedule (POSTS.md): day 2, day 5 with a concrete slot, day 10 close.
+- "Clients delay projects by not responding." Post idea: waiting-on-client-clause (POSTS.md).
+- "Clients dispute payment." FAQ: written sign-off at each stage, plus "list what wasn't delivered".
+- "A big company hasn't paid since July." Post idea: ask whether you're set up as a vendor in their AP system.
+- "What tools should a new freelancer use?" The strongest buyer moment this week. A disclosed, rule-compliant mention with the free demo fits here.
+
+### Added 2026-12-02 (from L56 to L59)
+- "How do I protect myself from clients who don't pay?" Post idea: deposit-before-you-draw (POSTS.md).
+- "Lots of enquiries, no bookings." Post idea: enquiry-to-booking (POSTS.md): reply fast, price early, one next step, follow up on day 2 and 5.
+- "What gets invoices paid faster?" Already covered well in the queue. New angle: check whether a big customer needs a PO number.
+- "I'm tired of chasing payment with family in the business." FAQ angle: a fixed time slot for chasing plus pre-written messages takes the emotion out. That's what the app's reminders are for.
+- New buyer segment worth a post series: artists and illustrators on commission (r/artbusiness). The same follow-up and deposit problems, in their own words.
+
+### Added 2026-12-04 (from L60 to L64)
+- "Clients disappear for the holidays and don't pay." The most timely post this month: paid-before-the-holidays (POSTS.md). Post it in the first half of December.
+- "Clients text changes instead of emailing." Post idea: texted-changes (POSTS.md): "I'll confirm by email so it's in one place."
+- "How do I word revision limits without sounding rigid?" Covered by revision-limit-reply. New angle: ask for one consolidated list per round.
+- "I keep losing track of who I owe a follow-up." The core Buzzyfly problem, again in the buyer's own words.
+- "How do I know if they read my quote?" FAQ: you can't reliably. Follow up with an easy question instead.
+
+### Added 2026-12-09 (from L65 to L70)
+- "UK client gone silent on an overdue invoice." FAQ: pause work, name the Late Payment Act, email their finance team directly. Our free reminder writer drafts the email.
+- "Late payments as a freelancer." Same answer as L2 and L3: deposits, milestones and a fixed reminder schedule (due date, 1 week, 2 weeks), which the app's invoice reminders follow.
+- "'Just checking in' gets ignored." Post idea: just-checking-in (POSTS.md). Ask one easy question. The day-14 "shall I close this?" email is the easiest to answer.
+- "Small follow-ups slip through." The core Buzzyfly problem again: one dated list, checked daily.
+- "Client ghosted, now wants a December rush." Post idea: rush-request-unpaid (POSTS.md). Old invoice first, rush paid upfront.
+- "Hard negotiators pay late and expand scope." Covered by deposit-before-start and before-you-sign-scope. New angle: trade scope for price instead of cutting your rate.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked: the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-09): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg
