@@ -348,7 +348,7 @@ If they say yes, the extra work is paid from here on. If they push back hard, th
 Try the free Buzzyfly demo: the scope and change-order replies are ready to copy, with sample clients, no sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=when-to-let-a-client-go
 
-### demo-video-retainer | posted 2026-11-18, youtube id CkbLBt3KI1c (https://www.youtube.com/watch?v=CkbLBt3KI1c); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-retainer | posted 2026-11-18, youtube id CkbLBt3KI1c (https://www.youtube.com/watch?v=CkbLBt3KI1c); instagram tried 2026-12-09, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-retainer.mp4
 Title: Project done? Offer a monthly retainer before you say goodbye
 Project wrapped and you're about to start looking for the next client from zero? Ask the happy one first. This is the real Buzzyfly app with sample clients: pick the client, pick the retainer offer, and the email is written with their name and project. A set number of hours a month, booked ahead, at a set price. Copy it and send it from your own inbox.
@@ -655,7 +655,7 @@ Day 14: "Shall I close this for now? Happy to reopen whenever suits."
 Buzzyfly puts each one on your Today list on the right day, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=just-checking-in
 
-### demo-video-welcome | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-welcome | posted 2026-12-09, youtube id zhDcfg3XpaM (https://www.youtube.com/watch?v=zhDcfg3XpaM); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-welcome.mp4
 Title: New client said yes? Send this welcome email the same day
 A new client said yes. Now they're waiting to hear what happens next. This is the real Buzzyfly app with sample clients: pick the client and "Welcome a new client", and it's written with their name and project: intake questions today, a kickoff call this week, a written summary with dates, and the start date. Fill the brackets, copy it and send it from your own inbox.
