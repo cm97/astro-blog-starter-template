@@ -1,29 +1,31 @@
 ---
 title: "Exact Reply When a Client Asks for Just One More Thing"
-description: "The three-line reply for when a client asks for just one more thing, plus a checklist for the rest of the week."
-pubDate: 2026-12-08
+description: "The three-line reply for when a client asks for just one more thing, plus the 7-step checklist that holds the line on a slammed afternoon."
+pubDate: 2026-12-09
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
-featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email, plus a 10-step onboarding plan and a 20-minute Monday reset. One-time."
+featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 ---
 
 A client messages at 4:12 p.m. with "can you just add this one thing." You already delivered. The deposit is in. Your next block is booked. If you say yes, the week slides. If you ignore it, the relationship cools.
 
-This is the reply that holds the line without sounding like a robot.
+This is the reply that holds the line without sounding like a robot, plus the exact checklist so you do not rebuild the boundary from memory next time.
 
 ## The failure mode
 
 You rebuild the boundary from memory every time. Sometimes you add the extra for free because you are tired. Sometimes you freeze and reply two days later with a vague "let me see." Either way the original scope dies and the next project starts with a bigger ask.
 
-## The 20-minute scope checklist (run it the same hour the ask lands)
+## The 7-step scope checklist (run it the same hour the ask lands, 12 minutes)
 
-1. Open the original agreement or proposal. Copy the exact deliverables line.
-2. Name the new ask in one sentence. Is it in the list? Yes or no.
-3. If no, write the price and the date it would actually ship.
-4. Send the three-line reply below. Do not edit it in the moment.
-5. Log the reply and the next date on the client card so Thursday does not invent a different version.
+1. Open the original agreement or proposal. Copy the exact deliverables line into a note. Time box: 60 seconds.
+2. Name the new ask in one sentence. Paste it under the original line. Is it in the list? Yes or no. Mark it. Time box: 90 seconds.
+3. If no, write the price and the date it would actually ship. Use your standard rate or the number from the original proposal. Do not invent under pressure. Time box: 2 minutes.
+4. Pull the three-line reply below. Replace only the two brackets. Do not edit the rest in the moment. Time box: 60 seconds.
+5. Send it from your normal email. Copy the sent time. Time box: 30 seconds.
+6. Log the reply, the price you named, and the next touch date on the client card or a sticky. If no reply by that date, send the second line. Time box: 90 seconds.
+7. Close the tab. Do not reopen the thread until the next touch date. Time box: 10 seconds.
 
 Fill-in before you hit send:
 
@@ -47,6 +49,12 @@ If they push once:
 > Understood. The current plan stays. We can revisit after this delivery if you still want it.
 
 Send it the same day. Waiting turns a 90-second boundary into a two-day negotiation.
+
+## Exact phrases for the common variants
+
+- Client says "it will only take five minutes": reply with the three-line version and the real ship date. Do not debate the five minutes.
+- Client says "I thought it was included": paste the original scope line first, then the three-line reply.
+- Client says "can you just this once": use the push-back line and log the date so the next ask is not the first.
 
 ## What still breaks when this only lives in your head
 
