@@ -2,26 +2,37 @@
 
 Kept by the Media associate. Ready to use; nothing here has been sent, posted or uploaded.
 
-## YouTube channel: week of 2026-12-02
+## YouTube channel: week of 2026-12-09
 
 Channel: Fund Monetization (@fundmonetization).
 
-19 team videos are already Shorts (IDs in `team/POSTS.md`). New since 11-25:
-30-day check-in ffPxoWJ7JaY (went up 11-27 after two 429s) and lead-gone-quiet
-L3xVTxpRI4U (12-01). Don't upload these again.
+### Upload this week: nothing new
+All 25 team videos in `public/social/video/` are already Shorts (IDs in
+`team/POSTS.md`). New since 12-02: was-it-the-price FzJVQMe9p5A,
+scattered-feedback X7WO8S10u3w, revisions 24CurTKwuKs, change-order
+e5O01mQrm4k, lead-recap ceFFdU1k7rY, midweek-checkin Bx0XFAHIlxY. The video
+poster uploads each new team video the day after it ships, so there is no
+backlog. Don't upload any of these again.
 
-### Upload this week: 1 Short
-`public/social/video/cartoon-was-it-the-price.mp4` is the only team video
-not on YouTube. It's `ready` in POSTS.md, so the video poster uploads it. If
-the owner uploads it by hand, mark it `posted` in POSTS.md the same day.
+### This week's YouTube job: pin the /demo comment on the 6 newest Shorts
+These went up after the 11-18 checklist. Each needs its own pinned comment,
+pointing to the free demo:
 
-- **Title (58):** Proposal quiet for a week? Don't guess the price, ask this
-- **Description:** Proposal sent. A week of quiet. Was it the price? The scope? The timing? So you guess, or you cut your price. The Buzzyfly Digital System puts the day-7 proposal follow-up on your Today list, already written: if something doesn't fit, like the scope, the price or the timing, tell me which part and I'll adjust it. You copy it and send it from your own inbox. Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=cartoon-was-it-the-price. Full app, $49 once, no subscription: https://www.buzzyfly.com/store
-- **Tags:** proposal follow up, freelance pricing, client went quiet, freelancer tips, small business
-- **Pinned comment:** When a proposal goes quiet, do you ask what didn't fit, or drop your price? See the day-7 follow-up in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
+| Short | ID | Pinned comment |
+|---|---|---|
+| was-it-the-price | FzJVQMe9p5A | When a proposal goes quiet, do you ask what didn't fit, or drop your price? See the day-7 follow-up in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| scattered-feedback | X7WO8S10u3w | Where does client feedback end up for you: email, texts, or DMs? Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| revisions | 24CurTKwuKs | How many rounds of revisions do you include before you charge? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| change-order | e5O01mQrm4k | Do you put scope changes in writing before you start them? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| lead-recap | ceFFdU1k7rY | How soon after a first call do you send the recap? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| midweek-checkin | Bx0XFAHIlxY | Do you send clients an update before they ask "any update?" Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+
+If you edit a description, put this line first and keep the store link
+below it: "Try the free demo first, no sign-up: https://buzzyfly.com/demo.
+Full app, $49 once, no subscription: https://www.buzzyfly.com/store".
 
 ### Still open from 11-18: owner, 15 minutes in YouTube Studio
-1. On each Short (19 now, 20 once this week's is up), **pin this comment**:
+1. On each Short (all 25), **pin this comment**:
 
    > Want to see it with real sample clients first? Free demo, no sign-up, nothing saved: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
    > If it fits, it's $49 once at https://www.buzzyfly.com/store. No subscription. 30-day refund if you can't access the app or it isn't as described.
@@ -39,16 +50,90 @@ the owner uploads it by hand, mark it `posted` in POSTS.md the same day.
    (it was `/store` in the 11-04 plan; switch to `/demo` per ADVICE.md).
 
 ### Decision for the owner: channel name (open since 11-04)
-All 19 Shorts on "Fund Monetization" are Buzzyfly videos, but the name reads like
+All 25 Shorts on "Fund Monetization" are Buzzyfly videos, but the name reads like
 a finance channel and doesn't say Buzzyfly.
 **Suggestion:** rename to **Buzzyfly** (handle like @buzzyflyapp if free).
 YouTube keeps the videos and subscribers when you rename. Handle changes are
 limited, so change it only once. Owner's call.
 
-## Pitches: ready to send, week of 2026-12-02
+## Pitches: ready to send, week of 2026-12-09
 
 Both are free to pitch. Send from support@buzzyfly.com (or your own address),
 never from a bot. Each email links the free demo, not the store.
+
+### P11. Small Business Straight Talk (podcast, host Amber De La Garza)
+- **Why it fits:** Amber De La Garza's podcast is for "service-based small
+  business owners". Her guest page lists "Tools and workflows for client
+  onboarding" and "CRM systems and lead nurturing" as topics she's accepting.
+  That's exactly what Buzzyfly's routine covers.
+- **Angle (a story, not an ad):** "The follow-up and onboarding steps that
+  slip when you're busy, and the written routine that stops it": recap after
+  the first call, day-7 proposal nudge, welcome and intake on day 1.
+- **Where to find the contact:** https://amberdelagarza.com/guestrequest/, then
+  the "Submit Guest Application" form. **Read the page first.** She says she's
+  *not* looking for business coaches or productivity/time-management experts.
+  For expert guests she asks for past podcast episode links. If the owner has
+  none, apply to her "Behind The Business" series as a small business owner
+  instead, which asks for the real story of running the business.
+- **Form answer / email (under 150 words):**
+
+  Subject: Guest idea: the client follow-ups that slip in a busy week
+
+  Hi Amber,
+
+  Service businesses rarely lose clients because the work was bad. They lose
+  them in the gaps: the recap promised "tomorrow" that goes out on Friday,
+  the proposal nobody follows up, the new client who waits three days for a
+  welcome email.
+
+  I'd like to talk through a simple written routine for those gaps. What to
+  send after a first call, on day 7 after a proposal, and on day 1 with a new
+  client, with the exact wording, so listeners can set it up the same day.
+
+  I run Buzzyfly, a small browser app built around that routine (free demo at
+  buzzyfly.com/demo). Happy to share the honest story of building it as a
+  small business, too.
+
+  Thanks for considering it,
+  [Owner name]
+
+### P12. The Creative Boom Podcast
+- **Why it fits:** Creative Boom (an independent magazine for the creative
+  industry) runs a podcast, and its "Get featured" page invites guest
+  suggestions and self-nominations. This is a separate route from P7, the
+  opinion piece. Designers, illustrators and copywriters are the freelancers
+  most likely to avoid chasing clients.
+- **Angle (a story, not an ad):** "Why creatives hate following up, and how to
+  make it feel less like begging." A conversation about the awkwardness, plus
+  three short emails creatives can use.
+- **Where to find the contact:** https://www.creativeboom.com/submit/ gives
+  podcast@creativeboom.com for guest suggestions. **Send P7 or P12, not both
+  on the same day.** Same publication, so space them a week apart.
+  The same page sells sponsored coverage. Not used here, and it needs the
+  owner's yes.
+- **Email (under 150 words):**
+
+  Subject: Podcast guest idea: why creatives hate following up
+
+  Hi,
+
+  I'd like to nominate myself as a guest for the Creative Boom Podcast, on a
+  topic most freelancers avoid: following up.
+
+  Many creatives send one follow-up after a proposal, feel pushy, and stop.
+  Invoices go unchased because the email feels awkward. I'd love to talk about
+  why that happens and how to make follow-ups feel like part of the service.
+  I'd share three short emails, word for word, that listeners can use the
+  same day.
+
+  I run Buzzyfly, a small browser app built around a daily follow-up routine
+  (free demo at buzzyfly.com/demo), but the conversation doesn't need to be
+  about it.
+
+  Thanks,
+  [Owner name]
+
+## Earlier pitches (still ready, not sent)
 
 ### P9. IPSE (the UK Self-Employed Association)
 - **Why it fits:** IPSE is a UK not-for-profit membership association for
@@ -124,8 +209,6 @@ never from a bot. Each email links the free demo, not the store.
 
   Thanks,
   [Owner name]
-
-## Earlier pitches (still ready, not sent)
 
 ### P7. Creative Boom (opinion piece)
 - **Why it fits:** Creative Boom is an independent online magazine for the
@@ -443,9 +526,13 @@ never from a bot. Each email links the free demo, not the store.
 | P8 | 2026-11-25 | The Small Business Radio Show (Barry Moltz) | Radio show / podcast | The follow-up gap | No | Not sent |
 | P9 | 2026-12-02 | IPSE (UK Self-Employed Association) | Article | Year-end admin in one hour | No (may offer partnerships, not pitched) | Not sent |
 | P10 | 2026-12-02 | Being Boss (Emily Thompson) | Podcast | Boundaries you can send | No | Not sent |
+| P11 | 2026-12-09 | Small Business Straight Talk (Amber De La Garza) | Podcast (guest form) | Follow-ups that slip in a busy week | No | Not sent |
+| P12 | 2026-12-09 | The Creative Boom Podcast | Podcast | Why creatives hate following up | No (sponsored coverage exists, not pitched) | Not sent |
 
-Checked and dropped: Freelance Heroes (2026-11-25), and Copyhackers (2026-12-02, its "write for us" page now redirects to the home page, so there is no submission route). The Freelance Heroes domain
+Checked and dropped: Freelance Heroes (2026-11-25), and Copyhackers (2026-12-02, its "write for us" page now redirects to the home page, so there is no submission route); 2026-12-09: Shopify blog (page says it is "not accepting unsolicited guest posts or pitches"), Consulting Success podcast (only interviews consultants with 5+ years of consulting), Make Your Biz Extra (guest page returns 404). The Freelance Heroes domain
 (freelance-heroes.com) now serves an unrelated gambling site, so don't link to it.
 
 Owner: when you send one, change its status here (or tell the next run) with the date.
 Tip: in older pitches (P1 to P4), swap the "buzzyfly.com" sign-off for "free demo: buzzyfly.com/demo".
+
+Also see `team/SALES.md` "Free guest-post outlets" (G1 Make a Living Writing, pitched by Sales B on 12-08). Not repeated here.
