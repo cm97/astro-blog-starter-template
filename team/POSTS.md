@@ -348,7 +348,7 @@ If they say yes, the extra work is paid from here on. If they push back hard, th
 Try the free Buzzyfly demo: the scope and change-order replies are ready to copy, with sample clients, no sign-up.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=when-to-let-a-client-go
 
-### demo-video-retainer | posted 2026-11-18, youtube id CkbLBt3KI1c (https://www.youtube.com/watch?v=CkbLBt3KI1c); instagram tried 2026-12-09, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-retainer | posted 2026-11-18, youtube id CkbLBt3KI1c (https://www.youtube.com/watch?v=CkbLBt3KI1c); blocked for instagram: 4 tries on 2026-12-09 and 12-10 all stuck at "still processing", never went live (media checked each time), so skip it and use the next video; ready for facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-retainer.mp4
 Title: Project done? Offer a monthly retainer before you say goodbye
 Project wrapped and you're about to start looking for the next client from zero? Ask the happy one first. This is the real Buzzyfly app with sample clients: pick the client, pick the retainer offer, and the email is written with their name and project. A set number of hours a month, booked ahead, at a set price. Copy it and send it from your own inbox.
@@ -663,7 +663,7 @@ A new client said yes. Now they're waiting to hear what happens next. This is th
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-welcome
 $49 once, no subscription.
 
-### cartoon-intake-questions | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-intake-questions | posted 2026-12-10, youtube id _6QlOdKcVmg (https://www.youtube.com/watch?v=_6QlOdKcVmg); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-intake-questions.mp4
 Title: "That's not what I meant"? Ask these questions on day 0
 New client, you jump straight in. Five days later: "That's not what I meant." Wrong guess, start again.
