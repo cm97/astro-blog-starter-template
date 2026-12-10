@@ -113,7 +113,7 @@ If Monday arrives and you cannot find the list:
 
 The dates never get written. You open the inbox, see a new request, and the old proposal disappears. The Day 7 email gets rewritten three times and stays in drafts. By the time you remember, the client has already moved on or the project has drifted.
 
-A note in a folder still requires you to remember to open it. The $49 Digital System keeps the client list, the due dates, and 21 built-in emails in one browser app. Open Today, see who is due, copy the filled draft, send it from your own inbox, mark it done. The Monday reset sits next to it, so the follow-ups still happen on the weeks you are slammed.
+A note in a folder still requires you to remember to open it. The $49 Digital System keeps the client list, the due dates, and 21 built-in emails in one browser app. Open Today, see who is due, copy the filled draft, send it from your own inbox, mark it done. The Monday reset sits next to it, so the list of who is due is in front of you on a slammed week. You still send each email yourself.
 
 One-time. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
