@@ -83,7 +83,10 @@ const articleLd = JSON.stringify({
 			   untouched. */
 			.title hr { width: 60px; height: 4px; margin: 0.2em auto 0; border: 0; border-radius: 999px; background: var(--accent); }
 			@media (max-width: 640px) { .title { padding: 0.5em 0; } .title h1 { font-size: 2rem; line-height: 1.15; } }
-			.date { margin-bottom: 0.5em; color: rgb(var(--gray-dark)); }
+			/* Dateline sits below the title and its accent rule, so the headline
+			   leads and the date reads as the metadata it is. Contrast token
+			   (--gray-dark) kept from the 2026-12-05 accessibility fix. */
+			.date { margin: 0.7em 0 0; color: rgb(var(--gray-dark)); font-size: 0.9em; }
 			.last-updated-on { font-style: italic; }
 			.tag-line { text-align: center; margin-bottom: 0.5em; }
 			.tag-line span { display: inline-block; padding: 0.2em 0.7em; border-radius: 999px; background: rgb(var(--gray-light)); color: rgb(var(--gray-dark)); font-size: 0.75em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
@@ -138,6 +141,8 @@ const articleLd = JSON.stringify({
 				<div class="prose">
 					{category && <div class="tag-line"><span>{category}</span></div>}
 					<div class="title">
+						<h1>{title}</h1>
+						<hr />
 						<div class="date">
 							<FormattedDate date={pubDate} />
 							{
@@ -148,8 +153,6 @@ const articleLd = JSON.stringify({
 								)
 							}
 						</div>
-						<h1>{title}</h1>
-						<hr />
 					</div>
 					<slot />
 					<div class="article-end" aria-hidden="true"><span></span><span></span><span></span></div>
