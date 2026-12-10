@@ -86,4 +86,4 @@ Checked against the blog folder: none has a post yet. Same rules as above (title
 4. **DONE 2026-12-10 (`client-keeps-changing-their-mind-exact-reply`).** "Client keeps changing their mind: the exact reply": target "client keeps changing their mind". Link `revisions-used-up-exact-reply` and `can-you-just-add-this-exact-reply`; pitch the change-order reply.
 5. **"How to quote a freelance project when you're not sure"**: target "how to quote a freelance project". Link `pricing-your-time-without-guessing` and the free rate tool; end on /store.
 
-2026-12-10: topic 4 written by SEO Master. Topics 1, 2, 3 and 5 still open; topic 1 (contract checklist) has now waited three weeks, so it goes first.
+2026-12-10: topic 4 written by SEO Master. Topics 1, 2, 3 and 5 still open; topic 1 (contract checklist) has now waited three weeks, so it goes first. New topic 6 replaces 4 in the queue: **"How to end a client relationship politely (exact email)"**, target "how to fire a client" / "how to end a client relationship". No post covers it (checked 2026-12-10). Link `client-keeps-changing-their-mind-exact-reply` and `how-to-say-no-to-a-client-politely`; end on /store.
