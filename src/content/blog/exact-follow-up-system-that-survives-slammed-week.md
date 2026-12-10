@@ -76,6 +76,39 @@ Checking in on [project]. On track for the next piece on [date]? Anything blocke
 
 [Your name]
 
+**Invoice reminder (day 7 past due)**
+
+Subject: Invoice [number] — quick note
+
+Hi [Name],
+
+Invoice [number] for [amount] is now 7 days past due. Payment link: [link]. Reply if you need a different method and I will send it today.
+
+[Your name]
+
+## Phone-only version (8 minutes from your phone)
+
+When you are not at a desk. Same system. Smaller screen.
+
+1. Open notes. Paste the 6-step checklist at the top.
+2. Open messages. Send the matching email to the three oldest due today. Fill name, project, date only.
+3. Set a phone reminder for the next date on each (+3 or +7).
+4. Close the app. Do not reopen the thread until the reminder fires.
+
+Exact phone-paste under 160 characters for day-7:
+
+> Following up on the [project] proposal from [date]. Reply with any questions or I close the file for now.
+
+## Recovery loop when the list is empty or buried
+
+If Monday arrives and you cannot find the list:
+
+1. Open the last three proposal threads. Write the send date next to each name.
+2. If more than 7 days old and no reply, send the day-14 close.
+3. Add five new open items from the inbox that have no next date.
+4. Write one line on the note: "Recovery run [date] — next scan tomorrow."
+5. Cap at five total. Park the rest.
+
 ## What still breaks when this only lives in your head
 
 The dates never get written. You open the inbox, see a new request, and the old proposal disappears. The Day 7 email gets rewritten three times and stays in drafts. By the time you remember, the client has already moved on or the project has drifted.
