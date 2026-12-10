@@ -662,3 +662,13 @@ A new client said yes. Now they're waiting to hear what happens next. This is th
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-welcome
 $49 once, no subscription.
+
+### cartoon-intake-questions | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-intake-questions.mp4
+Title: "That's not what I meant"? Ask these questions on day 0
+New client, you jump straight in. Five days later: "That's not what I meant." Wrong guess, start again.
+
+The Buzzyfly Digital System's onboarding plan puts the intake questions on day 0, already written: what a great result looks like, who else approves the work, any hard deadline, what didn't work before, and which logins and files you'll need. You copy them and send them from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-intake-questions
+$49 once. Browser app. No subscription.
