@@ -3,10 +3,11 @@ title: "Client Went Quiet After the Proposal? Send This Exact Follow-Up"
 seoTitle: "Client Quiet After the Proposal? Send This Follow-Up"
 description: "Paste-ready day 3, 7 and 14 emails for when a proposal goes silent so the deal does not die in your inbox."
 pubDate: 2026-10-19
-updatedDate: 2026-11-24
+updatedDate: 2026-12-10
 category: sales
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
+featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
 ---
 
@@ -180,6 +181,16 @@ Next action: wait / invoice / reduced scope / closed
 23. Pre-write the day-3 line in the calendar note the day the proposal leaves. The 8-minute block only needs a paste and send.
 24. After any parked “later”, set one calendar reminder for the first day of the named month. One note only.
 25. If three proposals hit day 7 the same morning, send all three before 11am. Do not spread them across the day.
+26. Write the exact Stripe or invoice link next to the price on the log the minute the proposal leaves. Support questions die without the number.
+27. When a reply lands after 6pm, send only the matching script and close the app. Do not open a longer conversation from the phone.
+28. Cap the “still thinking” hold at one extension. A second “need more time” gets the day-14 close line the same day.
+29. After any paid yes from a day-3 or day-7 reply, add the client name to the Monday reset “Still open” before you close the payment tab.
+30. Keep a single Notes page titled “Proposal log” and append every filled row. Searchable history beats a new document every time.
+31. If the day-3 window was missed by more than 48 hours, send the day-7 line instead. Do not restart the clock with a softer version.
+32. When they ask for a call before deciding, reply with the binary first: “Happy to hop on a short call after you lock or release the [date]. Which is it?” Do not book the call inside the follow-up window.
+33. Log one number at the bottom of every Friday close: proposals still open past day 7. If the number is higher than last week, that becomes Monday priority 2.
+34. Pre-fill the three calendar blocks the same hour the proposal leaves. Empty calendar is how the cadence dies on a slammed week.
+35. After day 14 close, do not move the lead back to “active” because you felt optimistic on Sunday. Parked stays parked until they reply with a date.
 
 ## Phone-only run: 5 minutes, no laptop
 
