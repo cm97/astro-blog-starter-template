@@ -446,7 +446,7 @@ The Buzzyfly Digital System puts a 30-day check-in on your Today list for every 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-30-day-checkin
 $49 once. Browser app. No subscription.
 
-### one-list-follow-ups | ready | facebook: professional portfolio
+### one-list-follow-ups | posted 2026-12-10, id 1115192551682116_122152339995356277 | facebook: professional portfolio
 Image: none
 Follow-ups get missed when they live in your head, your inbox and three apps. Put them in one list:
 
