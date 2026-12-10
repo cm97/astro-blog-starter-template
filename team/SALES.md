@@ -767,6 +767,8 @@ unlock key for the $49 Digital System that you create for them.
 | P16 | Michael Palmer, host of [The Successful Bookkeeper podcast](https://www.thesuccessfulbookkeeper.com/podcast) | Bookkeeping firm owners | His guests talk about systems for running the firm (Ben Robinson was EP60). Client onboarding and chasing late documents fit the app. | [thesuccessfulbookkeeper.com/contact](https://www.thesuccessfulbookkeeper.com/contact) | PP16 below | not sent (found 2026-12-03) |
 | P17 | Colie James, [coliejames.com](https://coliejames.com/) (Dubsado Certified Specialist, client-experience and workflow coaching for photographers, with a [podcast](https://coliejames.com/podcast)) | Photographers setting up their client workflow | She teaches inquiry-to-booking systems and client emails. Buzzyfly's follow-ups and onboarding plan suit photographers who aren't ready for a full CRM setup. | [coliejames.com/contact](https://coliejames.com/contact) | PP17 below | not sent (found 2026-12-08) |
 | P18 | Erin and Ben Youngren, [The Youngrens](https://theyoungrens.com/photographers/creativerising/cr-107/), hosts of the [Creative Rising podcast](https://podcasts.apple.com/us/podcast/creative-rising/id1464017907) | Wedding and portrait photographers | Their episode 107 is about following up on inquiries several times over 30 to 60 days, which is the app's Today list. | contact page on theyoungrens.com (it blocked our checker with a 403; open it in a browser) or their listed Facebook group | PP18 below | not sent (found 2026-12-08) |
+| P19 | Shannon Mattern, [Web Designer Academy](https://webdesigneracademy.com/profitable-web-designer-podcast/), host of the [Profitable Web Designer](https://podcasts.apple.com/us/podcast/profitable-web-designer-with-shannon-mattern/id1641821081) podcast | Women web designers running their own business | Her show is about overdelivering and pricing; scope-creep replies, the revisions-used-up email and proposal follow-ups fit it. | [webdesigneracademy.com/contact](https://webdesigneracademy.com/contact) | PP19 below | not sent (found 2026-12-10) |
+| P20 | Josh Hall, [The Web Design Business Podcast](https://joshhall.co/podcast/) (joshhall.co) | Freelance web designers and small studios | He covers the business side of web design: clients, proposals, process. | [joshhall.co/contact](https://joshhall.co/contact) | PP20 below | not sent (found 2026-12-10) |
 
 ### Partner pitches (role 12)
 
@@ -859,6 +861,16 @@ Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
 **PP18 (Erin and Ben Youngren, Creative Rising).**
 Subject: Your inquiry follow-up episode, as a daily list
 Hi Erin and Ben, your Creative Rising episode on turning inquiries into bookings made the case for following up several times over weeks. I make Buzzyfly, a browser app that puts those follow-ups on a Today list with the email already written: a recap after the first call, then the day 3, 7 and 14 proposal follow-ups, with the client's name and project filled in. The photographer copies it and sends it from their own inbox. I'd like to give you a free copy to try, no obligation, and a referral share on terms we agree if it suits your listeners. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=creativerising&utm_medium=partner&utm_campaign=partner-creativerising
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP19 (Shannon Mattern, Profitable Web Designer).**
+Subject: Scope replies and follow-ups for web designers, already written
+Hi Shannon, your show talks a lot about overdelivering. I make Buzzyfly, a small browser app with the emails web designers put off: the reply when a request is outside the scope, confirming a change in writing with its price, the "revisions are used up" email, and proposal follow-ups on day 3, 7 and 14. Each is written with the client's name and project, and the designer sends it from their own inbox. I'd like to give you a free copy to review, no obligation, and a referral share on terms we agree if it suits your students. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=webdesigneracademy&utm_medium=partner&utm_campaign=partner-webdesigneracademy
+Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
+
+**PP20 (Josh Hall, The Web Design Business Podcast).**
+Subject: A small follow-up tool for web design freelancers, to review
+Hi Josh, your podcast covers the business side of running a web design business. I make Buzzyfly, a browser app that lists which client needs a follow-up today and has the email ready: proposal follow-ups, overdue invoice reminders, a 10-step onboarding plan and scope-creep replies, with the client's name and project filled in. Client data stays in the browser. I'd like to give you a free copy to try, no obligation, and a referral share on terms we agree if you'd recommend it. Try it with sample clients, no sign-up: https://buzzyfly.com/demo?utm_source=joshhall&utm_medium=partner&utm_campaign=partner-joshhall
 Thanks, [owner name], Buzzyfly (support@buzzyfly.com)
 
 ## Newsletters (role 13)
