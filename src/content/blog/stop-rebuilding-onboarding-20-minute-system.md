@@ -3,7 +3,7 @@ title: "Stop Rebuilding Client Onboarding From Scratch (20-Minute System)"
 seoTitle: "Stop Rebuilding Client Onboarding From Scratch"
 description: "Exact 20-minute onboarding sequence so new clients get welcome, intake, and kickoff without you rebuilding it from memory every time."
 pubDate: "Nov 11 2026"
-updatedDate: "Nov 12 2026"
+updatedDate: "Dec 10 2026"
 heroImage: "/blog-placeholder-1.jpg"
 category: "systems"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -26,13 +26,15 @@ The fix is a 20-minute sequence that already exists before the payment hits. Sam
 
 Run this the same day the deposit lands, or first thing the next morning. Timer on. Stop at 20 minutes.
 
-1. Send the welcome email with the exact next step and the intake link or form.
-2. Confirm the kickoff call time or send the calendar link if none is set.
-3. Create the private client note with the project name, start date, and three key outcomes.
-4. Add the client to the weekly reset list so they appear on Monday without hunting.
-5. Set the first mid-project check-in date (day 7 or day 10).
+1. Send the welcome email with the exact next step and the intake link or form. Time box: 4 minutes.
+2. Confirm the kickoff call time or send the calendar link if none is set. Time box: 3 minutes.
+3. Create the private client note with the project name, start date, and three key outcomes. Time box: 4 minutes.
+4. Add the client to the weekly reset list so they appear on Monday without hunting. Time box: 2 minutes.
+5. Set the first mid-project check-in date (day 7 or day 10). Time box: 2 minutes.
+6. Copy the original scope sentence into the note and the welcome. Time box: 3 minutes.
+7. Log the paid amount and payment type. Time box: 2 minutes.
 
-Five actions. Twenty minutes. The emails and form already exist.
+Seven actions. Twenty minutes. The emails and form already exist. Do not open other threads until the timer ends.
 
 Fill this before you start:
 
@@ -43,6 +45,8 @@ Welcome sent: ________
 Intake link sent: ________
 Kickoff time confirmed: ________
 First check-in date set: ________
+Scope sentence written: ________
+Paid amount: $\________ (deposit / full)
 ```
 
 ## Exact emails that do the work
@@ -84,7 +88,14 @@ See you then.
 
 [Your name]
 
-These three cover the first 48 hours. Nothing is rebuilt from memory.
+**Day-0 scope lock (paste into welcome or send separately)**
+Subject: Scope for [project]
+
+Original scope: [one sentence of what is included].
+
+Anything outside that is a change order. Kickoff stays on the written plan.
+
+These cover the first 48 hours. Nothing is rebuilt from memory.
 
 ## Extra concrete steps that keep the first week clean
 
@@ -98,6 +109,12 @@ These three cover the first 48 hours. Nothing is rebuilt from memory.
 - If they have not filled the intake by day 3, send the day-2 nudge once and then wait for the kickoff. Do not chase three times.
 - Log the exact subject lines you used. Next client will not require a rewrite.
 - End the 20 minutes by confirming the client now appears on the weekly list. If they do not, the Monday scan will miss them.
+- Write the three outcomes from the sales call into the note before the welcome leaves. Blank outcomes become vague kickoffs.
+- Pre-write the day-2 nudge subject and body in the same note. The reminder only needs a paste.
+- If payment clears after 4pm, still send the welcome the same evening. Morning silence is the leak.
+- Cap any free clarification questions in the welcome thread to one reply. Then re-paste the intake link.
+- Add the client row to the weekly reset sheet before you close the 20 minutes. Missing row = missing Monday.
+- Keep the intake link, scope sentence, and kickoff time in one note titled with the client name. One open, all available.
 
 ## Phone-only version (15 minutes from your phone)
 
@@ -107,14 +124,26 @@ When you are not at a desk. Same sequence. Notes app open.
 
 > Hi [Name] — payment received for [project]. Intake link: [link]. Kickoff [day/time] or calendar: [link]. Reply if the slot does not work. First deliverable after the form lands.
 
-2. Create a note titled "[Client] onboarding" and paste the intake link plus kickoff time.
+2. Create a note titled "[Client] onboarding" and paste the intake link plus kickoff time and scope sentence.
 3. Set a phone reminder for day 2 titled "Intake nudge [Client]".
 4. Add one line to your Monday list: "[Client] on weekly reset."
-5. Close the apps. Timer done.
+5. Write paid amount and "deposit / full" at the top of the note.
+6. Close the apps. Timer done.
 
 Exact day-2 phone nudge:
 
 > Still need the intake for [project] so kickoff is useful. Link again: [link].
+
+Phone log:
+
+```
+[Client] onboarding [time]
+Welcome sent: yes
+Intake link in note: yes
+Day-2 reminder: set
+On weekly list: yes
+Scope written: yes
+```
 
 ## Cash locks most people skip
 
@@ -123,6 +152,8 @@ Exact day-2 phone nudge:
 - Pre-schedule the day-2 nudge the moment the welcome leaves. If it is not on the calendar or reminder, it dies when the next message arrives.
 - If they pay on a Friday, still send the welcome the same day. Monday silence is the failure mode this checklist exists to kill.
 - Cap free extra questions in the welcome thread to one reply. Then re-paste the intake link and stop.
+- After the kickoff is confirmed, write the next paid deliverable date on the note. Blank date = drift by day 7.
+- If the intake never arrives, the kickoff still happens on the original scope sentence. Do not invent new work in the call.
 
 ## What still breaks when the sequence lives only in a doc
 
@@ -130,10 +161,8 @@ The steps work until the week is on fire. Then you skip the welcome because find
 
 The system that survives is the one that already knows the welcome text, the intake link, and which clients are due for the next step. You open it, copy, send, done.
 
-That is what the $49 Digital System is. The Today screen shows who needs the welcome or the check-in. The email writer fills the name. The weekly reset forces the 20-minute sequence. One-time payment. Opens in the browser. No subscription.
+That is what the $49 Digital System is. The Today screen shows who needs the welcome or the check-in. The email writer fills the name. The weekly reset forces the 20-minute sequence. One-time payment. Opens in the browser. No subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
 
 One primary move. The system keeps the onboarding happening when you do not feel like rebuilding it.
-
-Not ready? The free weekly-reset checklist is on the homepage. Run it once, then the full system keeps the rest of the week alive.
