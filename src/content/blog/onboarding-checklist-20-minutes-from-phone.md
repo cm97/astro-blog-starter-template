@@ -1,6 +1,7 @@
 ---
 title: "Onboarding Checklist You Finish in 20 Minutes From Your Phone"
-description: "Exact 20-minute phone-only onboarding checklist for solo operators when a new client pays and you are not at a desk. Welcome, intake, kickoff, and the log so week two does not start silent."
+seoTitle: "20-Minute Phone Onboarding Checklist"
+description: "Exact 20-minute phone-only onboarding for solo operators when a client pays and you are not at a desk. Welcome, intake, kickoff, log."
 pubDate: 2026-12-10
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
