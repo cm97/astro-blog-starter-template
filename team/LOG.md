@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-10 builders-a: (2) German store /de/store: same $49 USD Payment Link, refund rule with the same meaning, says the app and emails are in English, same FAQ as /fr/store; hreflang de added to all store versions, Deutsch link on /store (PR #444) | German uses the formal Sie throughout; the EU 14-day withdrawal right applies here too, so the German line says 'bloße Meinungsänderung' to match the English, with Legal's PR #200 still open on /terms | -
 2026-12-10 seo-master: audit of 131 built pages clean (titles, descriptions, one H1, one canonical, alt text, /store links, sitemap; /demo noindex deliberate); wrote SEO-plan topic 4 `client-keeps-changing-their-mind-exact-reply` (links revisions-used-up, can-you-just-add-this, scope-creep-script, demo, /store) | still no ranking data without Search Console | owner: connect Google Search Console
 2026-12-10 social-poster: posted one-list-follow-ups to Facebook "professional portfolio" (1115192551682116_122152339995356277) | - | -
 2026-12-10 design-appblog: (3) blog post header is now title-first: the headline leads, with its brand accent rule and then the publish/updated dateline beneath it, where the date used to sit above the title and bury it; BlogPost.astro only, visual/layout, kept the --gray-dark date color from the 12-05 contrast fix (PR #441) | DESIGN.md/Design Lead own prose + shared rules; this is the post header block (my lane); checked 375/1280, no sideways scroll | -
