@@ -1,0 +1,219 @@
+---
+// German version of /store. Same product, same $49 USD price, same Stripe
+// Payment Link from getOrderAction(), and the refund rule with the same meaning.
+import BaseHead from "../../components/BaseHead.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import ProductCallout from "../../components/ProductCallout.astro";
+import PayPalLink from "../../components/PayPalLink.astro";
+import { ALL_PRODUCTS, BUZZYFLY_CONFIG, getOrderAction } from "../../data/monetization";
+import { GUARANTEE_DE, STORE_ALTERNATES } from "../../data/i18n";
+
+export const prerender = false;
+
+const system = ALL_PRODUCTS.find((p) => p.id === "buzzyfly-digital-system")!;
+const systemOrder = getOrderAction(system.id);
+const guarantee = GUARANTEE_DE;
+
+const DESCRIPTION =
+	"Eine Web-App, die im Browser läuft. Öffnen Sie sie und sehen Sie, wen Sie heute nachfassen sollten, welche E-Mail Sie senden, das Onboarding neuer Kunden und Ihre Montagsplanung. Kein Download. Kein Excel.";
+const FEATURES = [
+	"„Heute“-Übersicht: wer Sie braucht und was Sie senden",
+	"Nachfassen, Onboarding und Wochenrückblick im Browser",
+	"Antworten zu Angeboten und Leistungsumfang, fertig zum Kopieren",
+	"Funktioniert auf dem Handy. Keine Dateien.",
+];
+
+const productLd = JSON.stringify({
+	"@context": "https://schema.org",
+	"@type": "Product",
+	name: system.title,
+	description: DESCRIPTION,
+	image: `${BUZZYFLY_CONFIG.siteUrl}/og-default.jpg`,
+	url: `${BUZZYFLY_CONFIG.siteUrl}/de/store/`,
+	inLanguage: "de",
+	brand: { "@type": "Brand", name: BUZZYFLY_CONFIG.brandName },
+	offers: {
+		"@type": "Offer",
+		price: system.price.replace(/[^0-9.]/g, ""),
+		priceCurrency: "USD",
+		availability: "https://schema.org/InStock",
+		url: `${BUZZYFLY_CONFIG.siteUrl}/de/store/`,
+		seller: { "@type": "Organization", name: BUZZYFLY_CONFIG.brandName, url: BUZZYFLY_CONFIG.siteUrl },
+	},
+}).replace(/</g, "\\u003c");
+
+const TRUST = [
+	{ icon: "⚡", label: "Öffnet sich nach dem Kauf in Ihrem Browser" },
+	{ icon: "🔁", label: "Kein Abo" },
+	{ icon: "🛡️", label: "30 Tage Erstattung, wenn Sie nicht auf die App zugreifen können oder sie nicht wie beschrieben ist" },
+	{ icon: "🐝", label: "Von einem unabhängigen Entwickler gebaut" },
+];
+
+const CONTENTS = [
+	{ screen: "Heute (Today)", items: "Wer heute eine Nachfass-E-Mail braucht, welche Onboarding-Schritte fällig sind und die Priorität Nr. 1 der Woche" },
+	{ screen: "Nachfassen (Follow-ups)", items: "Jeder Lead, jedes Angebot und jeder Kunde, mit dem nächsten Nachfasstermin bereits berechnet" },
+	{ screen: "E-Mail-Schreiber", items: "E-Mails, die Kundennamen, Projekt und Ihre Signatur einsetzen. Kopieren und einfügen." },
+	{ screen: "Onboarding", items: "Ein 10-Schritte-Plan für jeden neuen Kunden, mit Fälligkeiten und Kundennotizen" },
+	{ screen: "Wochenrückblick", items: "Ein geführter 20-Minuten-Plan für den Montag und eine Prioritätenbewertung" },
+	{ screen: "Angebote und Preise", items: "Ihr Mindeststundensatz, Projektpreise und monatliche Pauschalen" },
+	{ screen: "Umfangsschutz", items: "Die genauen Worte, wenn ein Kunde mehr verlangt, als er bezahlt hat" },
+];
+
+const FAQ = [
+	{
+		q: "Ist die App auf Deutsch?",
+		a: "Nein. Die App und ihre E-Mail-Vorlagen sind auf Englisch. Diese Seite ist auf Deutsch, damit Sie genau wissen, was Sie kaufen.",
+	},
+	{
+		q: "Ist das ein Kurs oder eine Tabelle?",
+		a: "Nein. Es ist eine Web-App. Öffnen Sie sie im Browser auf dem Handy oder Computer. Kein Excel, keine Dateien, keine Makros.",
+	},
+	{
+		q: "Ich nutze schon ein CRM oder Notion. Warum zusätzlich das hier?",
+		a: "Diese Tools speichern Ihre Daten. Sie sagen Ihnen nicht, wem Sie heute schreiben sollten. Die „Heute“-Liste der App schon: Sie zeigt, welches Angebot nachgefasst werden muss, welche Rechnungserinnerung oder welcher Onboarding-Schritt fällig ist, mit der E-Mail fertig zum Kopieren. Behalten Sie Ihr CRM für Ihre Daten und nutzen Sie dies für das tägliche Nachfassen.",
+	},
+	{
+		q: "Werden meine Kundendaten in der Cloud gespeichert?",
+		a: "Nein. Ihre Kunden, Notizen und Termine werden in Ihrem eigenen Browser auf Ihrem Gerät gespeichert. Die App schickt sie nicht an Buzzyfly. Für ein anderes Gerät laden Sie eine Sicherungsdatei herunter und stellen sie dort wieder her. Wenn Sie die Browserdaten löschen, wird auch die Liste gelöscht. Behalten Sie also eine Sicherung.",
+	},
+	{
+		q: "Wie bekomme ich sie?",
+		a: "Sie zahlen einmal über Stripe. Nach dem Kauf landen Sie direkt in der App. Kein Download.",
+	},
+	{
+		q: "Ist der Preis in Dollar?",
+		a: "Ja, 49 USD als Einmalzahlung. Ihre Bank oder Karte rechnet in Ihre Währung um.",
+	},
+	{
+		q: "Brauche ich ein Konto?",
+		a: "Kein Konto und kein Passwort. Ihr Kauf enthält einen privaten Zugangslink, der die App freischaltet. Kein Abo.",
+	},
+	{
+		q: "Wie ist die Erstattungsregel?",
+		a: guarantee,
+	},
+	{
+		q: "Für wen ist das nichts?",
+		a: "Wenn Sie schon ein dokumentiertes System haben, das funktioniert, brauchen Sie es nicht.",
+	},
+];
+
+const LABELS = {
+	buy: "Jetzt kaufen",
+	paypalLead: "Oder zahlen mit",
+	checkoutNote: `Sichere Zahlung über Stripe oder PayPal. Einmalzahlung. Ihre App wird nach der Zahlung auf der nächsten Seite freigeschaltet. ${guarantee}`,
+};
+---
+
+<!doctype html>
+<html lang="de">
+	<head>
+		<BaseHead
+			title={`Shop: App zum Nachfassen bei Kunden | ${BUZZYFLY_CONFIG.brandName}`}
+			description="Führen Sie Ihr Kundengeschäft mit einer Web-App statt aus dem Kopf. Nachfassen, Onboarding und Wochenrückblick an einem Ort. 49 USD einmalig."
+			alternates={STORE_ALTERNATES}
+		/>
+		<script type="application/ld+json" set:html={productLd} />
+		<style>
+			main { width: 1000px; }
+			.lang-link { display: flex; justify-content: flex-end; margin: 0 0 0.4em; font-size: 0.85em; }
+			.lang-link a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.4em; }
+			.store-hero { text-align: center; padding: 1em 0 1.5em; }
+			.store-eyebrow { margin: 0 0 0.8em; font-size: 0.78em; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+			.store-hero h1 { font-size: clamp(1.8em, 6vw, 2.8em); line-height: 1.12; max-width: 15em; margin: 0 auto 0.5em; }
+			.store-lede { max-width: 32em; margin: 0 auto 1.6em; color: rgb(var(--gray-dark)); font-size: 1.05em; }
+			.store-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 72px; max-width: 100%; white-space: normal; text-align: center; padding: 1.2em 3.2em; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 800; font-size: 1.65em; text-decoration: none; box-shadow: 0 6px 18px rgba(35, 55, 255, 0.35); transition: background-color 0.15s ease-in-out, transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out; }
+			.store-cta:hover { background: var(--accent-dark); color: #fff; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 13, 138, 0.4); }
+			.store-cta:active { transform: translateY(0); box-shadow: 0 3px 10px rgba(35, 55, 255, 0.35); }
+			.store-cta:focus-visible { outline: 3px solid rgb(var(--black)); outline-offset: 3px; }
+			@media (max-width: 720px) { .store-cta { padding: 1em 1.8em; font-size: 1.35em; } }
+			@media (prefers-reduced-motion: reduce) { .store-cta { transition: none; } .store-cta:hover { transform: none; } }
+			.store-secondary { display: inline-block; margin-top: 0.9em; font-size: 0.9em; padding: 0.6em 0.4em; }
+			.trust-row { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6em; padding: 0; margin: 1.5em 0 0; }
+			@media (max-width: 720px) { .trust-row { grid-template-columns: 1fr 1fr; } }
+			.trust-row li { display: flex; align-items: center; justify-content: center; gap: 0.45em; padding: 0.7em 0.5em; border-radius: 10px; background: rgba(var(--gray-light), 55%); font-size: 0.82em; font-weight: 700; color: rgb(var(--gray-dark)); text-align: center; line-height: 1.3; }
+			.featured-wrap { max-width: 640px; margin: 0 auto; scroll-margin-top: 1em; }
+			.featured-wrap :global(.product-callout) { margin-top: 1.5em; }
+			.note { max-width: 640px; margin: 1em auto 0; text-align: center; font-size: 0.9em; color: rgb(var(--gray-dark)); }
+			.store-section { max-width: 720px; margin: 3em auto 0; }
+			.store-section h2 { font-size: 1.6em; }
+			.contents-table { width: 100%; border-collapse: collapse; margin-top: 1em; }
+			.contents-table th, .contents-table td { text-align: left; padding: 0.6em 0.8em; border-bottom: 1px solid rgb(var(--gray-light)); font-size: 0.92em; vertical-align: top; }
+			.contents-table th { color: rgb(var(--gray)); font-size: 0.78em; text-transform: uppercase; letter-spacing: 0.05em; }
+			.faq details { border-bottom: 1px solid rgb(var(--gray-light)); }
+			.faq summary { cursor: pointer; padding: 0.7em 0; min-height: 44px; box-sizing: border-box; font-weight: 700; color: rgb(var(--black)); list-style-position: inside; }
+			.faq details p { margin: 0 0 1em; color: rgb(var(--gray-dark)); font-size: 0.95em; }
+			.final-cta { text-align: center; margin: 3em auto 0; max-width: 720px; padding: 2em 1em; border-radius: 16px; background: rgba(35, 55, 255, 0.05); border: 1px solid rgba(35, 55, 255, 0.15); }
+			.final-cta h2 { font-size: clamp(1.3em, 4.5vw, 1.7em); }
+			.final-cta p { margin: 0.8em 0 0; font-size: 0.85em; color: rgb(var(--gray-dark)); }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<p class="lang-link"><a href="/store" hreflang="en" lang="en">English</a></p>
+			<section class="store-hero">
+				<p class="store-eyebrow">Für Coaches, Berater und Selbstständige</p>
+				<h1>Führen Sie Ihr Kundengeschäft mit einer App, nicht aus dem Kopf.</h1>
+				<p class="store-lede">
+					Sie verlieren Stunden damit, Willkommens-E-Mails neu zu schreiben. Angebote bleiben unbeantwortet und Sie fassen nie nach.
+					Der Montag beginnt in Hektik. Öffnen Sie die App. Sehen Sie, wer Sie heute braucht und welche E-Mail Sie senden.
+				</p>
+				<a class="store-cta" href={systemOrder.href}>Digital System kaufen — {system.price} USD</a>
+				<br />
+				{systemOrder.live && <PayPalLink href={systemOrder.paypalHref} lead="Oder zahlen mit" />}
+				<br />
+				<a class="store-secondary" href="#digital-system">Sehen, was enthalten ist ↓</a>
+				<ul class="trust-row" aria-label="Warum der Kauf hier wenig Risiko hat">
+					{TRUST.map((t) => <li><span aria-hidden="true">{t.icon}</span>{t.label}</li>)}
+				</ul>
+			</section>
+
+			<div class="featured-wrap" id="digital-system">
+				<ProductCallout
+					productId={system.id}
+					description={DESCRIPTION}
+					features={FEATURES}
+					badge="Am beliebtesten"
+					featured
+					headingLevel="h2"
+					labels={LABELS}
+				/>
+			</div>
+			<p class="note">Die App und ihre E-Mail-Vorlagen sind auf Englisch.</p>
+
+			<section class="store-section">
+				<h2>Was in der Digital-System-App steckt</h2>
+				<table class="contents-table">
+					<thead><tr><th>Ansicht</th><th>Was sie tut</th></tr></thead>
+					<tbody>
+						{CONTENTS.map((c) => (
+							<tr><td><strong>{c.screen}</strong></td><td>{c.items}</td></tr>
+						))}
+					</tbody>
+				</table>
+				<p>Läuft in jedem aktuellen Browser, auf Handy oder Computer. Kein Download. Kein Excel.</p>
+			</section>
+
+			<section class="store-section faq" aria-labelledby="faq-heading">
+				<h2 id="faq-heading">Fragen vor dem Kauf</h2>
+				{FAQ.map((item) => (
+					<details>
+						<summary>{item.q}</summary>
+						<p>{item.a}</p>
+					</details>
+				))}
+			</section>
+
+			<section class="final-cta">
+				<h2>Hören Sie auf, Ihren Ablauf aus dem Gedächtnis neu aufzubauen.</h2>
+				<a class="store-cta" href={systemOrder.href}>Digital System kaufen — {system.price} USD</a>
+				<br />
+				{systemOrder.live && <PayPalLink href={systemOrder.paypalHref} lead="Oder zahlen mit" />}
+				<p>Einmalzahlung. Kein Abo. {guarantee}</p>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
