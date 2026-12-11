@@ -57,7 +57,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | onboarding-pack-free-tool, milestone-payments, first-freelance-setup, pricing-image | Facebook: professional portfolio | 2026-12-04..08 | ? | ? | ? |
 | demo-video-revisions, demo-video-change-order, demo-video-lead-recap, cartoon-midweek-checkin | YouTube Shorts | 2026-12-04..08 | ? | ? | ? |
 | rush-request-unpaid, just-checking-in | Facebook queue (POSTS.md, added 2026-12-09) | not posted yet | - | - | - |
-| Community replies R1 to R70 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| weekly-reset-free-tool, one-list-follow-ups | Facebook: professional portfolio | 2026-12-09, 2026-12-10 | ? | ? | ? |
+| demo-video-welcome, cartoon-intake-questions | YouTube Shorts | 2026-12-09, 2026-12-10 | ? | ? | ? |
+| first-two-weeks, ai-feedback-list | Facebook queue (POSTS.md, added 2026-12-11) | not posted yet | - | - | - |
+| Community replies R1 to R76 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-11-10) | YouTube Shorts, Instagram Reels, Facebook video | 2026-11-03 to 11-10 | site views 11-03..11-10: youtube 27, facebook 6, google 23, direct 61, other 9. YouTube views: proposal 3, invoice 0, scope 18, onboarding 4, pricing 7. Instagram insights: not available (permission) | 1 (direct) | 0 |
@@ -145,6 +148,12 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L68 | ~2026-12-07 (past week) | [r/smallbusinessowner](https://www.reddit.com/r/smallbusinessowner/comments/1yfv52b/how_do_you_stop_small_follow_ups_from_slipping/) | "How do you stop small follow ups from slipping through ... all tiny follow up after client calls, quotes and invoices" | hot | R68 | draft, owner posts |
 | L69 | ~2026-12-06 (past week) | [r/freelancing](https://www.reddit.com/r/freelancing/comments/1yep1gq/client_ghosts_for_two_months_then_drops_a/) | "Client ghosts for two months then drops a December rush request. Sent the final invoice for phase one back in October. Radio silence on phase two." | hot | R69 | draft, owner posts |
 | L70 | ~2026-12-08 (past week) | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yg8m0t/clients_who_negotiate_the_hardest_always_seem_to/) | "Clients who negotiate the hardest always seem to pay late and expand scope. How do you protect yourself without losing the work?" | hot | R70 | draft, owner posts |
+| L71 | ~2026-12-09 (past week) | [r/freelance](https://www.reddit.com/r/freelance/comments/1ygr06q/following_up_with_a_potential_client/) | "Following up with a potential client?" | hot | R71 | draft, owner posts |
+| L72 | ~2026-12-09 (past week) | [r/freelance](https://www.reddit.com/r/freelance/comments/1ygx2p9/fixedfee_project_is_way_behind_from_agency_and/) | "Fixed-fee project is way behind from agency and client ... I quoted a fixed amount based on my estimated hours" | hot | R72 | draft, owner posts |
+| L73 | ~2026-12-07 (past week) | [r/legaladvicecanada](https://www.reddit.com/r/legaladvicecanada/comments/1yf6re6/a_client_of_mine_is_ghosting_me_for_payments/) | "A client of mine is ghosting me for payments ... this person owes me nearly $3800" | hot | R73 | draft, owner posts |
+| L74 | ~2026-12-10 (past week) | [r/marketingagency](https://www.reddit.com/r/marketingagency/comments/1yh90sx/what_do_you_do_in_the_first_two_weeks_with_a_new/) | "What do you do in the first two weeks with a new client ... One of them is already a bit cold, slow to reply and asked 'when will we start seeing results' in week two" | hot | R74 | draft, owner posts |
+| L75 | ~2026-12-10 (past week) | [r/freelanceuk](https://www.reddit.com/r/freelanceuk/comments/1yhdaws/is_anyone_else_experiencing_aigenerated_scope/) (also in r/aisolobusinesses) | "Is anyone else experiencing AI-generated scope creep? ... a change in the way clients provide briefs and feedback" | warm | R75 | draft, owner posts |
+| L76 | ~2026-12-10 (past week) | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yh1kc0/can_anyone_help_me_how_to_handle_scopecreep_issues/) | "Can anyone help me! How to handle scope-creep issues?" | warm | R76 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -684,6 +693,54 @@ Clients who argue price but accept firm terms are often fine. The ones who won't
 
 Best two to post first this round: **R69** (timely and specific) and **R67** (exactly the follow-up problem the app's day 3, 7 and 14 emails cover).
 
+### Draft replies, round 14 (team A, role 4, 2026-12-11)
+
+Found 2026-12-11 by web search limited to the past week; redirect links resolved to the real
+post URLs by exact-title search. Same limits: titles and snippets only, the owner checks each
+thread and the sub's rules. No links on Reddit. Skipped: two tool launches asking for feedback,
+"$5 trial edit" ghosting posts (old, cross-posted), and a client who ghosted but still pays.
+
+**R71 (L71, following up with a potential client).**
+Make each follow-up easy to answer and easy to say no to:
+- Day 3: "Hi [name], did the proposal come through OK? Happy to talk through any part on a quick call."
+- Day 7: "Is [start date] still the timing you had in mind, or has it moved?"
+- Day 14: "Shall I close this for now? Happy to pick it back up whenever suits."
+Three is enough. After that, put a reminder in for a month and send one friendly "is this back on the table?" note.
+
+**R72 (L72, fixed-fee project running way behind because of the agency and client).**
+On a fixed fee, the delays aren't yours to absorb if the cause is on their side. Write to the agency, not the end client:
+"Quick update on [project]. I quoted [fee] for [scope] by [date]. Since then we've had [X weeks of waiting on feedback / new requests]. To keep the fixed fee fair, can we agree either a revised end date and a change fee for [new items], or that anything past [date] is billed at [rate]?"
+Keep a short log of each wait and each new request with dates. Next time, put a line in the quote: "Fixed fee assumes feedback within 3 working days. Extra rounds or delays over 2 weeks are billed at [rate]."
+
+**R73 (L73, Canadian client ghosting on about $3,800).**
+For that amount, small claims is the realistic route in every province (check your province's limit and filing rules; BC sends smaller claims to the Civil Resolution Tribunal). Before filing:
+1. Send a final demand by email and registered mail: the invoice, what was delivered, the amount, and a date (10 to 14 days) after which you'll file.
+2. Keep everything: the agreement or messages showing the work was asked for, the deliverables and the invoices.
+3. Stop any ongoing work until it's paid.
+A dated demand letter alone gets a lot of these paid. Not legal advice, just the usual steps.
+
+**R74 (L74, new agency client already going cold in week two).**
+"When will we see results?" in week two usually means they don't know what's happening, not that they're unhappy. Fix it with structure:
+- Day 1 to 2: a kickoff with written goals, who approves what, and the first delivery date.
+- Day 5: confirm the first deliverable date in writing.
+- Day 7: a short mid-week check-in: what's done, what's next, what you need from them.
+- Day 10: the first visible piece of work, even a small one.
+Then answer the question directly: "Early signs at [week], first real numbers at [week]. Here's what we'll show you each Friday until then."
+
+**R75 (L75, AI-generated briefs and feedback causing scope creep).**
+Seeing this too: clients paste a long AI list and every bullet reads like a requirement. What helps:
+- Reply: "Thanks, this is thorough. Which 3 of these matter most for launch? I'll build those within the agreed scope and price the rest separately."
+- Treat the original signed scope as the source of truth, not the newest document.
+- Ask for feedback in one consolidated round, written by them, not pasted.
+Most clients haven't read the AI list closely themselves, so asking them to rank it shrinks it fast.
+
+**R76 (L76, handling scope creep on Upwork).**
+On Upwork the milestone is your scope. When something new comes up:
+"Happy to do that. It's outside the current milestone, so I'll add a new milestone for [price]. Once it's funded, I'll start."
+Don't do extra work on an unfunded milestone, and keep the request in Upwork messages, not off-platform, so there's a record if you ever need a dispute. Be friendly and quick about it. Being clear is what keeps the client happy.
+
+Best two to post first this round: **R74** (timely, and exactly the day 1 to day 10 onboarding plan in the app) and **R71** (the day 3, 7 and 14 follow-ups).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -737,6 +794,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-04:** 0 businesses added. Questions answered above. No cold notes drafted.
 
 **2026-12-09:** 0 businesses added. Questions answered above (L65 to L70). No cold notes drafted.
+
+**2026-12-11:** 0 businesses added. Questions answered above (L71 to L76). The agency posts were people asking for help, not businesses stating a public need we could note. No cold notes drafted.
 
 ## Partners
 
@@ -1114,9 +1173,17 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Client ghosted, now wants a December rush." Post idea: rush-request-unpaid (POSTS.md). Old invoice first, rush paid upfront.
 - "Hard negotiators pay late and expand scope." Covered by deposit-before-start and before-you-sign-scope. New angle: trade scope for price instead of cutting your rate.
 
+### Added 2026-12-11 (from L71 to L76)
+- "How do I follow up with a potential client?" Same as L67: an easy question on day 3, 7 and 14, then stop.
+- "Fixed fee, but the agency and client cause the delays." FAQ: log every wait, then ask for a new date or a change fee. Post idea: a "feedback within 3 working days" line in quotes.
+- "Client owes me $3,800 and ghosts me (Canada)." Dated demand letter, then small claims. Our free reminder writer covers the polite step before that.
+- "New client going cold in week two." Post idea: first-two-weeks (POSTS.md). The onboarding plan's day 5, 7 and 10 steps answer "when will we see results?" before they ask.
+- "Clients paste AI-generated briefs and feedback." New angle. Post idea: ai-feedback-list (POSTS.md). Ask them to pick the top 3.
+- "Scope creep on Upwork." A new funded milestone for every new request.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-09): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-11): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg
