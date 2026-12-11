@@ -43,7 +43,7 @@ const demoBuy = getOrderAction(itemId);
 				</header>
 				{demo && (
 					<div class="demo-bar" role="note">
-						<span><strong>Demo with sample clients.</strong> Nothing you type is saved.</span>
+						<span><strong>Demo with sample clients.</strong> Tap “Write the email” below to try it. Nothing is saved.</span>
 						<a class="btn" href={demoBuy.href ?? "/store"}>Get it for {product.price}, one time</a>
 						<span class="demo-note">{BUZZYFLY_CONFIG.guaranteeShort} <a href="/store">What's included</a></span>
 					</div>
