@@ -121,7 +121,3 @@ You can paste it today. It works until a slammed Thursday. Then the day-10 file 
 The day-3, day-7 and day-14 proposal follow-ups and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save this day-10 close as one of your own emails, so the next email is ready to copy when delivery is on fire. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
-
-Want the full stack (reset + follow-ups + onboarding + system) in one purchase so every sequence is already linked? The Complete Business Bundle is $97.
-
-[Get the Complete Business Bundle — $97](https://buy.stripe.com/bJeeVf3WU1sOgri5BsaVa08)
