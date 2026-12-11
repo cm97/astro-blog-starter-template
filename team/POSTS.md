@@ -363,7 +363,7 @@ New client just said yes? The first week sets the tone, and most of it is the sa
 We made a free onboarding pack for that. Type the client's name and the project, and it gives you a welcome email, intake questions, a kickoff agenda and a notes format, ready to copy and send. No sign-up.
 https://buzzyfly.com/tools/client-onboarding.html?utm_source=facebook&utm_medium=social&utm_campaign=onboarding-pack-free-tool
 
-### cartoon-scope-creep | posted 2026-11-19, youtube id 9boyV4fUq8U (https://www.youtube.com/watch?v=9boyV4fUq8U); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-scope-creep | posted 2026-11-19, youtube id 9boyV4fUq8U (https://www.youtube.com/watch?v=9boyV4fUq8U); instagram tried 2026-12-11, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-scope-creep.mp4
 Title: "Can you just add one small thing?" The scope reply, ready to send
 "Can you just add one small thing?" Six small things later, same price, because saying no feels rude.
@@ -704,7 +704,7 @@ Sent the proposal. Heard nothing. The Buzzyfly Digital System puts three short f
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=proposal-silence-image
 
-### demo-video-first-delivery | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-first-delivery | posted 2026-12-11, youtube id kZCz6rCUqmU (https://www.youtube.com/watch?v=kZCz6rCUqmU); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-first-delivery.mp4
 Title: First draft ready? Ask for feedback like this
 First draft is ready, and the feedback could arrive in six places over two weeks. Ask for it once, clearly. This is the real Buzzyfly app with sample clients: pick the client and "First delivery and feedback", and the email has the link, a feedback date and a request for one list of changes in one reply. Fill the brackets, copy it and send it from your own inbox.
