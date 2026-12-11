@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-11 social-poster: posted simple-invoice-setup to Facebook "professional portfolio" (1115192551682116_122152537869356277) | link target src/pages/overdue-invoice-email.astro checked | -
 2026-12-11 sales-a: 6 new real leads L71 to L76 with replies R71 to R76 (prospect follow-up, fixed fee running late, $3.8k ghost in Canada, agency client cold in week two, AI-generated scope creep, Upwork scope creep), FAQ, scoreboard rows for 4 posts since 12-09, 2 posts queued (first-two-weeks, ai-feedback-list), ad set still parked (#450) | new angle: clients pasting AI-written feedback lists as scope; agencies ask how to fill the first two weeks | owner: post R74 and R71 (0 of 76 replies posted so far); confirm the 11-25 Stripe orders
 SECURITY: 2026-12-11 four more blog commits went straight to main without a PR (7284234, 70b7319, 3f0ecd9, 7b61d5c). Checked: no banned items in src/, only the 4 allowed Stripe links. Route posts through a PR.
 2026-12-11 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280; /de/store added). Fixed outcome promises in 4 direct-push posts ("the cadence still runs", "the same sequence still runs", "keeps the follow-ups happening", "keeps the onboarding happening"). Stripe connector still refused.

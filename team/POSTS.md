@@ -459,7 +459,7 @@ That's the whole system. The hard part isn't the tool, it's looking at it every 
 Buzzyfly is that list, already built: a Today screen that shows which follow-up, invoice reminder or onboarding step is due, with the email written. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=one-list-follow-ups
 
-### simple-invoice-setup | ready | facebook: professional portfolio
+### simple-invoice-setup | posted 2026-12-11, id 1115192551682116_122152537869356277 | facebook: professional portfolio
 Image: none
 Great at the work, lost when it comes to getting paid? The simplest setup that works:
 
