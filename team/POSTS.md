@@ -672,3 +672,28 @@ The Buzzyfly Digital System's onboarding plan puts the intake questions on day 0
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-intake-questions
 $49 once. Browser app. No subscription.
+
+### first-two-weeks | ready | facebook: professional portfolio
+Image: none
+New client, week two, and they've gone a bit quiet. Then: "When will we start seeing results?"
+
+That question usually means they don't know what's happening. Give the first two weeks a shape:
+Day 1: kickoff, goals and who approves what, in writing.
+Day 5: confirm the first delivery date.
+Day 7: a short check-in. What's done, what's next, what you need from them.
+Day 10: show them the first piece of work, even a small one.
+
+The Buzzyfly Digital System puts each of these steps on your Today list, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=first-two-weeks
+
+### ai-feedback-list | ready | facebook: professional portfolio
+Image: none
+New kind of scope creep: the client pastes a 20-point AI feedback list, and every bullet reads like a requirement.
+
+One reply handles it:
+"Thanks, this is thorough. Which 3 of these matter most? I'll do those within our agreed scope and price the rest separately."
+
+Your signed scope stays the source of truth, not the newest document.
+
+Buzzyfly has the scope reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=ai-feedback-list
