@@ -697,3 +697,9 @@ Your signed scope stays the source of truth, not the newest document.
 
 Buzzyfly has the scope reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=ai-feedback-list
+
+### proposal-silence-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-proposal-silence.jpg
+Sent the proposal. Heard nothing. The Buzzyfly Digital System puts three short follow-ups on your Today list: day 3 asks if the start date still works, day 7 asks which part (scope, price or timing) doesn't fit, and day 14 closes the loop politely. Each one is written with their name and project, and you send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=proposal-silence-image
