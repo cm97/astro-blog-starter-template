@@ -4,6 +4,7 @@ seoTitle: "Day-10 Proposal Quiet Close: Exact Email"
 description: "Paste-ready day-10 close when a proposal sits silent after the earlier nudges so you free the calendar and stop carrying the maybe into next week."
 category: "sales"
 pubDate: 2026-12-09
+updatedDate: 2026-12-11
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
@@ -27,6 +28,7 @@ Start date still offered: ________
 Price: $________
 Day-10 close due: ________
 Status after send: replied / still quiet / closed
+Open invoice dollars if any: ________
 ```
 
 ## Exact day-10 close email — send today
@@ -49,6 +51,10 @@ Phone-paste under 160 characters:
 
 > Closing the file on [project] unless you reply yes by tomorrow. Deposit link same day if yes.
 
+Short phone version (under 100 chars):
+
+> Closing [project] file. Reply yes by tomorrow or start date released.
+
 ## What you do the minute it leaves
 
 1. Mark status "day-10 close sent" in the log.
@@ -56,6 +62,13 @@ Phone-paste under 160 characters:
 3. Add the row to next Monday scan: "Day 10 close pending [Name]."
 4. Do not check the thread for 24 hours.
 5. If they pay, open the onboarding checklist the same hour.
+
+## Exact replies if they answer after the close
+
+- **Yes / send deposit:** Reply in one line: "Deposit link is in the next email. Kickoff holds at [date]." Then open the onboarding checklist.
+- **Still thinking / more time:** "Understood. Yes by end of day or I close the file and release the date." Then stop. No second extension.
+- **Want different scope or price:** "Full scope stays [original price]. Or we cut [item] and the price is [lower]. Which one?" No middle discount.
+- **No / not now:** "File closed. Start date released. Reply if it opens again later." Mark closed.
 
 ## Extra steps that keep the file from living in your head
 
@@ -69,6 +82,8 @@ Phone-paste under 160 characters:
 - Screenshot the sent email into the weekly reset note.
 - Cap the email at four sentences so it ships under pressure.
 - If time zone differs, state the reply-by in both zones.
+- After any yes, add the new client to next Monday's Still open the same hour the deposit clears.
+- Log the released start date in the weekly reset so the slot is visibly free.
 
 ## Fill-in after every day-10 close
 
@@ -78,7 +93,22 @@ Release date set: yes / no
 Reply within 24h: yes / no
 If yes: deposit sent / still quiet
 Next action: onboarding opened / closed
+Calendar slot freed: yes / no
 ```
+
+## Phone-only day-10 close (6 minutes)
+
+When you are not at a desk.
+
+1. Open Notes. Paste the log block. Fill the blanks.
+2. Copy the short phone version. Paste into the email or text thread. Fill [project] and send.
+3. Set the calendar reminder for tomorrow end of day.
+4. Screenshot the sent message into the weekly reset note.
+5. Close the app. Do not refresh the thread.
+
+Exact phone park if a new ask arrives the same day:
+
+> Got it. Closing the current file today. New scope is a separate quote after this one is decided.
 
 ## Why "I will check next week" fails at day 10
 
@@ -91,3 +121,7 @@ You can paste it today. It works until a slammed Thursday. Then the day-10 file 
 The day-3, day-7 and day-14 proposal follow-ups and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save this day-10 close as one of your own emails, so the next email is ready to copy when delivery is on fire. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
+
+Want the full stack (reset + follow-ups + onboarding + system) in one purchase so every sequence is already linked? The Complete Business Bundle is $97.
+
+[Get the Complete Business Bundle — $97](https://buy.stripe.com/bJeeVf3WU1sOgri5BsaVa08)
