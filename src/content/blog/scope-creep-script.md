@@ -2,7 +2,7 @@
 title: "How to Stop Scope Creep Without Losing the Client"
 description: "The exact reply when a client asks for one more thing — pause, price, two options, written yes — so the extra work is a line item, not a free favor."
 pubDate: "2026-09-01"
-updatedDate: "Nov 27 2026"
+updatedDate: "Dec 11 2026"
 category: "systems"
 heroImage: "/buzzyfly-brand-about.jpg"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -163,6 +163,9 @@ Two-option sent: yes / no
 - On the next weekly reset, add one row: "Open scope asks waiting on written yes: [count]." Zero is the goal.
 - If three asks land the same week, run only the pause + two options for the first two. Park the third until Monday.
 - Phone-only: dictate the two-option reply into Notes, paste, send, mark the card. The 60-minute timer still has to exist.
+- When the ask is "can you just look at this real quick": treat it as 30 minutes minimum. Quote it. Looking is work.
+- Keep a sticky note or phone note titled "Add-on rates" with your three pre-calculated numbers. Open it before you type the price.
+- After any parked ask, put a calendar reminder for the wrap date titled "Re-price [ask] if they still want it".
 
 ## Weekly reset hook so Thursday cannot erase it
 
