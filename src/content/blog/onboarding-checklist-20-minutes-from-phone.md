@@ -87,6 +87,6 @@ Day-7 status if quiet:
 
 You wait for the desk. The welcome ships Thursday. The intake is different every time. The kickoff never gets a hold. The client goes quiet because the first hour after payment was empty and the day-7 check was never scheduled.
 
-The 10-step onboarding plan, the Today screen that shows which step is due, and the Monday reset live inside the Buzzyfly Digital System so the same sequence still runs when you are in the car or the week is already loud. One browser app. One-time $49. Opens after purchase. No download. Not a subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The 10-step onboarding plan, the Today screen that shows which step is due, and the Monday reset live inside the Buzzyfly Digital System, so the next step and its email are in front of you when you are in the car or the week is already loud. You send each one yourself. One browser app. One-time $49. Opens after purchase. No download. Not a subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)

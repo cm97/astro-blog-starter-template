@@ -149,6 +149,6 @@ That is what the $49 Digital System is. The Today screen shows who needs a follo
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
 
-One primary move. The system keeps the follow-ups happening when you do not feel like doing them.
+One primary move. The app shows who is due and fills in the email, even on a day you do not feel like it. You still send each one yourself.
 
-Not ready? The free weekly-reset checklist is on the homepage. Run it once, then the full system keeps the rest of the week alive.
+Not ready? The free weekly-reset checklist is on the homepage. Run it once, then the full system puts the rest of the week's follow-ups on one list.

@@ -165,4 +165,4 @@ That is what the $49 Digital System is. The Today screen shows who needs the wel
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
 
-One primary move. The system keeps the onboarding happening when you do not feel like rebuilding it.
+One primary move. The app shows which onboarding step is due and fills in the email, so you do not rebuild it from memory. You still send each one yourself.

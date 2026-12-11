@@ -220,6 +220,6 @@ Onboarding started: yes / no
 
 You can paste them today. They work until a slammed Thursday. Then the day-3 window passes, the log is empty, and the proposal sits in sent items until you notice it two weeks later.
 
-The Buzzyfly Digital System has its own day-3, day-7 and day-14 proposal follow-ups, plus the 10-step onboarding plan and the 20-minute Monday reset, and you can save the three lines above as your own emails there, so the cadence still runs when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Buzzyfly Digital System has its own day-3, day-7 and day-14 proposal follow-ups, plus the 10-step onboarding plan and the 20-minute Monday reset, and you can save the three lines above as your own emails there, so the next email is ready to copy when delivery is on fire. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
