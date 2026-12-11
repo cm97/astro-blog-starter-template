@@ -703,3 +703,11 @@ Image: https://buzzyfly.com/social/buzzyfly-proposal-silence.jpg
 Sent the proposal. Heard nothing. The Buzzyfly Digital System puts three short follow-ups on your Today list: day 3 asks if the start date still works, day 7 asks which part (scope, price or timing) doesn't fit, and day 14 closes the loop politely. Each one is written with their name and project, and you send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=proposal-silence-image
+
+### demo-video-first-delivery | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-first-delivery.mp4
+Title: First draft ready? Ask for feedback like this
+First draft is ready, and the feedback could arrive in six places over two weeks. Ask for it once, clearly. This is the real Buzzyfly app with sample clients: pick the client and "First delivery and feedback", and the email has the link, a feedback date and a request for one list of changes in one reply. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-first-delivery
+$49 once, no subscription.
