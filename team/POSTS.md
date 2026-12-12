@@ -363,7 +363,7 @@ New client just said yes? The first week sets the tone, and most of it is the sa
 We made a free onboarding pack for that. Type the client's name and the project, and it gives you a welcome email, intake questions, a kickoff agenda and a notes format, ready to copy and send. No sign-up.
 https://buzzyfly.com/tools/client-onboarding.html?utm_source=facebook&utm_medium=social&utm_campaign=onboarding-pack-free-tool
 
-### cartoon-scope-creep | posted 2026-11-19, youtube id 9boyV4fUq8U (https://www.youtube.com/watch?v=9boyV4fUq8U); instagram tried 2026-12-11, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-scope-creep | posted 2026-11-19, youtube id 9boyV4fUq8U (https://www.youtube.com/watch?v=9boyV4fUq8U); instagram tried 2026-12-11 and 2026-12-12, "still processing" 4 times, not live (media checked each time); blocked for instagram; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-scope-creep.mp4
 Title: "Can you just add one small thing?" The scope reply, ready to send
 "Can you just add one small thing?" Six small things later, same price, because saying no feels rude.
@@ -712,7 +712,7 @@ First draft is ready, and the feedback could arrive in six places over two weeks
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-first-delivery
 $49 once, no subscription.
 
-### demo-video-lead-nudge | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-lead-nudge | posted 2026-12-12, youtube id eqpMngoCnDo (https://www.youtube.com/watch?v=eqpMngoCnDo); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-lead-nudge.mp4
 Title: Lead went quiet? Send this short second nudge
 A lead asked about a project, you replied, and then nothing. A second nudge doesn't have to feel pushy. This is the real Buzzyfly app with sample clients: on day 6, pick the lead and "Second nudge to a lead". The email asks if they still want help or if it has moved down the list, and says either answer is fine. Name and project are filled in. Copy it and send it from your own inbox.
