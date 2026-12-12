@@ -113,5 +113,14 @@ const BOOKMARKS = [
 		.sp-chrome__brand span { display: none; }
 		.sp-search__go { display: none; }
 	}
+	/* Very narrow phones (~320px, e.g. iPhone SE): the brand + theme toggle +
+	   nowrap "$price" pill cluster was 4px too wide and forced the whole page
+	   to scroll sideways (WCAG 1.4.10 Reflow). Tighten the chrome's own spacing
+	   so the cluster fits — no change to the pill, price or anything it links to. */
+	@media (max-width: 360px) {
+		.sp-chrome { padding-left: 8px; padding-right: 8px; }
+		.sp-chrome__bar { gap: 6px; }
+		.sp-chrome__right { gap: 6px; }
+	}
 	@media (prefers-reduced-motion: reduce) { .sp-search { transition: none; } }
 </style>

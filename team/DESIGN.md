@@ -70,6 +70,13 @@ The Design Lead adds page and component specs here.
   `--gray` on white (AA for large text only).
 
 Reviews:
+- 2026-12-12 (Mobile & Access): fixed a 320px reflow on `/`. The StartChrome
+  top bar (logo + theme toggle + the nowrap "Get the System · $price" pill) was
+  4px wider than a 320px viewport, forcing a horizontal page scroll on small
+  phones (iPhone SE; WCAG 1.4.10 Reflow). Added a `@media (max-width: 360px)`
+  rule in `StartChrome.astro` that tightens the chrome's own padding and flex
+  gaps so the cluster fits; the pill, its price and its href are untouched.
+  Touches the Home & Store startpage chrome, so flagging here.
 - 2026-12-05 (Mobile & Access): blog-post date contrast. `BlogPost.astro`'s
   `.date` (publish / "last updated" date on every post) used `--gray` (#60739f),
   4.43:1 on the post's tinted background — just under WCAG AA 4.5 for normal
