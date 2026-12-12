@@ -711,3 +711,11 @@ First draft is ready, and the feedback could arrive in six places over two weeks
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-first-delivery
 $49 once, no subscription.
+
+### demo-video-lead-nudge | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-lead-nudge.mp4
+Title: Lead went quiet? Send this short second nudge
+A lead asked about a project, you replied, and then nothing. A second nudge doesn't have to feel pushy. This is the real Buzzyfly app with sample clients: on day 6, pick the lead and "Second nudge to a lead". The email asks if they still want help or if it has moved down the list, and says either answer is fine. Name and project are filled in. Copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-lead-nudge
+$49 once, no subscription.
