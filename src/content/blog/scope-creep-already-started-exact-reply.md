@@ -1,5 +1,5 @@
 ---
-title: "Scope Creep Already Started? The Exact Reply That Stops the Free Work"
+title: "Scope Creep Already Started? The Exact Reply to Send Now"
 seoTitle: "Scope Creep Already Started Exact Reply"
 description: "Paste-ready reply when you already began the extra work for free. Names the line, prices the rest, and gets a written yes before you finish it."
 pubDate: "Dec 11 2026"
