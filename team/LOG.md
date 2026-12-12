@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-12 social-poster: posted free-tools-hub to Facebook "professional portfolio" (1115192551682116_122152748913356277) | six tool links checked on /tools/ | -
 2026-12-12 design-mobile: (3) homepage reflow at 320px — the top-chrome cluster (logo + theme toggle + nowrap "Get the System · $price" pill) was 4px too wide at 320px (iPhone SE), forcing the whole page to scroll sideways (WCAG 1.4.10); added a ≤360px rule in StartChrome.astro that tightens the chrome's own padding/gaps so the cluster fits — no change to the pill, price or its link; noted in DESIGN.md for Home & Store (PR #459) | at the 375px walk width everything is already clean (no overflow, one h1/no skips, alt + control names fine, no real contrast fails); the sub-44px targets are inline-in-sentence links (exempt) or the $15/$19/$29 Stripe buy links (payment/Home&Store); 320px was the one genuine responsive miss | -
 2026-12-12 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280). Fixed 2 direct-push post promises ("recovers quiet proposals and unpaid deposits", "the exact reply that stops the free work"). Stripe connector still not signed in; a non-Stripe payments connector (PLB- link IDs) is now connected and was not used.
 SECURITY: 2026-12-12 four commits went straight to main without a PR (7284234, 70b7319, 3f0ecd9, 7b61d5c), all posts. Build stayed green. Route posts through a PR.
