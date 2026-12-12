@@ -1,7 +1,7 @@
 ---
 title: "Exact 15-Minute Thursday Pipeline Close"
 seoTitle: "15-Minute Thursday Pipeline Close for Solo Operators"
-description: "The exact 15-minute Thursday close that recovers quiet proposals and unpaid deposits before the weekend kills them."
+description: "The exact 15-minute Thursday close for quiet proposals and unpaid deposits, so each one gets a next step before the weekend."
 pubDate: "Dec 11 2026"
 category: "systems"
 featuredProductTitle: "Buzzyfly Digital System"
