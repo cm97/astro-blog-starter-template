@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-13 social-poster: posted quote-follow-up-schedule to Facebook "professional portfolio" (1115192551682116_122152950195356277) | softened two unbacked lines before posting ("wins a good share back", "gets far more replies") | -
 2026-12-13 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280). Nothing to fix: the one direct-push post matches the app. Stripe connector still not signed in.
 SECURITY: 2026-12-13 one commit went straight to main without a PR (3ab821b, a post). Build stayed green. Route posts through a PR.
 2026-12-12 video-poster: YouTube demo-video-lead-nudge eqpMngoCnDo (new video, PR #463); Instagram cartoon-scope-creep "still processing" twice more, not live, now blocked for instagram after 4 tries (latest media still 17917190661555270 from 11-25); Facebook skipped (social-poster posted today) | every Reel since 11-25 stalls at processing, so the cause is the account or connection | owner: reconnect Instagram for Business (SAMS Service) in Zapier
