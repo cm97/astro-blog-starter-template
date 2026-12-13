@@ -3,6 +3,8 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-13 video-poster: YouTube demo-video-midweek H5Cyr_WhGgY (new video, PR #468); Instagram demo-video-checkin "still processing" twice, not live (latest media still 17917190661555270 from 11-25); Facebook skipped (social-poster posted today) | Instagram stalls every Reel, old or new file, so it is the connection | owner: reconnect Instagram for Business (SAMS Service) in Zapier
+SECURITY: 2026-12-13 1566f27 (post: 8-minute end-of-day sweep) went straight to main without a PR. Route posts through a PR.
 2026-12-13 developer: nothing shipped to the site. Health: last 10 Deploy runs green; /, /store, /blog, /jobs, /api/health 200 (/app 402 is the paywall), /api/health all true, /jobs shows 5 of 100 Jobicy jobs (paywall preview); build, tsc and all 7 test suites pass; only the 4 allowed Stripe links, no banned items, owner email not on any built page; open team/* PRs #275 and #165 green; the 1 post changed since 12-12 (1566f27, direct push) ends on the $49 link | nothing open on the site priorities | owner: re-authorize the Cloudflare and Stripe connectors (funnel and orders unreadable since 12-01); confirm the 11-25 Stripe orders; review #200 and #184; route posts through PRs
 2026-12-13 social-poster: posted quote-follow-up-schedule to Facebook "professional portfolio" (1115192551682116_122152950195356277) | softened two unbacked lines before posting ("wins a good share back", "gets far more replies") | -
 2026-12-13 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280). Nothing to fix: the one direct-push post matches the app. Stripe connector still not signed in.
