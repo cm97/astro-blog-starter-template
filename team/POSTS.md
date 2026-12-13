@@ -719,3 +719,11 @@ A lead asked about a project, you replied, and then nothing. A second nudge does
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-lead-nudge
 $49 once, no subscription.
+
+### demo-video-midweek | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-midweek.mp4
+Title: Client wondering how it's going? Send this mid-week check-in
+A week into a project, the client starts to wonder how it's going. Tell them before they ask. This is the real Buzzyfly app with sample clients: on day 7, pick the client and "Mid-week check-in". The email says what's done, what's next and the date you're on track for, and asks if anything changed on their side. Fill the brackets, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-midweek
+$49 once, no subscription.
