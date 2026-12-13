@@ -491,15 +491,15 @@ The Buzzyfly Digital System puts the second nudge on your Today list on day 6, w
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-lead-gone-quiet
 $49 once. Browser app. No subscription.
 
-### quote-follow-up-schedule | ready | facebook: professional portfolio
+### quote-follow-up-schedule | posted 2026-12-13, id 1115192551682116_122152950195356277 | facebook: professional portfolio
 Image: none
-Half your quotes go unanswered? Most people aren't saying no. They're busy. A short schedule wins a good share back:
+Half your quotes go unanswered? Most people aren't saying no. They're busy. A short schedule keeps the door open:
 
 Day 2: "Just checking the quote came through OK. Any questions about what's included?"
 Day 5: "We have an opening on [day]. Would you like me to hold it for you?"
 Day 10: "Shall I close this quote for now? Happy to pick it up whenever suits."
 
-A concrete slot on day 5 gets far more replies than "just following up".
+A concrete slot on day 5 is easier to answer than "just following up".
 
 Buzzyfly shows which proposal follow-up is due today, on day 3, 7 and 14, with the email written. You copy it and send it. $49 once, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=quote-follow-up-schedule
