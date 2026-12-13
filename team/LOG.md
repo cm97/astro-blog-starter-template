@@ -3,6 +3,8 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-13 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280). Nothing to fix: the one direct-push post matches the app. Stripe connector still not signed in.
+SECURITY: 2026-12-13 one commit went straight to main without a PR (3ab821b, a post). Build stayed green. Route posts through a PR.
 2026-12-12 video-poster: YouTube demo-video-lead-nudge eqpMngoCnDo (new video, PR #463); Instagram cartoon-scope-creep "still processing" twice more, not live, now blocked for instagram after 4 tries (latest media still 17917190661555270 from 11-25); Facebook skipped (social-poster posted today) | every Reel since 11-25 stalls at processing, so the cause is the account or connection | owner: reconnect Instagram for Business (SAMS Service) in Zapier
 SECURITY: 2026-12-12 3ab821b (post: exact morning list for quiet proposals and late invoices) went straight to main without a PR. Checked: no banned claims, refund line matches rule 4. Route posts through a PR.
 2026-12-12 developer: nothing shipped to the site. Health: last 12 Deploy runs green; /, /store, /blog, /jobs, /api/health 200 (/app 402 is the paywall), /api/health all true, /jobs shows 5 of 100 Jobicy jobs (paywall preview); build, tsc and all 7 test suites pass; only the 4 allowed Stripe links, no banned items, owner email not on any built page; open team/* PRs #275 and #165 green; the 3 posts changed since 12-11 all end on the $49 link or /store | nothing open on the site priorities | owner: re-authorize the Cloudflare connector (funnel unreadable since 12-01); confirm the 11-25 Stripe orders; review #200 and #184; route posts through PRs
