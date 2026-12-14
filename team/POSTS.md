@@ -752,3 +752,11 @@ Then confirm by email what's left to do before you start.
 
 Need the reminder for that old invoice? Our free writer drafts it in 30 seconds. No sign-up.
 https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=welcome-back-terms
+
+### demo-video-kickoff-invite | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-kickoff-invite.mp4
+Title: Deposit paid? Book the kickoff call in one email
+The deposit is paid, and the next step is the kickoff call. Book it in one email instead of a week of back and forth. This is the real Buzzyfly app with sample clients: on day 1, pick the client and "Book the kickoff call". The email offers three time options and says the call will confirm goals, the first delivery date and who approves what. Add your times, copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-kickoff-invite
+$49 once, no subscription.
