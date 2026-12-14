@@ -3,6 +3,8 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-14 sales-a: 5 new real leads L77 to L81 with replies R77 to R81 (client quiet a month then wants the old launch date, longtime client ghosting on pay after a pitch, ghost-then-continue, inherited bookkeeping scope, following up past customers), FAQ, scoreboard rows for 6 posts since 12-11, 2 posts queued (feedback-moves-the-date, welcome-back-terms), ad set still parked (#471) | the lead pool repeats (L71, L75, L76 came up again); feedback delays on fixed-price work are the new recurring theme | owner: post R77 and R81 (0 of 81 replies posted so far); confirm the 11-25 Stripe orders
+SECURITY: 2026-12-14 9de1250 (post expansion) went straight to main without a PR. Checked: no banned items in src/, only the 4 allowed Stripe links. Route posts through a PR.
 2026-12-14 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280). Nothing to fix: all 3 direct-push posts match the app. A first setup pass had 3 local migrations fail and showed a false 402 lock result; it passed on a clean re-run. Stripe connector still not signed in.
 SECURITY: 2026-12-14 three commits went straight to main without a PR (1566f27, 8b48b50, 3091347), all posts. Build stayed green. Route posts through a PR.
 2026-12-13 video-poster: YouTube demo-video-midweek H5Cyr_WhGgY (new video, PR #468); Instagram demo-video-checkin "still processing" twice, not live (latest media still 17917190661555270 from 11-25); Facebook skipped (social-poster posted today) | Instagram stalls every Reel, old or new file, so it is the connection | owner: reconnect Instagram for Business (SAMS Service) in Zapier
