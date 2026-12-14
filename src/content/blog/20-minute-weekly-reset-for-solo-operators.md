@@ -3,7 +3,7 @@ title: "The 20-Minute Weekly Reset for Solo Operators That Survives a Slammed We
 seoTitle: "20-Minute Weekly Reset for Solo Operators"
 description: "A 20-minute weekly reset checklist for coaches and freelancers. Clear the board, pick three priorities, send follow-ups and set tomorrow's first move."
 pubDate: "Oct 16 2026"
-updatedDate: "Nov 27 2026"
+updatedDate: "Dec 14 2026"
 category: "planning"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -138,6 +138,22 @@ Clients with no next date: ________ (set date or pause)
 
 If any line is blank, the money is still a feeling. Fill it before the timer ends.
 
+## Extra Monday cash locks (add these three)
+
+Run these after the three priorities. Under two minutes. They stop the quiet ones from dying before Wednesday.
+
+1. Oldest unpaid invoice: copy this and send — "Invoice for [amount] is still open. Due [date]. Reply if the address is wrong."
+2. Quiet proposal older than 7 days: "Still holding the [date] start, or should I release the slot?"
+3. Next date on every open client: write it on the sheet or mark "pause until [date]". Blank next date = already going quiet.
+
+Fill-in for the locks:
+
+```
+Oldest unpaid sent: ________
+Quiet proposal bumped: ________
+Next dates written: yes / missing ________
+```
+
 ## Phone-only reset (15 minutes from your phone)
 
 When you are not at a desk. Same steps. Smaller screen.
@@ -161,6 +177,12 @@ Three:
 Follow-ups sent: ________ / ________
 Tomorrow first: ________
 ```
+
+Phone cash locks (paste under 160 chars):
+
+- Invoice: Invoice [amount] for [item] still open. Due [date]. Reply if address wrong.
+- Proposal: Still holding [date] start for [project], or release the slot?
+- Next date: [Client] next check [date] or pause.
 
 ## Cash lock lines before you close
 
