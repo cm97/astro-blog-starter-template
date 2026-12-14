@@ -405,7 +405,7 @@ Stop guessing what to charge. Put in your take-home goal, your business costs an
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=pricing-image
 
-### demo-video-checkin | posted 2026-11-20, youtube id FJNoDefCKxM (https://www.youtube.com/watch?v=FJNoDefCKxM); instagram tried 2026-12-13, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-checkin | posted 2026-11-20, youtube id FJNoDefCKxM (https://www.youtube.com/watch?v=FJNoDefCKxM); instagram tried 2026-12-13 and 2026-12-14, "still processing" 4 times, not live (media checked each time); blocked for instagram; ready for facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-checkin.mp4
 Title: Finished a project last month? Send this short check-in
 Wrapped a project a month ago and haven't spoken since? A short check-in keeps the door open. This is the real Buzzyfly app with sample clients: pick the client and the 30-day check-in, and it's written with their name and project. It asks how the work is holding up, offers a tweak, and asks if they know anyone else who needs help. Copy it and send it from your own inbox.
@@ -753,7 +753,7 @@ Then confirm by email what's left to do before you start.
 Need the reminder for that old invoice? Our free writer drafts it in 30 seconds. No sign-up.
 https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=welcome-back-terms
 
-### demo-video-kickoff-invite | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-kickoff-invite | posted 2026-12-14, youtube id ZSNX-YgdWmQ (https://www.youtube.com/watch?v=ZSNX-YgdWmQ); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-kickoff-invite.mp4
 Title: Deposit paid? Book the kickoff call in one email
 The deposit is paid, and the next step is the kickoff call. Book it in one email instead of a week of back and forth. This is the real Buzzyfly app with sample clients: on day 1, pick the client and "Book the kickoff call". The email offers three time options and says the call will confirm goals, the first delivery date and who approves what. Add your times, copy it and send it from your own inbox.
