@@ -3,6 +3,7 @@ title: "Exact 15-Minute Thursday Pipeline Close"
 seoTitle: "15-Minute Thursday Pipeline Close for Solo Operators"
 description: "The exact 15-minute Thursday close for quiet proposals and unpaid deposits, so each one gets a next step before the weekend."
 pubDate: "Dec 11 2026"
+updatedDate: "Dec 14 2026"
 category: "systems"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -20,12 +21,13 @@ This is the 15-minute close that stops that.
 
 Timer on. Same order every Thursday. Stop at 15.
 
-1. Open the one note (or Today screen) that holds open proposals older than 5 days and unpaid deposits.
-2. Cap the list at three names. More than that is noise; the rest wait until next Monday.
-3. For every quiet proposal, send the exact day-5/7 line below. Do not rewrite it.
-4. For every unpaid deposit, send the exact deposit line.
-5. Write the next check date in the log the same minute. Unscheduled checks die.
-6. Close the tab. Do not refresh until Friday morning.
+1. Open the one note (or Today screen) that holds open proposals older than 5 days and unpaid deposits. Time box: 1 minute.
+2. Cap the list at three names. More than that is noise; the rest wait until next Monday. Time box: 1 minute.
+3. For every quiet proposal, send the exact day-5/7 line below. Do not rewrite it. Time box: 4 minutes total.
+4. For every unpaid deposit, send the exact deposit line. Time box: 3 minutes total.
+5. Write the next check date in the log the same minute. Unscheduled checks die. Time box: 2 minutes.
+6. Close the tab. Do not refresh until Friday morning. Time box: 1 minute.
+7. If a reply lands while the timer is running, park it. Finish the three first.
 
 Log block to fill first:
 
@@ -35,6 +37,7 @@ Quiet proposals >5 days: ________ ________ ________
 Unpaid deposits: ________ ________
 Lines sent: ________
 Next scan: Monday
+Still open after close: ________
 ```
 
 ## Exact lines you paste
@@ -75,12 +78,31 @@ Phone-paste:
 
 Deposit for [project] still outstanding. Holding [start date] through Friday. Confirm or release?
 
+**If they replied earlier with "let me check" and went quiet**
+
+Hi [Name],
+
+Checking the status on [project] after you said you needed to confirm. Still want the [start date] held, or should I release the slot?
+
+One line is enough.
+
+## Extra concrete steps that keep Thursday from collapsing
+
+- Put the 15-minute block on the calendar as a recurring event titled “Thursday pipeline close — do not move.” If it is not protected, delivery eats it.
+- After you send, immediately write the next Monday row: “Thursday close sent [Name] — waiting on yes/no.”
+- Cap open proposals at five total. Anything past day 14 without a yes is closed or parked until the next weekly reset.
+- If three proposals and two deposits are open, run only the three oldest. Park the rest.
+- Phone-only: dictate the filled line into Notes, paste into the thread, send, mark the log. The calendar hold still has to exist.
+- Screenshot or copy the filled Thursday log into the same note as last Monday’s reset so the next reset never starts from blank.
+- Keep the three exact lines in the same folder (or Today screen) as the onboarding checklist and the weekly reset. One open, all available.
+
 ## Timing rules that keep replies coming
 
 - Send before 11am. After 3pm the thread dies.
 - Never Friday. The weekend buries it.
 - After you send, write the next Monday row: “Thursday close sent [Name].”
 - Cap at three. The fourth name waits.
+- If no reply by the following Monday, move it to the day-14 close line and stop.
 
 ## What still breaks when this only lives in your head
 
