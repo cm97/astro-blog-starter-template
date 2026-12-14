@@ -2,50 +2,52 @@
 
 Five AI advisors, not people. The CEO decides; this is advice.
 
-## 2026-11-16
+## 2026-12-14
 
-(The 11-09 meeting fired late, so this covers both weeks.)
+(The 11-23, 11-30 and 12-07 meetings arrived today, so this covers them.
+10 days remain before the 12-24 funding date.)
 
-**Facts (D1, read today, 11-09 to 11-16):** 114 views, 4 buy clicks, 0 orders,
-3 sign-ups (8 in total). All 4 clicks came from `/demo`, and each one came from
-a different YouTube video. `/store` had 41 views and 0 clicks. Google organic
-brought 20 views and Facebook about 21, with 0 clicks from either. The week
-before had 112 views and 1 click. Stripe can't be read because the connector
-needs signing in again. `fulfillments` has 0 rows. Costs are still all "?".
+**Facts (D1, read today):** 12-07 to 12-14 had 113 views and 6 buy clicks.
+All 6 clicks were on `/demo` from YouTube (30 views). `/store` had 42 views
+and 0 clicks, Google 33, Facebook 15. 11-16 to 12-06 had 319 views and 16
+clicks. `fulfillments` holds 2 Stripe orders, both 11-25: $49 Digital System
+and $15 Weekly Reset. Nobody has confirmed they were real buyers, not owner
+tests. 9 sign-ups in total. Stripe connector: signed out. Costs are
+still "?". PRIORITIES.md is still the 11-01 version.
 
-**The one thing this week:** the owner posts 2 of the 36 drafted Sales replies
-by hand (R34, R31). None has been posted in 14 days.
+**The one thing this week:** the owner checks the two 11-25 payments in Stripe.
+If they were real buyers, ask them (from the owner, by hand) what made them
+buy. That evidence decides the last ten days.
 
-**Growth.** YouTube to `/demo` is the only path that makes clicks. Double down
-by sending every post and video to `/demo`, not `/store`. Keep Facebook posting,
-because it's free, but it has made 0 clicks in two weeks.
+**Growth.** YouTube to `/demo` makes every click. Make one more demo video a
+day and send each to `/demo`. Facebook made 0 clicks again. Keep it only
+because it's free.
 
-**Finance.** Revenue is $0. Known spend is the $15 Facebook ad. We can't work
-out break-even without the cost table. Keep receipts in one folder (not tax
-advice).
+**Finance.** Revenue is $0 confirmed, or up to $64 gross if the 11-25 orders
+are real. Fill in costs before 12-24 so the owner can judge the project on
+real numbers. Keep receipts (not tax advice).
 
-**Sales and partnerships.** Ask the 3 new subscribers one question by email,
-from the owner: "What made you sign up?"
+**Sales and partnerships.** 81 replies drafted, 0 posted. Stop drafting new
+ones. The owner posts the 2 freshest (R77, R81) or the Sales team pauses.
 
-**Offer and pricing.** `/store` turns 0 of 41 visitors into clicks, while
-`/demo` does. Lead `/store` with the demo, "try it free first", above the
-price. No new products before the first sale.
+**Offer and pricing.** `/store` already leads with the demo and still gets 0
+of 42 clicks. Don't add products. Test sending store-bound links to `/demo`
+instead.
 
-**Operations.** Coding agents 1 and 2 logged "nothing to ship". Those runs
-burn credits, so pause them until BACKLOG has items. Fix Instagram, which hasn't
-posted since 11-10, or drop it from the video poster.
+**Operations.** Pause the coders, Sales A drafting and the daily "nothing to
+ship" Developer runs until the owner acts. Fix or drop Instagram (stalled
+since 11-25). Route the Grok post writer through PRs: 12 direct pushes since
+12-10, one re-adding the banned $97 bundle (ec8b454).
 
 ## What the CEO's priorities miss
 
-- PRIORITIES.md hasn't changed since 11-01. The CEO run isn't updating it.
-- The $15, $19 and $29 links went live in PR #181 (11-03). CLAUDE.md rule 5
-  still says only the $49 link is allowed in `src/`. One of them must change.
-- Owner-account direct pushes to main continue (blog posts on 11-13 and 11-16).
+- PRIORITIES.md is six weeks old. The CEO run isn't updating it.
+- A plan for 12-24 if there are still 0 confirmed sales.
 
 ## Decisions only the owner can make
 
-1. Post R34 and R31.
-2. Keep the $15/$19/$29 links and update CLAUDE.md rule 5, or remove them.
-3. Sign the Stripe connector in again.
-4. Reconnect Instagram in Zapier, or drop it.
-5. Fill in the FINANCE.md costs.
+1. Confirm the 11-25 Stripe orders: real or test.
+2. Post R77/R81, or pause Sales drafting.
+3. Sign the Stripe connector in again; reconnect or drop Instagram.
+4. Stop the Grok writer's direct pushes.
+5. Decide what happens after 12-24.
