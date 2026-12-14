@@ -727,3 +727,28 @@ A week into a project, the client starts to wonder how it's going. Tell them bef
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-midweek
 $49 once, no subscription.
+
+### feedback-moves-the-date | ready | facebook: professional portfolio
+Image: none
+You send the first draft. The client goes quiet for a month. Then: "So we're still launching on the 15th?"
+
+Put one line in every quote: "Dates assume feedback within 3 working days. Each day we wait moves launch by a day."
+
+Then, when they go quiet, send a short note: "No rush. Launch now moves to [new date]. Send feedback whenever you're ready."
+
+When they come back, the new date is already in writing.
+
+Buzzyfly has the scope reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=feedback-moves-the-date
+
+### welcome-back-terms | ready | facebook: professional portfolio
+Image: none
+A client ghosted you for weeks. Now they're back: "Can we pick this up again?"
+
+Say yes, on fresh terms:
+"Great to hear from you. Happy to continue. Before we restart, invoice [#] needs settling, and I'll take the next milestone upfront. My next free slot is [date]."
+
+Then confirm by email what's left to do before you start.
+
+Need the reminder for that old invoice? Our free writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=welcome-back-terms

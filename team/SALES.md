@@ -60,7 +60,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | weekly-reset-free-tool, one-list-follow-ups | Facebook: professional portfolio | 2026-12-09, 2026-12-10 | ? | ? | ? |
 | demo-video-welcome, cartoon-intake-questions | YouTube Shorts | 2026-12-09, 2026-12-10 | ? | ? | ? |
 | first-two-weeks, ai-feedback-list | Facebook queue (POSTS.md, added 2026-12-11) | not posted yet | - | - | - |
-| Community replies R1 to R76 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| simple-invoice-setup, free-tools-hub, quote-follow-up-schedule | Facebook: professional portfolio | 2026-12-11..13 | ? | ? | ? |
+| demo-video-first-delivery, demo-video-lead-nudge, demo-video-midweek | YouTube Shorts | 2026-12-11..13 | ? | ? | ? |
+| feedback-moves-the-date, welcome-back-terms | Facebook queue (POSTS.md, added 2026-12-14) | not posted yet | - | - | - |
+| Community replies R1 to R81 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-11-10) | YouTube Shorts, Instagram Reels, Facebook video | 2026-11-03 to 11-10 | site views 11-03..11-10: youtube 27, facebook 6, google 23, direct 61, other 9. YouTube views: proposal 3, invoice 0, scope 18, onboarding 4, pricing 7. Instagram insights: not available (permission) | 1 (direct) | 0 |
@@ -154,6 +157,11 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L74 | ~2026-12-10 (past week) | [r/marketingagency](https://www.reddit.com/r/marketingagency/comments/1yh90sx/what_do_you_do_in_the_first_two_weeks_with_a_new/) | "What do you do in the first two weeks with a new client ... One of them is already a bit cold, slow to reply and asked 'when will we start seeing results' in week two" | hot | R74 | draft, owner posts |
 | L75 | ~2026-12-10 (past week) | [r/freelanceuk](https://www.reddit.com/r/freelanceuk/comments/1yhdaws/is_anyone_else_experiencing_aigenerated_scope/) (also in r/aisolobusinesses) | "Is anyone else experiencing AI-generated scope creep? ... a change in the way clients provide briefs and feedback" | warm | R75 | draft, owner posts |
 | L76 | ~2026-12-10 (past week) | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yh1kc0/can_anyone_help_me_how_to_handle_scopecreep_issues/) | "Can anyone help me! How to handle scope-creep issues?" | warm | R76 | draft, owner posts |
+| L77 | ~2026-12-12 (past week) | [r/freelance](https://www.reddit.com/r/freelance/comments/1yjrjzf/how_do_you_handle_a_client_who_goes_quiet_for_a/) (also in [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yjrl56/how_do_you_handle_a_client_who_goes_quiet_for_a/)) | "How do you handle a client who goes quiet for a month and then expects the original launch date? ... we send the homepage, and the client goes [quiet]" | hot | R77 | draft, owner posts |
+| L78 | ~2026-12-12 (past week) | [r/work](https://www.reddit.com/r/work/comments/1yjgdip/longtime_client_suddenly_ghosting_me_over/) | "Longtime client suddenly ghosting me over freelance payment after an unsuccessful pitch. How would you handle this?" | hot | R78 | draft, owner posts |
+| L79 | ~2026-12-13 (past week) | [r/FreelanceIndia](https://www.reddit.com/r/FreelanceIndia/comments/1yk2pwh/so_a_client_ghosted_me_and_now_asking_me_to/) | "so, a client ghosted me and now asking me to continue on the project" | hot | R79 | draft, owner posts |
+| L80 | ~2026-12-11 (past week) | [r/Bookkeeping](https://www.reddit.com/r/Bookkeeping/comments/1yijqkm/where_do_you_draw_the_line_scope_of_services_and/) | "Where do you draw the line? Scope of services and workload ... most of my clients were inherited" | warm | R80 | draft, owner posts |
+| L81 | ~2026-12-12 (past week) | [r/sideprojects](https://www.reddit.com/r/sideprojects/comments/1yjss6r/freelancers_how_are_you_holding_up_how_do_you/) | "Freelancers, how are you holding up? How do you retain ... Do you actively follow up with previous customers, or do you wait for them to contact you?" | warm | R81 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -741,6 +749,48 @@ Don't do extra work on an unfunded milestone, and keep the request in Upwork mes
 
 Best two to post first this round: **R74** (timely, and exactly the day 1 to day 10 onboarding plan in the app) and **R71** (the day 3, 7 and 14 follow-ups).
 
+### Draft replies, round 15 (team A, role 4, 2026-12-14)
+
+Found 2026-12-14 by web search limited to the past week; redirect links resolved to the real
+post URLs by exact-title search. Same limits: titles and snippets only, the owner checks each
+thread and the sub's rules. No links on Reddit. Skipped: tool launches (a scope-creep SOW
+checker, an AI contract checker, a client hub), a "scope creep scripts" listicle, and posts
+already answered (L71, L75, L76).
+
+**R77 (L77, client goes quiet for a month at the first review, then expects the original launch date).**
+The fix is to make the schedule depend on their replies, in writing, before it happens again:
+- In the quote: "Dates assume feedback within 3 working days. Each day we wait moves launch by a day."
+- When you send the review: "Here's the homepage. To keep launch on [date], I need your feedback by [date]."
+- When they go quiet, a short note at day 3 and day 7 with the new date: "No rush, but launch now moves to [new date]. Send feedback whenever you're ready."
+- When they come back expecting the old date: "Happy to pick it up. Since feedback came on [date], launch is [new date]. If [old date] is essential, I can [cut X / add a rush fee]."
+A dated note each time they go quiet is what makes the new date easy to accept.
+
+**R78 (L78, longtime client ghosting on payment after an unsuccessful pitch).**
+Keep the unpaid invoice separate from the pitch, in both your head and your emails:
+"Hi [name], separate from the pitch, invoice [#] for [amount] for [work] was due on [date]. Could you let me know when it's scheduled? Happy to resend it if it's gone astray."
+If nothing comes in a week, write to whoever handles their accounts. With a long relationship, a phone call often works faster than a third email. Don't discount it to smooth over the pitch. They owe for work already done.
+
+**R79 (L79, client ghosted and now wants to continue the project).**
+Welcome them back, but restart on fresh terms:
+"Great to hear from you. Happy to continue. Before we restart: [any unpaid invoice] needs settling, and I'll need [a deposit / the next milestone] upfront. My next free slot is [date]."
+Confirm what's left in the scope by email before you start. If they ghosted once, a deposit protects both of you.
+
+**R80 (L80, inherited bookkeeping clients and scope creep).**
+Inherited clients often run on old, vague deals. Fix it one client at a time:
+1. Write down what each client actually gets for their fee today.
+2. Send a short engagement letter at the next renewal: "Your monthly fee covers [list]. Anything else, like [catch-up work, payroll, extra entities], is [price]."
+3. For a new request: "Happy to help. That's outside our current scope, so it's [price]. Shall I go ahead?"
+Start with the client who takes the most time. One clear letter usually fixes most of the drift.
+
+**R81 (L81, following up with past customers to get repeat work).**
+Yes, follow up. Most past clients won't think of you on their own. What works without being pushy:
+- 30 days after a project: "How's [thing] working out? Anything you'd like adjusted?" Then ask if they know anyone who could use the same.
+- Before the project ends, offer a small monthly option (maintenance, updates, a check-in) so there's a reason to stay in touch.
+- Every few months, one useful note: a tip, a fix, a short idea for them. Not a sales pitch.
+Keep a simple list with the date you'll next contact each past client, so it actually happens.
+
+Best two to post first this round: **R77** (very specific, and exactly the feedback-delay problem) and **R81** (the 30-day check-in and retainer offer the app writes).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -796,6 +846,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-09:** 0 businesses added. Questions answered above (L65 to L70). No cold notes drafted.
 
 **2026-12-11:** 0 businesses added. Questions answered above (L71 to L76). The agency posts were people asking for help, not businesses stating a public need we could note. No cold notes drafted.
+
+**2026-12-14:** 0 businesses added. Questions answered above (L77 to L81). No cold notes drafted.
 
 ## Partners
 
@@ -1181,9 +1233,16 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Clients paste AI-generated briefs and feedback." New angle. Post idea: ai-feedback-list (POSTS.md). Ask them to pick the top 3.
 - "Scope creep on Upwork." A new funded milestone for every new request.
 
+### Added 2026-12-14 (from L77 to L81)
+- "Client goes quiet for a month, then wants the original launch date." Post idea: feedback-moves-the-date (POSTS.md). Say in writing that dates move with their feedback.
+- "Longtime client ghosting on payment after a pitch went badly." Keep the invoice separate from the pitch. Our free reminder writer drafts the email.
+- "Client ghosted, now wants to continue." Post idea: welcome-back-terms (POSTS.md). Old invoice and a deposit before restarting.
+- "Inherited clients with vague scope (bookkeeping)." A short engagement letter at renewal. New audience: bookkeepers.
+- "Do you follow up with past customers?" Yes: the 30-day check-in and a small monthly option before the project ends.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-11): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-14): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg
