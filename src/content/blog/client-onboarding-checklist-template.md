@@ -2,7 +2,7 @@
 title: "Client Onboarding Checklist Template (Copy and Use Today)"
 description: "A client onboarding checklist template for coaches and consultants. Every step from signed contract to kickoff call, ready to run without memory."
 pubDate: "Sep 13 2026"
-updatedDate: "Nov 25 2026"
+updatedDate: "Dec 14 2026"
 heroImage: "/blog-placeholder-2.jpg"
 category: "onboarding"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -143,6 +143,30 @@ Extra concrete steps that keep onboarding from dying on a slammed week:
 - When a scope ask lands before Day 7, park it with: "Got it. I'll check what we locked and come back with two options." Do not price it inside the onboarding window.
 - At Friday close, list any Day 0–7 touches still open. Those become Monday priority 2.
 - Screenshot or copy the filled Day 0 block into the same note as last week's reset so Monday never starts from blank.
+
+## First-client edge cases (when this is literally client #1)
+
+Most checklists assume you already have a process. When this is your first paying client the failure modes are different.
+
+1. **You rewrite the welcome three times.** Cap at one pass. Use the exact fill-in above. Send it within the hour.
+2. **You wait for "perfect" intake questions.** Use the five questions below. Ship them. Improve later.
+3. **You treat the kickoff as a free discovery call.** Put the agenda in the calendar invite. Stick to the 30-minute structure.
+4. **You skip the Day 2 nudge because it feels pushy.** The nudge is the system. Silence after payment is the real risk.
+5. **You invent a custom sequence for this one client.** Run Day 0–7 exactly. Custom comes after the second client, not before.
+
+Phone note for first-client only (keep in Notes):
+
+```
+First client: ________
+Paid: ________
+Welcome sent: ________
+Intake deadline: ________
+Day 2 calendar: ________
+Kickoff: ________
+Out of scope locked: yes / no
+```
+
+If any line is blank after the first hour, the first week is already at risk.
 
 ## Slammed-week onboarding triage (when 2+ clients sign in 48 hours)
 
