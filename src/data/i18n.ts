@@ -18,6 +18,7 @@ export const HOME_ALTERNATES = [
 	{ hreflang: "es", href: `${site}/es/` },
 	{ hreflang: "pt", href: `${site}/pt/` },
 	{ hreflang: "fr", href: `${site}/fr/` },
+	{ hreflang: "de", href: `${site}/de/` },
 	{ hreflang: "x-default", href: `${site}/` },
 ];
 
@@ -41,6 +42,9 @@ export const GUARANTEE_SHORT_FR = "Remboursement sous 30 jours si vous ne pouvez
 /** French refund rule. Same meaning as BUZZYFLY_CONFIG.guarantee. */
 export const GUARANTEE_FR =
 	"Remboursement sous 30 jours si vous ne pouvez pas accéder à l’application ou si elle ne correspond pas à la description du produit. Pas de remboursement pour simple changement d’avis une fois que vous y avez eu accès.";
+
+/** German short refund rule. Same meaning as BUZZYFLY_CONFIG.guaranteeShort. */
+export const GUARANTEE_SHORT_DE = "30 Tage Erstattung, wenn Sie nicht auf die App zugreifen können oder sie nicht wie beschrieben ist.";
 
 /** German refund rule. Same meaning as BUZZYFLY_CONFIG.guarantee. */
 export const GUARANTEE_DE =
