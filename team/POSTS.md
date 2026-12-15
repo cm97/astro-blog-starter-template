@@ -504,7 +504,7 @@ A concrete slot on day 5 is easier to answer than "just following up".
 Buzzyfly shows which proposal follow-up is due today, on day 3, 7 and 14, with the email written. You copy it and send it. $49 once, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=quote-follow-up-schedule
 
-### waiting-on-client-clause | ready | facebook: professional portfolio
+### waiting-on-client-clause | posted 2026-12-15, id 1115192551682116_122153429523356277 | facebook: professional portfolio
 Image: none
 Project stuck because the client won't send feedback or content? Put one line in every contract:
 
