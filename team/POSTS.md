@@ -760,3 +760,12 @@ The deposit is paid, and the next step is the kickoff call. Book it in one email
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-kickoff-invite
 $49 once, no subscription.
+
+### rates-2027-free-tool | ready | facebook: professional portfolio
+Image: none
+Setting your rates for next year? Check your floor before you pick a number.
+
+Floor = (take-home you want + yearly costs) ÷ (working weeks × hours you can really bill each week).
+
+Use the hours you really bill, not 40. Admin, sales and invoicing don't count. Our free calculator does the maths in a minute. No sign-up, and nothing leaves your browser.
+https://buzzyfly.com/hourly-rate-calculator?utm_source=facebook&utm_medium=social&utm_campaign=rates-2027-free-tool
