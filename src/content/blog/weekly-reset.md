@@ -3,11 +3,11 @@ title: "The 20-Minute Weekly Reset That Doesn't Die by Thursday"
 description: "A 20-minute weekly reset for solo operators. A Monday sheet, a Wednesday check and a 12-minute Thursday cash salvage that keep follow-ups alive."
 category: "planning"
 pubDate: "Sep 01 2026"
-updatedDate: "Dec 11 2026"
+updatedDate: "Dec 15 2026"
 heroImage: "/buzzyfly-brand-about.jpg"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
-featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
+featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed. One-time. Opens in your browser."
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 ---
 
@@ -174,6 +174,26 @@ Exact paste for the day-7 line:
 > Quick status: [what moved]. Next piece due [date]. Anything blocked on your side?
 
 If the first client is not on the Monday sheet, the reset is still a personal productivity trick. The cash lives in the client date.
+
+## Unpaid invoice + quiet proposal Monday reset (8 minutes)
+
+When money is stuck and proposals are silent, run this before the full sheet. Cash first.
+
+1. Open notes. Write the oldest unpaid invoice amount and days late.
+2. Send one reminder: "Invoice #[number] for [deliverable] is [X] days late. Due [date]. Reply if the address is wrong or you need a new link."
+3. Name the quietest proposal. Send: "Still want me to hold the [date] start, or should I release it?"
+4. Log both on the Monday sheet under Still open.
+5. Then write the three priorities. Priority 1 is the late delivery or the next invoice chase if nothing else is due.
+
+Exact log:
+
+```
+Unpaid: $[amount] — [X] days — reminder sent: ________
+Quiet proposal: [name] — close-or-hold sent: ________
+Next Monday check: ________
+```
+
+Do this from the phone if needed. The full 20-minute sheet can wait until the cash lines are sent.
 
 ## Phone-only Friday salvage (8 minutes from the phone)
 
