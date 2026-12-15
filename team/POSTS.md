@@ -413,7 +413,7 @@ Wrapped a project a month ago and haven't spoken since? A short check-in keeps t
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-checkin
 $49 once, no subscription.
 
-### demo-video-kickoff | posted 2026-11-21, youtube id fds9Eir5JgM (https://www.youtube.com/watch?v=fds9Eir5JgM); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-kickoff | posted 2026-11-21, youtube id fds9Eir5JgM (https://www.youtube.com/watch?v=fds9Eir5JgM); instagram tried 2026-12-15, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-kickoff.mp4
 Title: Kickoff call done? Put what you agreed in writing today
 Kickoff call went well, and everyone left with a slightly different idea of the project? Write it down the same day. This is the real Buzzyfly app with sample clients: pick the client and the kickoff summary, and it's set out with their name and project: goal, in scope, not in scope, first delivery date and who approves. Fill the brackets, copy it and send it from your own inbox.
@@ -770,7 +770,7 @@ Floor = (take-home you want + yearly costs) ÷ (working weeks × hours you can r
 Use the hours you really bill, not 40. Admin, sales and invoicing don't count. Our free calculator does the maths in a minute. No sign-up, and nothing leaves your browser.
 https://buzzyfly.com/hourly-rate-calculator?utm_source=facebook&utm_medium=social&utm_campaign=rates-2027-free-tool
 
-### cartoon-kickoff-summary | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-kickoff-summary | posted 2026-12-15, youtube id i6RpmYxSUeA (https://www.youtube.com/watch?v=i6RpmYxSUeA); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-kickoff-summary.mp4
 Title: "I thought that was included"? Send this after every kickoff
 Great kickoff call. Nothing written down. Three weeks later: "I thought the blog was included."
