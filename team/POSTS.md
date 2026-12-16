@@ -811,3 +811,11 @@ Image: https://buzzyfly.com/social/buzzyfly-lead-after-call.jpg
 Great first call. Then nothing happened. The Buzzyfly Digital System puts a recap email on your Today list the day after the call, an easy nudge on day 6, and a ready proposal (scope, timeline, price, 50% to start) for when they say yes. Each one is written with their name and project, and you send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=lead-after-call-image
+
+### demo-video-intake | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-intake.mp4
+Title: New client? Send your intake questions before the kickoff
+A new client signed, and you still don't know who approves the work or when the real deadline is. Ask before the kickoff. This is the real Buzzyfly app with sample clients: on day 0, pick the client and "Intake questions". Your questions go into the email with the project name filled in. Edit your list once, copy the email and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-intake
+$49 once, no subscription.
