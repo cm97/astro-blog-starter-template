@@ -805,3 +805,9 @@ Then send the invoice. Waiting until they "come back" is how it stays unpaid.
 
 Need a polite reminder if it goes past the due date? Our free writer drafts it in 30 seconds. No sign-up.
 https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=on-hold-invoice
+
+### lead-after-call-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-lead-after-call.jpg
+Great first call. Then nothing happened. The Buzzyfly Digital System puts a recap email on your Today list the day after the call, an easy nudge on day 6, and a ready proposal (scope, timeline, price, 50% to start) for when they say yes. Each one is written with their name and project, and you send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=lead-after-call-image
