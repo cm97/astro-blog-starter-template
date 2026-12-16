@@ -227,6 +227,18 @@ const caption = async (page, text) => page.evaluate((t) => {
 		await scrollToButton('Copy email');
 		await caption(page, 'Add your times. Copy it. Send it from your inbox.'); await shot(3.5);
 		await endCard();
+	} else if (scene === 'intake') {
+		await page.setContent(card('New client. Missing details?', 'Ask your intake questions before the kickoff. Real app, sample clients.'));
+		await page.evaluate(() => document.fonts.ready); await shot(3);
+		await page.goto(URL + '#emails'); await page.waitForTimeout(600); await hide();
+		await page.selectOption('select[data-action="email-client"]', 'demo-1'); await page.waitForTimeout(200);
+		await page.selectOption('select[data-action="email-template"]', 'intake'); await page.waitForTimeout(300);
+		await caption(page, 'Day 0: pick the client and "Intake questions".'); await shot(4);
+		await page.evaluate(() => window.scrollTo(0, 120));
+		await caption(page, 'Your questions go in, with the project name filled in.'); await shot(4.5);
+		await scrollToButton('Copy email');
+		await caption(page, 'Edit the questions once below. Copy it. Send it from your inbox.'); await shot(3.5);
+		await endCard();
 	} else if (scene === 'onboarding') {
 		await page.setContent(card('New client just paid?', 'Welcome email, intake questions, kickoff. Real app, sample clients.'));
 		await page.evaluate(() => document.fonts.ready); await shot(3);
