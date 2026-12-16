@@ -421,7 +421,7 @@ Kickoff call went well, and everyone left with a slightly different idea of the 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-kickoff
 $49 once, no subscription.
 
-### demo-video-proposal-send | posted 2026-11-22, youtube id qzT5BM5AEvc (https://www.youtube.com/watch?v=qzT5BM5AEvc); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-proposal-send | posted 2026-11-22, youtube id qzT5BM5AEvc (https://www.youtube.com/watch?v=qzT5BM5AEvc); instagram tried 2026-12-16, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-proposal-send.mp4
 Title: Sending a proposal? Keep it to one short, clear email
 Writing a proposal email and it's turning into an essay? Keep it short. This is the real Buzzyfly app with sample clients: pick the client and "Send a proposal", and it sets out what they get, the timeline, the price with 50% to start, and what isn't included, with one clear next step. Fill the brackets, copy it and send it from your own inbox.
@@ -812,7 +812,7 @@ Great first call. Then nothing happened. The Buzzyfly Digital System puts a reca
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=lead-after-call-image
 
-### demo-video-intake | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-intake | posted 2026-12-16, youtube id x78-NQCwOIE (https://www.youtube.com/watch?v=x78-NQCwOIE); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-intake.mp4
 Title: New client? Send your intake questions before the kickoff
 A new client signed, and you still don't know who approves the work or when the real deadline is. Ask before the kickoff. This is the real Buzzyfly app with sample clients: on day 0, pick the client and "Intake questions". Your questions go into the email with the project name filled in. Edit your list once, copy the email and send it from your own inbox.
