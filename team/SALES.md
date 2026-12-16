@@ -63,7 +63,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | simple-invoice-setup, free-tools-hub, quote-follow-up-schedule | Facebook: professional portfolio | 2026-12-11..13 | ? | ? | ? |
 | demo-video-first-delivery, demo-video-lead-nudge, demo-video-midweek | YouTube Shorts | 2026-12-11..13 | ? | ? | ? |
 | feedback-moves-the-date, welcome-back-terms | Facebook queue (POSTS.md, added 2026-12-14) | not posted yet | - | - | - |
-| Community replies R1 to R81 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| waiting-on-client-clause | Facebook: professional portfolio | 2026-12-15 | ? | ? | ? |
+| demo-video-kickoff-invite, cartoon-kickoff-summary | YouTube Shorts | 2026-12-14, 2026-12-15 | ? | ? | ? |
+| quiet-after-pricing, on-hold-invoice | Facebook queue (POSTS.md, added 2026-12-16) | not posted yet | - | - | - |
+| Community replies R1 to R86 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-12-14) | YouTube Shorts, Instagram Reels | 2026-12-07 to 12-14 | YouTube channel: 388 views total, 34 videos, 0 subscribers. D1 funnel_daily youtube rows: every upload day shows the same 2 /demo views, 3 /store views and 1 buy_click for that day's utm_campaign within minutes of upload (12-08..12-14, incl. today), so these look like link checks by a crawler, not people; count as 0 real. Facebook: /store 9 (12-10), /overdue-invoice-email 6 (12-11). Instagram: no new Reel live since 11-25, no insights | see left | 0 real | 0 |
@@ -163,6 +166,11 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L79 | ~2026-12-13 (past week) | [r/FreelanceIndia](https://www.reddit.com/r/FreelanceIndia/comments/1yk2pwh/so_a_client_ghosted_me_and_now_asking_me_to/) | "so, a client ghosted me and now asking me to continue on the project" | hot | R79 | draft, owner posts |
 | L80 | ~2026-12-11 (past week) | [r/Bookkeeping](https://www.reddit.com/r/Bookkeeping/comments/1yijqkm/where_do_you_draw_the_line_scope_of_services_and/) | "Where do you draw the line? Scope of services and workload ... most of my clients were inherited" | warm | R80 | draft, owner posts |
 | L81 | ~2026-12-12 (past week) | [r/sideprojects](https://www.reddit.com/r/sideprojects/comments/1yjss6r/freelancers_how_are_you_holding_up_how_do_you/) | "Freelancers, how are you holding up? How do you retain ... Do you actively follow up with previous customers, or do you wait for them to contact you?" | warm | R81 | draft, owner posts |
+| L82 | ~2026-12-14 (past week) | [r/freelanceWriters](https://www.reddit.com/r/freelanceWriters/comments/1yl3gum/client_terminated_and_wont_pay_me_2k_because_an/) | "Client terminated and won't pay me ~$2k because an AI detector flagged my work ... ghostwrote about 50k words for a client over six [months]" | hot | R82 | draft, owner posts |
+| L83 | ~2026-12-15 (past week) | [r/marketingagency](https://www.reddit.com/r/marketingagency/comments/1ylxp0u/potential_client_went_silent_after_receiving_my/) (also in [r/editors](https://www.reddit.com/r/editors/comments/1ylxv4k/potential_client_went_silent_after_receiving_my/)) | "Potential client went silent after receiving my pricing. Did I approach this wrong? ... How would you handle the next follow-up?" | hot | R83 | draft, owner posts |
+| L84 | ~2026-12-13 (past week) | [r/videography](https://www.reddit.com/r/videography/comments/1yk6u51/client_wont_pay_with_a_contract_in_place_how/) | "Client won't pay with a contract in place, how would you proceed? ... they told me it was put on [hold]" | hot | R84 | draft, owner posts |
+| L85 | ~2026-12-12 (past week) | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yivhvu/client_ive_worked_with_in_the_past_is_becoming/) | "Client I've worked with in the past is becoming unresponsive to current contract I'm working under and I'm not sure what to do now" | warm | R85 | draft, owner posts |
+| L86 | ~2026-12-14 (past week) | [r/aisolobusinesses](https://www.reddit.com/r/aisolobusinesses/comments/1ykxm0b/clients_wont_pay_upfront_for_a_custom_ai_agent/) | "Clients won't pay upfront for a custom AI agent anymore. How do you structure pricing?" | warm | R86 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -792,6 +800,48 @@ Keep a simple list with the date you'll next contact each past client, so it act
 
 Best two to post first this round: **R77** (very specific, and exactly the feedback-delay problem) and **R81** (the 30-day check-in and retainer offer the app writes).
 
+### Draft replies, round 16 (team A, role 4, 2026-12-16)
+
+Found 2026-12-16 by web search limited to the past week; redirect links resolved to the real
+post URLs by exact-title search. Same limits: titles and snippets only, the owner checks each
+thread and the sub's rules. No links on Reddit. Skipped: tool launches (call-to-brief tool, AI
+prompt packs, a CRM build), a "how I fixed it" post that asks nothing, job ads, and threads
+already answered (L77, L80, L81).
+
+**R82 (L82, client terminated and won't pay ~$2k because an AI detector flagged the work).**
+AI detectors are not reliable evidence, and their own makers say so. What usually helps:
+1. Gather proof you wrote it: the document version history (Google Docs or Word), drafts, notes, research and the dates you sent each piece.
+2. Reply in writing, calmly: "I wrote this work myself. Here is the version history showing it written over [dates]. AI detectors are known to flag human writing. The agreement covers payment for work delivered, so please pay invoice [#] for [amount] by [date]."
+3. If they accepted and used earlier pieces, point to that. Payment for delivered work doesn't depend on a detector score.
+4. If nothing by the date, a formal demand letter, then small claims for that amount.
+For next time: a contract line saying detector scores aren't grounds to refuse payment, and invoicing per batch rather than at the end.
+
+**R83 (L83, prospect went silent after receiving pricing).**
+Silence after pricing usually means "I need to think" or "I need to ask someone", not "no". Don't drop your price or offer free work in the follow-up. Ask a question instead:
+- Day 3: "Did the pricing make sense? Happy to walk through what's included on a quick call."
+- Day 7: "Would a smaller starting scope be easier to get approved? I can put one together."
+- Day 14: "Shall I close this for now? Happy to pick it up whenever suits."
+Offering a smaller scope keeps your rate intact and gives them an easy yes.
+
+**R84 (L84, client won't pay to finish a project with a contract in place, says it's on hold).**
+"On hold" doesn't cancel what's already done. Separate the two:
+"Understood the project is on hold. Under our agreement, the work completed so far ([shooting, edit, color in progress]) is [amount], invoiced today and due by [date]. When you're ready to finish, I'll schedule the final color and sound at [price/date]."
+Hold the final files until the completed work is paid, if the contract allows. If they refuse, the contract plus your delivery record is what a demand letter or small claims needs. Check what your contract says about cancellation or kill fees first.
+
+**R85 (L85, past client going unresponsive on the current contract).**
+Make it easy to answer and set a date:
+"Hi [name], quick check on [project]. I need [specific thing] to keep going. If I don't hear back by [date], I'll pause and pick it up when you're ready. Nothing is lost."
+On Upwork, keep it in Upwork messages so there's a record. If the milestone is funded and the work is done, submit it, so the auto-release clock starts. Don't keep working on unclear direction while you wait.
+
+**R86 (L86, clients won't pay upfront for a custom AI agent).**
+Split it so nobody carries all the risk:
+- A small paid discovery or setup fee first (a fixed amount for the plan and a working prototype).
+- Then milestones: build, test with their real calls or messages, go live. Each paid before the next starts.
+- Then a monthly fee for hosting, changes and support.
+Clients who won't pay anything upfront usually won't pay at the end either. A paid first step filters them out kindly.
+
+Best two to post first this round: **R83** (the classic quiet-after-pricing follow-up, exactly the app's day 3, 7 and 14 emails) and **R84** (a clear, specific money question).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -849,6 +899,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-11:** 0 businesses added. Questions answered above (L71 to L76). The agency posts were people asking for help, not businesses stating a public need we could note. No cold notes drafted.
 
 **2026-12-14:** 0 businesses added. Questions answered above (L77 to L81). No cold notes drafted.
+
+**2026-12-16:** 0 businesses added. Questions answered above (L82 to L86). No cold notes drafted.
 
 ## Partners
 
@@ -1249,9 +1301,16 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Inherited clients with vague scope (bookkeeping)." A short engagement letter at renewal. New audience: bookkeepers.
 - "Do you follow up with past customers?" Yes: the 30-day check-in and a small monthly option before the project ends.
 
+### Added 2026-12-16 (from L82 to L86)
+- "Client won't pay because an AI detector flagged my work." New objection. Version history as proof, payment for delivered work, invoice per batch.
+- "Prospect went silent after pricing." Post idea: quiet-after-pricing (POSTS.md). Offer a smaller scope instead of a discount.
+- "Project 'on hold', client won't pay for work done." Post idea: on-hold-invoice (POSTS.md). Invoice the completed work now.
+- "Past client unresponsive on the current contract." A dated "I'll pause until you're ready" note.
+- "Clients won't pay upfront (AI agents)." Paid first step, then milestones, then a monthly fee.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-14): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-16): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg

@@ -1,5 +1,6 @@
 ---
 title: "Exact Reply When a Client Says the Extra Work Will Only Take Five Minutes"
+seoTitle: "Exact Reply: \"It Will Only Take Five Minutes\""
 description: "The exact reply for scope creep when a client claims the extra ask will only take five minutes. Protect the scope without losing the client."
 pubDate: "Dec 16 2026"
 category: "systems"
