@@ -3,7 +3,7 @@ title: The 5 Templates People Ask For After a Client Ghosts
 description: Exact day-3, day-6, and day-12 follow-up lines plus intake, scope, and Monday reset copy after a client goes quiet.
 category: sales
 pubDate: Oct 02 2026
-updatedDate: Nov 06 2026
+updatedDate: Dec 16 2026
 heroImage: '/blog-placeholder-1.jpg'
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
@@ -153,3 +153,15 @@ Copy these into texts, DMs, or posts. Each points at the templates and the $49 s
 4. Proposal went quiet? These five templates people actually ask for: day 3, day 6, day 12, intake after YES, scope when they add work. https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 checkout: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
 
 5. The ghosted client stays ghosted if the next date lives only in your head. Exact lines + calendar card here: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Digital System $49 so the cadence runs when delivery is on fire: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+## 5 more paste-ready phone snippets
+
+6. Day 3 is the bump, not a rewrite. Day 6 forces yes/later/no. Day 12 closes it. Copy the lines: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 Digital System keeps the dates for you: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+7. Open proposal with no next date is a closed file you just have not named yet. Five templates that name it: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Get the app $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+8. They went quiet after the proposal. Send the day-3 one-question bump today. Full sequence + intake + scope: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Digital System one-time $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+9. Stop waiting for the calm hour to follow up. Calendar the day 3/6/12 the minute you send the proposal. Templates: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 checkout: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+10. Ghosted client eating Monday? Exact day-3, day-6, day-12, intake after YES, and the scope line when they add work. https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts App opens in browser, $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
