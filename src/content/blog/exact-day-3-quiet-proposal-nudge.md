@@ -3,6 +3,7 @@ title: "The Exact 3-Line Email You Send on Day 3 When a Proposal Goes Quiet"
 seoTitle: "Day-3 Quiet Proposal Exact Nudge Email"
 description: "Paste-ready day-3 follow-up when a proposal has no reply. One short email to send before the weekend."
 pubDate: 2026-12-15
+updatedDate: 2026-12-16
 category: follow-up
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -27,6 +28,7 @@ One-line scope: ________
 Price: $________
 Day-3 due: ________
 Day-7 due: ________
+Day-14 due: ________
 Status: waiting / replied / closed
 Next action if no reply: send day-3 / day-7 / park / close
 ```
@@ -59,6 +61,14 @@ Same thread. Same subject. Send before 11am.
 >
 > If it is a no, reply no and I will close the slot.
 
+## Exact day-14 close (if still silent)
+
+> Subject: Re: [proposal name]
+>
+> Closing the file on my side. Reply this week if you still want the slot and I will reopen it.
+>
+> Otherwise no hard feelings.
+
 ## What you do if they answer
 
 - **Yes / start:** send the deposit or invoice request the same hour. Welcome note with the start date, the one thing you need from them, and the day they will hear from you next.
@@ -78,6 +88,36 @@ Same thread. Same subject. Send before 11am.
 8. After any yes, open the onboarding checklist the same hour and put the new client on next Monday’s Still open.
 9. Phone-only: dictate the template into Notes, fill the two blanks, paste, send, mark the log. The calendar hold still has to exist.
 10. If three proposals go out the same day, run only the day-3 nudge for the first two. Park the third until the weekly reset.
+11. Screenshot the filled log into the same note the weekly reset opens. Sent mail is not a system.
+12. If the start date is more than 14 days out, still send the day-3. The hold is the point.
+13. Never change the three lines because the proposal was "special." Same words. Different brackets.
+14. On Friday close, list every open proposal past day 3. Those become Monday priority 2.
+15. If they reply "busy," send the day-7 version the next morning. Do not invent a new email.
+16. Keep the day-3, day-7, and day-14 lines in the same note as the scope-creep reply. One open, all available.
+17. After the day-14 close, move the row out of active. The list is for cash still open.
+18. Phone reminder the night before the day-3: title it with the client name and the three lines.
+19. If the proposal was texted, still log it and send the phone-paste version on day 3.
+20. Cap the open list at the three cash moves from the weekly reset. Extra proposals wait.
+
+## Phone-only full sequence (from Notes)
+
+Day 0 (proposal leaves):
+
+> Proposal sent for [scope] at $[price]. Holding [start] until [date+4]. Day-3 calendar set.
+
+Day 3:
+
+> Quick check — proposal land, or resend? Holding [start] until [date]. One line enough.
+
+Day 7:
+
+> Still holding [start] until [date]. Timing or scope change? One line or I close the slot.
+
+Day 14:
+
+> Closing the file. Reply this week if you still want it.
+
+Mark each sent in the log the same hour.
 
 ## What still breaks when the email only lives in your head
 
