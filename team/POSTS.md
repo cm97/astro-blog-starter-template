@@ -779,3 +779,29 @@ The Buzzyfly Digital System's onboarding plan puts a kickoff summary on day 3, a
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-kickoff-summary
 $49 once. Browser app. No subscription.
+
+### quiet-after-pricing | ready | facebook: professional portfolio
+Image: none
+You sent your pricing. Now: silence.
+
+Don't drop your price in the follow-up. Ask a question they can answer:
+Day 3: "Did the pricing make sense? Happy to walk through what's included."
+Day 7: "Would a smaller starting scope be easier to get approved? I can put one together."
+Day 14: "Shall I close this for now? Happy to pick it up whenever suits."
+
+A smaller scope keeps your rate and gives them an easy yes.
+
+Buzzyfly puts each follow-up on your Today list on the right day, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=quiet-after-pricing
+
+### on-hold-invoice | ready | facebook: professional portfolio
+Image: none
+"We're putting the project on hold."
+
+On hold doesn't cancel the work you've already done. Reply the same day:
+"Understood. The work completed so far is [amount], invoiced today and due by [date]. When you're ready to finish, I'll book the rest in."
+
+Then send the invoice. Waiting until they "come back" is how it stays unpaid.
+
+Need a polite reminder if it goes past the due date? Our free writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=on-hold-invoice

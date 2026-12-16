@@ -1,6 +1,6 @@
 ---
-title: Client Says "Send the Invoice After You Finish"? Exact Reply That Gets the Deposit First
-seoTitle: Exact Reply: Invoice After You Finish
+title: 'Client Says "Send the Invoice After You Finish"? Exact Reply to Ask for the Deposit First'
+seoTitle: 'Exact Reply: Invoice After You Finish'
 description: Paste-ready reply when a client wants to pay after delivery. Lock the deposit before kickoff so the work doesn't start unpaid.
 category: sales
 pubDate: 2026-12-16
