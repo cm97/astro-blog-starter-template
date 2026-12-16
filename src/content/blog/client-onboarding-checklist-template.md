@@ -2,7 +2,7 @@
 title: "Client Onboarding Checklist Template (Copy and Use Today)"
 description: "A client onboarding checklist template for coaches and consultants. Every step from signed contract to kickoff call, ready to run without memory."
 pubDate: "Sep 13 2026"
-updatedDate: "Dec 14 2026"
+updatedDate: "Dec 16 2026"
 heroImage: "/blog-placeholder-2.jpg"
 category: "onboarding"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -107,6 +107,24 @@ Copy this block into the client note the day payment clears. Tick every line. If
 - [ ] Note any open scope questions and send one clarifying line if needed  
 
 If any day is missed, do not restart the whole list. Send the missed touch the same day you notice it, mark the date, and continue.
+
+### Extra phone-only sequences for the first 7 days
+
+Day 0 cash lock (send in the same hour):
+
+> Hi [Name], payment cleared. Start [date]. Need [file or access] by [date]. Kickoff [time]. Reply window weekdays before 4. Out of scope: [one line]. Scope locked.
+
+Day 1 calendar confirm:
+
+> Kickoff invite sent for [time]. Agenda in the description. Need the intake by [date] so we use the 30 minutes well.
+
+Day 3 clarifying questions:
+
+> Reviewed intake. Two quick confirms for kickoff: [question 1]? [question 2]? Still on for [time].
+
+Day 7 retention add:
+
+> Added you to the weekly check. Same day next week we confirm [deliverable] is on track. Anything open before then?
 
 ### Week one: four touches (summary)
 
