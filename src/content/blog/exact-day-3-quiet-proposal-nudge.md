@@ -1,7 +1,7 @@
 ---
 title: "The Exact 3-Line Email You Send on Day 3 When a Proposal Goes Quiet"
 seoTitle: "Day-3 Quiet Proposal Exact Nudge Email"
-description: "Paste-ready day-3 follow-up when a proposal has no reply. One short email. Stops the silent close from dying before the weekend."
+description: "Paste-ready day-3 follow-up when a proposal has no reply. One short email to send before the weekend."
 pubDate: 2026-12-15
 category: follow-up
 featuredProductTitle: "Buzzyfly Digital System"

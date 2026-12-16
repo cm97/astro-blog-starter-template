@@ -1,7 +1,7 @@
 ---
 title: "Proposal Quiet for 3 Days? Send This Exact Nudge"
 seoTitle: "Proposal Quiet 3 Days: Exact Nudge Email"
-description: "Paste-ready day-3 nudge when a proposal sits silent so you get a clear yes, no, or free the calendar without guessing."
+description: "Paste-ready day-3 nudge when a proposal sits silent. It asks for a yes or a no, or lets you free the calendar, without guessing."
 pubDate: 2026-12-15
 category: sales
 featuredProductTitle: "Buzzyfly Digital System"
