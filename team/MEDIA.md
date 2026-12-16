@@ -2,21 +2,32 @@
 
 Kept by the Media associate. Ready to use; nothing here has been sent, posted or uploaded.
 
-## YouTube channel: week of 2026-12-09
+## YouTube channel: week of 2026-12-16
 
 Channel: Fund Monetization (@fundmonetization).
 
 ### Upload this week: nothing new
-All 25 team videos in `public/social/video/` are already Shorts (IDs in
-`team/POSTS.md`). New since 12-02: was-it-the-price FzJVQMe9p5A,
-scattered-feedback X7WO8S10u3w, revisions 24CurTKwuKs, change-order
-e5O01mQrm4k, lead-recap ceFFdU1k7rY, midweek-checkin Bx0XFAHIlxY. The video
-poster uploads each new team video the day after it ships, so there is no
-backlog. Don't upload any of these again.
+All 32 team videos in `public/social/video/` are already Shorts (IDs in
+`team/POSTS.md`). The video poster uploads each new team video the day after
+it ships, so nothing is waiting. Don't upload any of these again.
 
-### This week's YouTube job: pin the /demo comment on the 6 newest Shorts
-These went up after the 11-18 checklist. Each needs its own pinned comment,
-pointing to the free demo:
+**Why YouTube still matters:** ADVICE.md (12-14) says all 6 buy clicks of 12-07 to
+12-14 came from `/demo` via YouTube. Facebook made none. So the job stays the same:
+point every Short at the free demo.
+
+### Pin the /demo comment on the 7 Shorts added since 12-09
+
+| Short | ID | Pinned comment |
+|---|---|---|
+| welcome | zhDcfg3XpaM | Do you send the welcome email the same day a client says yes? See it in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| intake-questions | _6QlOdKcVmg | What's the one question you wish you'd asked before starting? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| first-delivery | kZCz6rCUqmU | How do you ask for feedback on a first draft? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| lead-nudge | eqpMngoCnDo | When a lead goes quiet, how many nudges do you send? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| midweek | H5Cyr_WhGgY | Do you update clients before they have to ask? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| kickoff-invite | ZSNX-YgdWmQ | Deposit paid: how fast do you book the kickoff? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| kickoff-summary | i6RpmYxSUeA | Do you send a written summary after every kickoff call? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+
+Still not pinned from 12-09 (if not done yet):
 
 | Short | ID | Pinned comment |
 |---|---|---|
@@ -27,12 +38,13 @@ pointing to the free demo:
 | lead-recap | ceFFdU1k7rY | How soon after a first call do you send the recap? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
 | midweek-checkin | Bx0XFAHIlxY | Do you send clients an update before they ask "any update?" Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
 
+
 If you edit a description, put this line first and keep the store link
 below it: "Try the free demo first, no sign-up: https://buzzyfly.com/demo.
 Full app, $49 once, no subscription: https://www.buzzyfly.com/store".
 
 ### Still open from 11-18: owner, 15 minutes in YouTube Studio
-1. On each Short (all 25), **pin this comment**:
+1. On each Short (all 32), **pin this comment**:
 
    > Want to see it with real sample clients first? Free demo, no sign-up, nothing saved: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
    > If it fits, it's $49 once at https://www.buzzyfly.com/store. No subscription. 30-day refund if you can't access the app or it isn't as described.
@@ -50,16 +62,85 @@ Full app, $49 once, no subscription: https://www.buzzyfly.com/store".
    (it was `/store` in the 11-04 plan; switch to `/demo` per ADVICE.md).
 
 ### Decision for the owner: channel name (open since 11-04)
-All 25 Shorts on "Fund Monetization" are Buzzyfly videos, but the name reads like
+All 32 Shorts on "Fund Monetization" are Buzzyfly videos, but the name reads like
 a finance channel and doesn't say Buzzyfly.
 **Suggestion:** rename to **Buzzyfly** (handle like @buzzyflyapp if free).
 YouTube keeps the videos and subscribers when you rename. Handle changes are
 limited, so change it only once. Owner's call.
 
-## Pitches: ready to send, week of 2026-12-09
+## Pitches: ready to send, week of 2026-12-16
 
 Both are free to pitch. Send from support@buzzyfly.com (or your own address),
-never from a bot. Each email links the free demo, not the store.
+never from a bot. Each one links the free demo, not the store.
+
+### P13. Smashing Magazine (article)
+- **Why it fits:** Smashing Magazine is a long-running publication for web
+  designers and developers, many of them freelance. Its "Write for us" page
+  takes opinion pieces and case studies, and pays authors an honorarium.
+  Client communication is a daily problem for freelance web designers.
+- **Angle (a lesson, not an ad):** "The client emails that keep a web project
+  on track." The kickoff summary, the written change confirmation, the
+  first-draft feedback request and the late-invoice nudge, with the wording
+  for each. Smashing's rules forbid content marketing or product
+  walkthroughs, so the article must not be about Buzzyfly. It should be about
+  the practice.
+- **Where to find the contact:** https://www.smashingmagazine.com/write-for-us/
+  says to pitch through their contact form (https://www.smashingmagazine.com/contact/)
+  with four things: target audience and level, the takeaway, why you, and a
+  200-300 word outline. The email below covers the first three. Add the
+  outline before you send.
+- **Pitch (under 150 words, plus the outline):**
+
+  Subject: Article pitch: the client emails that keep a web project on track
+
+  Audience: freelance and small-studio web designers, any experience level.
+
+  Takeaway: most project problems (scope creep, slow feedback, late
+  payment) start as a missing email, not a missing skill. The piece gives the
+  exact wording for five moments. The kickoff summary. The "can you also
+  add...?" confirmation. The first-draft feedback request. The mid-project
+  update. The overdue-invoice nudge. Readers can copy them into their next
+  project.
+
+  Why me: I built a small browser app around this routine (Buzzyfly) and wrote
+  those emails for it. The article is about the practice, not the app, and
+  the app wouldn't need a mention.
+
+  Outline: [owner adds 200-300 words: one heading per email, with when to send
+  it and why].
+
+  Thanks,
+  [Owner name]
+
+### P14. The How of Business (podcast, host Henry Lopez)
+- **Why it fits:** A long-running podcast for "aspiring entrepreneurs and
+  existing small business owners", focused on helping people "start, run, grow
+  and exit a small business". Keeping clients and getting paid on time belong
+  in "run".
+- **Angle (a story, not an ad):** "The small admin habits that keep a service
+  business paid": a written routine for follow-ups, scope changes and late
+  invoices, and what happens when you run them from memory.
+- **Where to find the contact:** https://www.thehowofbusiness.com/podcast-guests/
+  has the "Guest Submission Form" at the bottom. The page says not to email
+  the host directly, so use the form only. Read the recording requirements on
+  the same page first.
+- **Form answer (under 150 words):**
+
+  I'd like to talk about the small, unglamorous habits that keep a service
+  business paid. Most owners don't lose money on the work. They lose it in
+  the quiet after it. The invoice nobody chases for a week. The proposal
+  nobody follows up. The scope change agreed by phone and never written down.
+
+  I'd walk listeners through a simple daily routine for those moments, with
+  the exact wording for a day-1, week-1 and week-2 invoice reminder. I'd also
+  cover the polite "closing the loop" email for quiet proposals and the
+  one-line confirmation for scope changes. Listeners can use it the same
+  day, with or without any tool.
+
+  I run Buzzyfly, a small browser app built around that routine (free demo at
+  buzzyfly.com/demo), but the conversation doesn't need to be about it.
+
+## Earlier pitches (still ready, not sent)
 
 ### P11. Small Business Straight Talk (podcast, host Amber De La Garza)
 - **Why it fits:** Amber De La Garza's podcast is for "service-based small
@@ -132,8 +213,6 @@ never from a bot. Each email links the free demo, not the store.
 
   Thanks,
   [Owner name]
-
-## Earlier pitches (still ready, not sent)
 
 ### P9. IPSE (the UK Self-Employed Association)
 - **Why it fits:** IPSE is a UK not-for-profit membership association for
@@ -528,6 +607,8 @@ never from a bot. Each email links the free demo, not the store.
 | P10 | 2026-12-02 | Being Boss (Emily Thompson) | Podcast | Boundaries you can send | No | Not sent |
 | P11 | 2026-12-09 | Small Business Straight Talk (Amber De La Garza) | Podcast (guest form) | Follow-ups that slip in a busy week | No | Not sent |
 | P12 | 2026-12-09 | The Creative Boom Podcast | Podcast | Why creatives hate following up | No (sponsored coverage exists, not pitched) | Not sent |
+| P13 | 2026-12-16 | Smashing Magazine | Article (contact form, honorarium paid to author) | The client emails that keep a web project on track | No | Not sent |
+| P14 | 2026-12-16 | The How of Business (Henry Lopez) | Podcast (guest form) | Admin habits that keep a service business paid | No | Not sent |
 
 Checked and dropped: Freelance Heroes (2026-11-25), and Copyhackers (2026-12-02, its "write for us" page now redirects to the home page, so there is no submission route); 2026-12-09: Shopify blog (page says it is "not accepting unsolicited guest posts or pitches"), Consulting Success podcast (only interviews consultants with 5+ years of consulting), Make Your Biz Extra (guest page returns 404). The Freelance Heroes domain
 (freelance-heroes.com) now serves an unrelated gambling site, so don't link to it.
@@ -535,4 +616,4 @@ Checked and dropped: Freelance Heroes (2026-11-25), and Copyhackers (2026-12-02,
 Owner: when you send one, change its status here (or tell the next run) with the date.
 Tip: in older pitches (P1 to P4), swap the "buzzyfly.com" sign-off for "free demo: buzzyfly.com/demo".
 
-Also see `team/SALES.md` "Free guest-post outlets" (G1 Make a Living Writing, pitched by Sales B on 12-08). Not repeated here.
+Also see `team/SALES.md` "Free guest-post outlets" (G1 Make a Living Writing, G2 InvoiceBerry blog, found by Sales B). Not repeated here.
