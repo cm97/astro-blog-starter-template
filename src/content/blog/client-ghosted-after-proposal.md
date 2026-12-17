@@ -3,7 +3,7 @@ title: "Client Went Quiet After the Proposal? Send This Exact Follow-Up"
 seoTitle: "Client Quiet After the Proposal? Send This Follow-Up"
 description: "Paste-ready day 3, 7 and 14 emails for when a proposal goes silent so the deal does not die in your inbox."
 pubDate: 2026-10-19
-updatedDate: 2026-12-10
+updatedDate: 2026-12-17
 category: sales
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -223,3 +223,15 @@ You can paste them today. They work until a slammed Thursday. Then the day-3 win
 The Buzzyfly Digital System has its own day-3, day-7 and day-14 proposal follow-ups, plus the 10-step onboarding plan and the 20-minute Monday reset, and you can save the three lines above as your own emails there, so the next email is ready to copy when delivery is on fire. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
+
+## Extra day-3/7/14 cash locks (add these three)
+
+1. On day 3 send, write the exact open amount on the log in the same minute. Missing number = missing cash later.
+2. On day 7, if still quiet, add one line under the binary: "Invoice ready once you lock." Do not attach it yet.
+3. On day 14 close, screenshot the final log row and drop it into the Monday reset note so next week starts with the number, not a feeling.
+
+Phone versions under 160 characters:
+
+- Day 3: Still holding [date] start for [project]? One line or I release the slot. Amount $ [price].
+- Day 7: Lock [deliverable] for [date] or drop the hold? Invoice ready once you say yes.
+- Day 14: Closing the file on [project]. Reply later and I note it. Otherwise releasing the date.
