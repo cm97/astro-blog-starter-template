@@ -8,7 +8,7 @@ updatedDate: 2026-12-17
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
 featuredProductUrl: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
-featuredProductDescription: Browser app that shows the deposit email, proposal follow-ups, invoice reminders, onboarding steps and Monday reset ready to copy. One-time. Opens after checkout.
+featuredProductDescription: Browser app with a deposit step in the onboarding plan, proposal follow-ups, invoice reminders and the Monday reset, with each email ready to copy. One-time. Opens after checkout.
 ---
 
 A client just said yes to the proposal. Then they added: "Just send the invoice after you finish."
@@ -95,8 +95,8 @@ You remember the rule on a quiet Tuesday. On a Thursday with three deliveries du
 
 The words have to sit next to the rest of the sequence so a slammed week still has the same reply.
 
-## Get the sequence that still runs when you are slammed
+## Keep the deposit step next to your follow-ups
 
-The Buzzyfly Digital System keeps the deposit rule, the proposal follow-ups, the invoice reminders at 1, 7 and 14 days, and the 20-minute Monday reset in one browser app. Open Today, see which client needs the deposit email or the day-3 proposal nudge, copy the filled message, send it yourself. One-time $49. Opens in your browser after checkout. No download. No subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The Buzzyfly Digital System has a "Confirm the deposit is paid" step in its 10-step onboarding plan, plus the proposal follow-ups, the invoice reminders at 1, 7 and 14 days, and the 20-minute Monday reset in one browser app. It has no deposit email built in, so save the reply above as one of your own. Open Today, see which client has the deposit step or the day-3 proposal nudge due, copy the filled message, send it yourself. One-time $49. Opens in your browser after checkout. No download. No subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
