@@ -4,9 +4,11 @@ seoTitle: 'Exact Reply: Invoice After You Finish'
 description: Paste-ready reply when a client wants to pay after delivery. Lock the deposit before kickoff so the work doesn't start unpaid.
 category: sales
 pubDate: 2026-12-16
+updatedDate: 2026-12-17
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
-featuredProductDescription: Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed.
+featuredProductUrl: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+featuredProductDescription: Browser app that shows the deposit email, proposal follow-ups, invoice reminders, onboarding steps and Monday reset ready to copy. One-time. Opens after checkout.
 ---
 
 A client just said yes to the proposal. Then they added: "Just send the invoice after you finish."
@@ -51,6 +53,41 @@ Checking the deposit for the [project]. The [start date] is still open until tom
 Reply with the paid confirmation or let me know if the date should go.
 
 [your name]
+
+## Phone-only version (copy from Notes, 90 seconds)
+
+Open Notes. Paste this card. Fill it before you open the email app.
+
+```
+Name: ________
+Start date: ________
+50% deposit: $________
+Invoice attached? yes
+Reminder set for: ________ (48 hours)
+```
+
+Then paste the exact reply. Send. Set the phone reminder. Close the app. Do not open the project files.
+
+## If they pay the deposit the same day
+
+The reply worked. Do not celebrate in the thread. Run the handoff:
+
+1. Reply: "Deposit received. Intake link is coming in the next hour. Start date stays [date]."
+2. Send the intake form link with a 3-day deadline.
+3. Put the client on the onboarding checklist (welcome email, shared folder, kickoff hold).
+4. Add one line to next Monday's reset: "[Name] — day-2 intake check due [date]."
+
+Exact welcome line after deposit clears:
+
+> Hi [name] — deposit received. Intake link: [link]. Please complete by [date] so we use the kickoff well. Start date stays [date].
+
+## If they push back a second time
+
+Send this once and close:
+
+> Understood. I'll release the [date]. If timing changes, reply with a new date and the deposit and I'll reopen the slot.
+
+Do not negotiate a smaller deposit or a "start now, invoice later" exception. One unpaid start is enough.
 
 ## What still breaks when this lives only in your head
 
