@@ -57,25 +57,35 @@ const categoryCounts = allPosts.reduce<Record<string, number>>((acc, p) => {
 			.cat-bar { display: flex; flex-wrap: wrap; gap: 0.5em; justify-content: center; margin: 1.5em 0 2.5em; }
 			.cat-pill { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 0.4em 0.9em; border-radius: 999px; border: 1px solid rgb(var(--gray-light)); text-decoration: none; color: rgb(var(--gray-dark)); font-size: 0.9em; font-weight: 600; }
 			.cat-pill.active, .cat-pill:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
-			.featured { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.5em; align-items: center; padding: 1.5em; border: 1px solid rgb(var(--gray-light)); border-radius: 16px; background: #fff; box-shadow: var(--box-shadow); margin-bottom: 2.5em; }
+			.featured { position: relative; display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.5em; align-items: center; padding: 1.5em; border: 1px solid rgb(var(--gray-light)); border-radius: 16px; background: #fff; box-shadow: var(--box-shadow); margin-bottom: 2.5em; }
 			.featured img { width: 100%; border-radius: 12px; }
 			.featured .tag { display: inline-block; font-size: 0.75em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); margin-bottom: 0.5em; }
 			.featured h2 { margin: 0 0 0.4em; font-size: 1.8em; }
 			.featured h2 a { color: rgb(var(--black)); text-decoration: none; }
+			/* Stretched link: the title's link covers the whole card, so a click
+			   anywhere on the card opens the post, while the card stays one link
+			   (no duplicate "Read" link) and the description keeps its own color. */
+			.featured h2 a::after { content: ""; position: absolute; inset: 0; }
+			.featured:hover h2 a { color: var(--accent); }
 			.featured p { color: rgb(var(--gray-dark)); margin: 0 0 1em; }
 			.featured .meta { font-size: 0.85em; color: rgb(var(--gray)); }
-			.featured .read { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--accent); }
+			.featured .read { font-weight: 700; color: var(--accent); }
 			.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25em; }
-			.card { border: 1px solid rgb(var(--gray-light)); border-radius: 14px; overflow: hidden; background: #fff; display: flex; flex-direction: column; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+			.card { position: relative; border: 1px solid rgb(var(--gray-light)); border-radius: 14px; overflow: hidden; background: #fff; display: flex; flex-direction: column; transition: transform 0.15s ease, box-shadow 0.15s ease; }
 			.card:hover { transform: translateY(-3px); box-shadow: var(--box-shadow); }
+			@media (prefers-reduced-motion: reduce) { .card { transition: none; } }
 			.card img { width: 100%; height: 160px; object-fit: cover; }
 			.card-body { padding: 1em 1.1em 1.25em; display: flex; flex-direction: column; flex: 1; }
 			.card .tag { font-size: 0.7em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); }
 			.card h3 { margin: 0.3em 0 0.4em; font-size: 1.15em; }
 			.card h3 a { color: rgb(var(--black)); text-decoration: none; }
+			/* Stretched link: the whole card is one click target (title link),
+			   so a tap anywhere opens the post. Replaces the second "Read" link. */
+			.card h3 a::after { content: ""; position: absolute; inset: 0; }
+			.card:hover h3 a { color: var(--accent); }
 			.card p { margin: 0 0 0.8em; color: rgb(var(--gray-dark)); font-size: 0.92em; flex: 1; }
 			.card .meta { font-size: 0.8em; color: rgb(var(--gray)); }
-			.card .read { margin-top: 0.4em; font-weight: 700; font-size: 0.85em; color: var(--accent); display: inline-flex; align-items: center; min-height: 44px; align-self: flex-start; }
+			.card .read { margin-top: 0.4em; font-weight: 700; font-size: 0.85em; color: var(--accent); }
 			/* Posts with no unique image: a thin brand strip stands in for the
 			   repeated banner, and the title leads. */
 			.card-strip { height: 4px; background: var(--accent); }
@@ -122,7 +132,7 @@ const categoryCounts = allPosts.reduce<Record<string, number>>((acc, p) => {
 							<h2><a href={`/blog/${featured.id}/`}>{featured.data.title}</a></h2>
 							<p>{featured.data.description}</p>
 							<p class="meta"><FormattedDate date={featured.data.pubDate} /></p>
-							<a class="read" href={`/blog/${featured.id}/`}>Read it →</a>
+							<span class="read">Read it →</span>
 						</div>
 					</article>
 				)
@@ -142,7 +152,7 @@ const categoryCounts = allPosts.reduce<Record<string, number>>((acc, p) => {
 								<h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
 								<p>{post.data.description}</p>
 								<p class="meta"><FormattedDate date={post.data.pubDate} /></p>
-								<a class="read" href={`/blog/${post.id}/`}>Read →</a>
+								<span class="read">Read →</span>
 							</div>
 						</article>
 					))
