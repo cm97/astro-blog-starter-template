@@ -1,6 +1,6 @@
 # Funding options
 
-Kept by Sales team B (Funding and partnerships). Checked on 2026-12-10. Amounts
+Kept by Sales team B (Funding and partnerships). Checked on 2026-12-17. Amounts
 and deadlines change, so confirm on each program's own site before applying.
 This is research, not financial or legal advice. Only the owner applies, signs
 or pays a fee.
@@ -25,16 +25,17 @@ or pays a fee.
 
 | Program | Who runs it | Typical amount | Fit and catch |
 |---|---|---|---|
-| Amber Grant | WomensNet (private) | Monthly grants up to $15k, $75k year-end grants | Only for women-owned businesses (its page, ambergrantsforwomen.com/get-an-amber-grant, checked 12-01). At least $45k a month in grants incl. three $15k Amber Grants. Fee not shown on the page. **Next cutoff Dec 31, 2026** (Nov 30 has passed). |
-| Verizon Small Business Digital Ready grant | Verizon with LISC (also listed on Hello Alice) | $10k | Free. Verizon's own page (digitalready.verizonwireless.com/funding/details, checked 12-01): apply once and stay eligible; 10 businesses picked each month from June to December 2026, so December is the last 2026 round. |
-| NASE Growth Grant | National Association for the Self-Employed | Up to $4,000 | Needs a paid NASE membership: Annual, Veteran and Gold members can apply right away, monthly members after 90 days. Apply any time; Oct to Dec applications are reviewed in January (nase.org growth-grants page, checked 12-01). |
-| Secretsos Small Business Grant | Private | $2,500 quarterly | $15 fee. US-registered active business, owner 21+. Applications close on the last day of each quarter, so Q4 closes Dec 31, 2026. Its own page didn't come up on 12-01 (only third-party listings), so open its site before paying the fee. |
-| Hustler's MicroGrant | HerSuiteSpot | $1,000 monthly | Small but quick. $1,000 each month, US small business owners. Its own page (hersuitespot.com/hustlersgrant, checked 12-10) says the application fee is $15, nonrefundable. |
-| FedEx Cares grant (2027 Hiring Our Heroes Small Business Grant Program) | FedEx with Hiring Our Heroes | Up to $25,000 | Five grants of $10,000 or $25,000, funded by the FedEx Founder's Fund. Only for businesses at least 51% owned by veterans or military spouses, for-profit, in economically vulnerable areas. Deadline Dec 15, 2026 (hiringourheroes.org/small-business-grant, checked 12-10). The old FedEx Small Business Grants Program is retired. |
+| Amber Grant | WomensNet (private) | Monthly $15k Amber Grant, plus $75k year-end grants | Only for women-owned businesses. Its own page (ambergrantsforwomen.com/get-an-amber-grant, checked 12-17) says at least $45k a month in grants and "the application cutoff for the next $15,000 Amber Grant is December 31, 2026". Fee not shown on that page. |
+| Verizon Small Business Digital Ready grant | Verizon with LISC (also listed on Hello Alice) | $10k | Free. Verizon's own page (digitalready.verizonwireless.com/funding/details, checked 12-17) now says the $10,000 grants run "through 2027", so it does not end in December. Register on Digital Ready first; the FAQ there says when the next application opens. |
+| NASE Growth Grant | National Association for the Self-Employed | Up to $4,000 | Needs a paid NASE membership: Annual, Veteran and Gold members can apply right away, monthly members after 90 days. Four grant cycles a year, reviewed quarterly; needs a business plan and financial statements (nase.org growth-grants page, checked 12-17). Can't be used to pay existing debts. |
+| Secretsos Small Business Grant | Secretsos (private) | $2,500, one grant each quarter | $15 fee, no waivers. US business owner 21+; its own form (secretsos.com/grants, checked 12-17) lists Sole Proprietor and LLC as allowed entity types. Q4 closes Dec 31, 2026 at 11:59pm Central; Q1 2027 opens Jan 1. Each quarter needs a new application. |
+| Hustler's MicroGrant | HerSuiteSpot | $1,000 monthly | Small but quick. Monthly, US small business owners. Its own page (hersuitespot.com/hustlersgrant, checked 12-17) says a $15 administrative fee is required. |
 
 Removed on 2026-11-10: Venmo small-business grant (no current page from Venmo itself).
+Removed on 2026-12-17: FedEx / Hiring Our Heroes Small Business Grant (its Dec 15, 2026 deadline has passed).
+Local grants: city and county programs open in January (for example Montgomery County, PA closes Jan 15, 2027; Saint Paul STAR opens Jan 11). They depend on where the business is registered, so the owner should tell us the state and county, or ask the local SBDC.
 
-**Deadlines in the next 30 days (from 2026-12-10):** FedEx / Hiring Our Heroes Dec 15, 5 days away (veteran or military-spouse owners only). Amber Grant Dec 31 (women-owned only). Secretsos Q4 Dec 31 ($15 fee). Verizon Digital Ready: December is its last 2026 monthly pick. Hustler's MicroGrant monthly ($15 fee).
+**Deadlines in the next 30 days (from 2026-12-17):** Amber Grant Dec 31 (women-owned only). Secretsos Q4 Dec 31 ($15 fee; Q1 2027 opens Jan 1). Hustler's MicroGrant monthly ($15 fee). Verizon Digital Ready continues through 2027, no December cutoff.
 
 ## Low-cost loans (only if the owner wants debt)
 
