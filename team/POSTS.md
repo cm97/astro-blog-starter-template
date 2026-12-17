@@ -819,3 +819,13 @@ A new client signed, and you still don't know who approves the work or when the 
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-intake
 $49 once, no subscription.
+
+### cartoon-still-working-unpaid | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-still-working-unpaid.mp4
+Title: Invoice two weeks late and still working? Send this
+Invoice a week late, and you keep working. Two weeks late, and you're still delivering.
+
+The Buzzyfly Digital System puts the two-week reminder on your Today list, already written: the invoice is two weeks overdue, new work is paused until it's settled, and can they confirm a payment date by the end of the week. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-still-working-unpaid
+$49 once. Browser app. No subscription.
