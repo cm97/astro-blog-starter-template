@@ -156,7 +156,7 @@ Copy these into texts, DMs, or posts. Each points at the templates and the $49 s
 
 ## 5 more paste-ready phone snippets
 
-6. Day 3 is the bump, not a rewrite. Day 6 forces yes/later/no. Day 12 closes it. Copy the lines: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 Digital System keeps the dates for you: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+6. Day 3 is the bump, not a rewrite. Day 6 forces yes/later/no. Day 12 closes it. Copy the lines: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 Digital System tracks proposal follow-ups on days 3, 7 and 14: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
 
 7. Open proposal with no next date is a closed file you just have not named yet. Five templates that name it: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Get the app $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
 
