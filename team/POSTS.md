@@ -531,7 +531,7 @@ The Buzzyfly Digital System puts the day-7 proposal follow-up on your Today list
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-was-it-the-price
 $49 once. Browser app. No subscription.
 
-### deposit-before-you-draw | ready | facebook: professional portfolio
+### deposit-before-you-draw | posted 2026-12-17, id 1115192551682116_122153800983356277 | facebook: professional portfolio
 Image: none
 Spent days on a commission and the client vanished? Never be more than one stage ahead of the money:
 
@@ -541,7 +541,7 @@ Spent days on a commission and the client vanished? Never be more than one stage
 
 Say it before you start: "50% now books your slot, 50% before final files. Includes 2 rounds of changes."
 
-Buzzyfly's onboarding plan puts "Confirm the deposit is paid" on day 1 for every new client, so it never gets skipped. $49 once, works in your browser, no subscription.
+Buzzyfly's onboarding plan puts "Confirm the deposit is paid" on day 1 for every new client, right on the Today list. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=deposit-before-you-draw
 
 ### enquiry-to-booking | ready | facebook: professional portfolio
