@@ -2,12 +2,12 @@
 title: 'The 7-Day Sprint to Land Your First Paying Client'
 description: 'No audience required. A day-by-day sprint to get one paying client, then run the same-day start line so week one does not die in your head.'
 pubDate: '2026-09-01'
-updatedDate: 'Dec 08 2026'
+updatedDate: 'Dec 18 2026'
 category: 'sales'
 heroImage: '/blog-placeholder-2.jpg'
 featuredProductTitle: 'Buzzyfly Digital System'
 featuredProductPrice: '$49'
-featuredProductDescription: 'Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed. Includes the same-day start line after the first yes. One-time. Opens in your browser.'
+featuredProductDescription: 'Browser app with the same-day start line after the first yes, 10-step onboarding, Today list for due follow-ups, and the 20-minute Monday reset so week one never dies when you are slammed. One-time. Opens after checkout.'
 featuredProductUrl: 'https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00'
 ---
 
@@ -227,6 +227,36 @@ Do these three in under 90 seconds after the invoice clears. No new email. Just 
 3. Add one line to next Monday’s reset sheet: "First client [Name] — next date: ________".
 
 If any of those three is missing when you close the laptop, the first week is already leaking.
+
+## When the yes arrives after hours or on a weekend
+
+Most first clients die here because the welcome waits until "Monday morning." Do not wait. Run this 8-minute phone sequence the moment the payment notification lands, even at 11pm.
+
+1. Open Notes. Paste the phone welcome. Fill the brackets. Send it from your email app.
+2. Create the client note card with the exact amount and "paid in full [date]" or deposit status.
+3. Set two phone reminders: one for the Day-2 intake nudge (exact text already in the note), one for kickoff time if you already know it.
+4. Add one line to the Monday reset note you already keep: "First client [Name] — next date: ________".
+5. Close the apps. Do not open Slack or the inbox for anything else.
+
+Exact after-hours welcome (under 160 chars ready):
+
+> Hi [Name], payment cleared. Start [date]. Need [file] by [date]. Kickoff [time]. Reply window weekdays before 4. Out of scope: [one line].
+
+If the kickoff time is not set yet:
+
+> Hi [Name], payment cleared. Start [date]. Need [file] by [date]. Reply window weekdays before 4. Out of scope: [one line]. Kickoff time coming Monday.
+
+Log it before you sleep:
+
+```
+After-hours yes: ________
+Welcome sent: ________
+Amount locked: ________
+Day-2 reminder set: yes / no
+Monday note line: yes / no
+```
+
+The client does not care that it is Saturday. They care that the process started the hour they paid.
 
 ## Phone-only first-client sprint (from your phone, 15 minutes)
 
