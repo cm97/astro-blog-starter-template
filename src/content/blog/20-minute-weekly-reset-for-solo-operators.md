@@ -3,7 +3,7 @@ title: "The 20-Minute Weekly Reset for Solo Operators That Survives a Slammed We
 seoTitle: "20-Minute Weekly Reset for Solo Operators"
 description: "A 20-minute weekly reset checklist for coaches and freelancers. Clear the board, pick three priorities, send follow-ups and set tomorrow's first move."
 pubDate: "Oct 16 2026"
-updatedDate: "Dec 14 2026"
+updatedDate: "Dec 18 2026"
 category: "planning"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -197,6 +197,29 @@ If the next date is blank, the client is already going quiet.
 ## Why the three priorities stop the scramble
 
 One delivery, one follow-up, one money-unblocker. That is the filter. Everything else is noise until those three move. When the week gets slammed the three still exist because they were written and blocked. The inbox does not get to invent a fourth priority after 9 a.m.
+
+## Slammed-week phone script (exact 12 minutes)
+
+When three clients ping at once and Monday is already gone. Open Notes. Run this order. Do not open email until step 4.
+
+1. Write the three priorities in Notes (2 min). Delivery that is late. Oldest quiet proposal. Unpaid invoice. Set three phone reminders for the block times.
+2. Send the two cash locks (3 min):
+   - Invoice: Invoice [amount] for [item] still open. Due [date]. Reply if address wrong.
+   - Proposal: Still holding [date] start for [project], or release the slot?
+3. Write tomorrow first move and set the reminder (1 min).
+4. Open email only for the two sends above. Close it. (4 min)
+5. Log in Notes: sent / not sent. Close the app.
+
+Phone log:
+
+```
+Slammed reset: ________
+Three written: yes
+Cash locks sent: ________ / ________
+Tomorrow first: ________
+```
+
+If you only do the two sends and the tomorrow line, the week still has a floor.
 
 ## What still breaks when this only lives in your head
 
