@@ -421,7 +421,7 @@ Kickoff call went well, and everyone left with a slightly different idea of the 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-kickoff
 $49 once, no subscription.
 
-### demo-video-proposal-send | posted 2026-11-22, youtube id qzT5BM5AEvc (https://www.youtube.com/watch?v=qzT5BM5AEvc); instagram tried 2026-12-16, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-proposal-send | posted 2026-11-22, youtube id qzT5BM5AEvc (https://www.youtube.com/watch?v=qzT5BM5AEvc); instagram tried 2026-12-16 and 2026-12-18, "still processing" 4 times, not live (media checked each time); blocked for instagram; ready for facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-proposal-send.mp4
 Title: Sending a proposal? Keep it to one short, clear email
 Writing a proposal email and it's turning into an essay? Keep it short. This is the real Buzzyfly app with sample clients: pick the client and "Send a proposal", and it sets out what they get, the timeline, the price with 50% to start, and what isn't included, with one clear next step. Fill the brackets, copy it and send it from your own inbox.
@@ -854,7 +854,7 @@ Next time, ask at kickoff: "Who signs off on each round?" One approver saves you
 The Buzzyfly Digital System's onboarding plan puts the kickoff on your Today list, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=one-approver
 
-### demo-video-proposal-day7 | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-proposal-day7 | posted 2026-12-18, youtube id SAMqZ-9jjvA (https://www.youtube.com/watch?v=SAMqZ-9jjvA); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-proposal-day7.mp4
 Title: Proposal quiet for a week? Ask which part doesn't fit
 A week after the proposal and still no reply. Make it easy to answer. This is the real Buzzyfly app with sample clients: on day 7, pick the client and "Proposal follow-up, day 7". The email asks whether the scope, the price or the timing doesn't fit, offers to adjust it, and says it's fine if now isn't the right time. Name and project are filled in. Copy it and send it from your own inbox.
