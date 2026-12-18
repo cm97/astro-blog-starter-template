@@ -1,7 +1,7 @@
 ---
-title: "Client Asks for Rush Delivery? Exact Reply That Names the Price and Protects the Date"
+title: "Client Asks for Rush Delivery? Exact Reply That Names the Price and the Date"
 seoTitle: "Exact Reply When Client Asks for Rush Delivery"
-description: "Paste-ready reply when a client wants it faster. Names the rush fee, new date, and original scope so the extra cash lands or the timeline stays."
+description: "Paste-ready reply when a client wants it faster. Names the rush fee, the new date and the original scope in one short email."
 category: sales
 pubDate: 2026-12-17
 featuredProductTitle: Buzzyfly Digital System
@@ -78,6 +78,6 @@ Phone-paste version:
 
 The ask arrives while you are in delivery. You say yes to keep the client. The original date moves. The next invoice is harder to send because the thread is already messy. Thursday collapses and the cash that should have landed never does.
 
-The rush replies, the proposal follow-ups, the invoice reminders and the 20-minute Monday reset live inside the Buzzyfly Digital System so the date still holds when a client texts during delivery. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The proposal follow-ups, the change-order and scope replies, the invoice reminders and the 20-minute Monday reset live inside the Buzzyfly Digital System. It has no rush-fee email built in, so save the reply above as one of your own, and it is ready to copy when a client texts during delivery. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
