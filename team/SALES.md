@@ -66,7 +66,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | waiting-on-client-clause | Facebook: professional portfolio | 2026-12-15 | ? | ? | ? |
 | demo-video-kickoff-invite, cartoon-kickoff-summary | YouTube Shorts | 2026-12-14, 2026-12-15 | ? | ? | ? |
 | quiet-after-pricing, on-hold-invoice | Facebook queue (POSTS.md, added 2026-12-16) | not posted yet | - | - | - |
-| Community replies R1 to R86 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| scope-creep-image, deposit-before-you-draw | Facebook: professional portfolio | 2026-12-16, 2026-12-17 | ? | ? | ? |
+| demo-video-intake, cartoon-still-working-unpaid | YouTube Shorts | 2026-12-16, 2026-12-17 | ? | ? | ? |
+| next-steps-invoice, one-approver | Facebook queue (POSTS.md, added 2026-12-18) | not posted yet | - | - | - |
+| Community replies R1 to R91 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-12-14) | YouTube Shorts, Instagram Reels | 2026-12-07 to 12-14 | YouTube channel: 388 views total, 34 videos, 0 subscribers. D1 funnel_daily youtube rows: every upload day shows the same 2 /demo views, 3 /store views and 1 buy_click for that day's utm_campaign within minutes of upload (12-08..12-14, incl. today), so these look like link checks by a crawler, not people; count as 0 real. Facebook: /store 9 (12-10), /overdue-invoice-email 6 (12-11). Instagram: no new Reel live since 11-25, no insights | see left | 0 real | 0 |
@@ -171,6 +174,11 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L84 | ~2026-12-13 (past week) | [r/videography](https://www.reddit.com/r/videography/comments/1yk6u51/client_wont_pay_with_a_contract_in_place_how/) | "Client won't pay with a contract in place, how would you proceed? ... they told me it was put on [hold]" | hot | R84 | draft, owner posts |
 | L85 | ~2026-12-12 (past week) | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yivhvu/client_ive_worked_with_in_the_past_is_becoming/) | "Client I've worked with in the past is becoming unresponsive to current contract I'm working under and I'm not sure what to do now" | warm | R85 | draft, owner posts |
 | L86 | ~2026-12-14 (past week) | [r/aisolobusinesses](https://www.reddit.com/r/aisolobusinesses/comments/1ykxm0b/clients_wont_pay_upfront_for_a_custom_ai_agent/) | "Clients won't pay upfront for a custom AI agent anymore. How do you structure pricing?" | warm | R86 | draft, owner posts |
+| L87 | 2026-12-17 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yn5khg/a_clients_invoice_is_past_due_and_they_keep/) | "A client's invoice is past due and they keep asking for next steps like nothing is wrong. How do I bring it up without sounding like I'm holding the work hostage?" | hot | R87 | draft, owner posts |
+| L88 | 2026-12-14 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yklec5/how_do_you_handle_two_people_from_the_same_client/) | "how do you handle two people from the same client giving completely opposite feedback?" | warm | R88 | draft, owner posts |
+| L89 | 2026-12-18 | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1ynvjr6/my_client_scammed_me_out_of_my_money/) | "My client screwed me out of the $225 I had earned after a week of work ... the platform that automatically issued a refund" | warm | R89 | draft, owner posts |
+| L90 | 2026-12-14 | [r/freelance](https://www.reddit.com/r/freelance/comments/1ykml8e/why_are_so_many_western_clients_happy_to_waste/) | "Why are so many Western clients happy to waste freelancers' time but unwilling to pay ... Ask for a deposit, and you encounter the same trust barrier." | warm | R90 | draft, owner posts |
+| L91 | 2026-12-16 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1ym1uo5/freelancers_how_do_you_manage_your_clients_and/) | "Freelancers, how do you manage your clients and payments?" | warm | R91 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -842,6 +850,46 @@ Clients who won't pay anything upfront usually won't pay at the end either. A pa
 
 Best two to post first this round: **R83** (the classic quiet-after-pricing follow-up, exactly the app's day 3, 7 and 14 emails) and **R84** (a clear, specific money question).
 
+### Draft replies, round 17 (team A, role 4, 2026-12-18)
+
+Found 2026-12-18. The web index returned mostly threads already answered (L77 to L86), so this
+round used a Reddit search provider (scrapecreators, 6 credits) limited to the past week; dates
+are from each post's created time. Same limits: snippets only, the owner checks each thread and
+the sub's rules. No links on Reddit. Skipped: "how do I get my first client" posts, for-hire ads,
+tool launches and a student survey.
+
+**R87 (L87, invoice past due while the client keeps asking about next steps).**
+You're not holding the work hostage by mentioning it. Put it right into your reply to their next-steps message:
+"Happy to map out next steps. Before we start the next phase, could you check on invoice [#] for [amount]? It was due on [date]. Once that's sorted, I'll get [next step] going on [date]."
+Friendly, specific and tied to the next piece of work. With a client you like, that's usually all it takes, because most late payments are admin, not intent. If a week passes, ask who handles payments on their side and send it there too.
+
+**R88 (L88, two people from the same client giving opposite feedback).**
+Don't pick a side, and don't build both. Ask them to decide:
+"Thanks, both. I'm hearing two directions: [A] and [B]. Could you agree on one between you, or tell me who has the final say? I'll go with that."
+Then, for next time, name one approver in the kickoff: "Who signs off on each round?" Feedback from anyone else goes through that person. Conflicting feedback that arrives after a round has been signed off counts as a new round.
+
+**R89 (L89, Upwork client got $225 refunded after a week of work).**
+Sorry, that's rough. If it was an hourly contract, check whether the hours were logged with the Work Diary, because those have payment protection and manual time usually doesn't. If it was fixed-price, check whether the milestone was funded and whether you'd submitted it. Then open a support ticket with the contract ID, your messages and the delivered files, and ask exactly why the refund was issued.
+For next time: on fixed price, start only on a funded milestone and submit each piece through the milestone. On hourly, use the tracker for everything.
+
+**R90 (L90, clients wasting time, with deposits looking like a scam to new international clients).**
+The trust barrier is real, but it can be lowered without working for free:
+- Take payment through something the client already trusts (Upwork, Stripe invoices or PayPal invoices) rather than a bank transfer to a stranger.
+- Make the first step small and paid: a short paid test or a first milestone at a low fixed price.
+- A one-page agreement with the scope, dates and what happens if they cancel.
+- Show who you are: a real website, a portfolio and a LinkedIn profile with your name.
+If someone won't pay anything at all, not even a small first milestone, they were unlikely to pay at the end.
+
+**R91 (L91, how freelancers manage clients and payments).**
+What works for most solo people is less tooling than you'd think:
+- One list of clients, each with a status (lead, proposal sent, active, invoiced, paid) and a "next action + date".
+- Invoices through Stripe, PayPal or your accounting tool, with a due date and a reminder schedule: on the due date, 1 week late and 2 weeks late.
+- Deposits or milestones for anything over a week of work.
+- 20 minutes every Monday to go through the list: who needs a follow-up, what's unpaid, what's due.
+The weekly check matters more than which tool you use.
+
+Best two to post first this round: **R87** (a specific, friendly late-invoice script, very close to the app's reminders) and **R91** (exactly the weekly reset and follow-up list the app has).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -901,6 +949,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-14:** 0 businesses added. Questions answered above (L77 to L81). No cold notes drafted.
 
 **2026-12-16:** 0 businesses added. Questions answered above (L82 to L86). No cold notes drafted.
+
+**2026-12-18:** 0 businesses added. Questions answered above (L87 to L91). No cold notes drafted.
 
 ## Partners
 
@@ -1312,9 +1362,16 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Past client unresponsive on the current contract." A dated "I'll pause until you're ready" note.
 - "Clients won't pay upfront (AI agents)." Paid first step, then milestones, then a monthly fee.
 
+### Added 2026-12-18 (from L87 to L91)
+- "Invoice past due but the client acts like nothing is wrong." Post idea: next-steps-invoice (POSTS.md). Tie the invoice to the next piece of work.
+- "Two people at the client give opposite feedback." Post idea: one-approver (POSTS.md). Name one approver at kickoff.
+- "Upwork refunded the client after I did the work." Funded milestones and tracked hours only.
+- "Clients think a deposit is a scam." Pay through a platform they trust, plus a small paid first step.
+- "How do you manage clients and payments?" One list with a next action and date, plus a weekly check. The core Buzzyfly pitch, in the buyer's own words.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-16): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-18): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg

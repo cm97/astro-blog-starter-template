@@ -829,3 +829,27 @@ The Buzzyfly Digital System puts the two-week reminder on your Today list, alrea
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-still-working-unpaid
 $49 once. Browser app. No subscription.
+
+### next-steps-invoice | ready | facebook: professional portfolio
+Image: none
+The invoice is overdue. The client keeps emailing about next steps like nothing's wrong.
+
+You're not holding the work hostage by mentioning it. Put it in your reply:
+"Happy to map out next steps. Before we start the next phase, could you check on invoice [#]? It was due on [date]. Once that's sorted, I'll get [next step] going."
+
+Friendly and specific, tied to the next piece of work.
+
+Want the polite reminder written for you? Our free writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=next-steps-invoice
+
+### one-approver | ready | facebook: professional portfolio
+Image: none
+Two people at the client. Two opposite sets of feedback. Who do you listen to?
+
+Neither, until they agree:
+"Thanks, both. I'm hearing two directions. Could you agree on one, or tell me who has the final say? I'll go with that."
+
+Next time, ask at kickoff: "Who signs off on each round?" One approver saves you a whole round of rework.
+
+The Buzzyfly Digital System's onboarding plan puts the kickoff on your Today list, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=one-approver
