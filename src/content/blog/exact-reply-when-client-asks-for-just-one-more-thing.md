@@ -56,6 +56,33 @@ Send it the same day. Waiting turns a 90-second boundary into a two-day negotiat
 - Client says "I thought it was included": paste the original scope line first, then the three-line reply.
 - Client says "can you just this once": use the push-back line and log the date so the next ask is not the first.
 
+## Extra concrete steps for when the ask lands on a slammed afternoon
+
+Run these the same hour. No new tools.
+
+1. Set a 15-minute phone timer the second the message arrives. When it rings, the reply must already be sent or the next-touch date written. Un-timed boundaries die.
+2. Open the onboarding note or the original proposal PDF before you type any price. If the original line is not in that note, copy it now. Blank original = free work by evening.
+3. Pre-price three common add-ons (30 min / $X, 60 min / $Y, 90 min / $Z) and keep the numbers in the same note as the weekly reset. Looking up a rate under pressure is how you discount.
+4. If the message arrives after 4 p.m., send only the pause line: "Got it. Checking the locked scope and will send two options by 10 a.m. tomorrow." Price it in the morning. Evening yeses become free work.
+5. Cap open scope asks at three. A fourth means you are rewriting the engagement. Close or re-scope the whole job the same day.
+6. After any written yes, write the invoice line the same hour. The file does not open until the line is on the invoice.
+7. At Friday close, mark every parked ask with a date or mark it declined. Unmarked parks become free work next month.
+8. On the next weekly reset, add one row: "Open scope asks waiting on written yes: [count]." Zero is the goal.
+9. Phone-only version: dictate the three-line reply into Notes, fill the two brackets, paste into the thread, send, then set a reminder for the next-touch date. The calendar hold still has to exist.
+10. Screenshot or copy the filled fill-in card into the same note the Monday reset opens. Sent mail is not a system.
+11. If they reply with a counter-price, do not negotiate in the same thread. One line: "Original price stands. Add it or park it." Then wait.
+12. Never start the extra work because they said "yes, send the invoice later." Invoice first, then open the file.
+
+Phone fill-in you keep at the top of Notes:
+
+```
+[Name] scope ask [time]
+Original: ________
+Ask: ________
+Price/date sent: ________
+Next touch: ________
+```
+
 ## What still breaks when this only lives in your head
 
 You forget the original line. You invent a new price under pressure. You never write the next date, so the same client asks again next week and you say yes because you cannot remember you already said no.
