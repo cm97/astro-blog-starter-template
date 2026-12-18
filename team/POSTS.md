@@ -544,7 +544,7 @@ Say it before you start: "50% now books your slot, 50% before final files. Inclu
 Buzzyfly's onboarding plan puts "Confirm the deposit is paid" on day 1 for every new client, right on the Today list. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=deposit-before-you-draw
 
-### enquiry-to-booking | ready | facebook: professional portfolio
+### enquiry-to-booking | posted 2026-12-18, id 1115192551682116_122154042573356277 | facebook: professional portfolio
 Image: none
 Lots of enquiries, hardly any bookings? Three fixes:
 
