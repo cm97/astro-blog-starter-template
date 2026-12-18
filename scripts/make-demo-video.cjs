@@ -239,6 +239,18 @@ const caption = async (page, text) => page.evaluate((t) => {
 		await scrollToButton('Copy email');
 		await caption(page, 'Edit the questions once below. Copy it. Send it from your inbox.'); await shot(3.5);
 		await endCard();
+	} else if (scene === 'proposal-day7') {
+		await page.setContent(card('Proposal quiet for a week?', 'Ask which part does not fit. Real app, sample clients.'));
+		await page.evaluate(() => document.fonts.ready); await shot(3);
+		await page.goto(URL + '#emails'); await page.waitForTimeout(600); await hide();
+		await page.selectOption('select[data-action="email-client"]', 'demo-1'); await page.waitForTimeout(200);
+		await page.selectOption('select[data-action="email-template"]', 'proposal-2'); await page.waitForTimeout(300);
+		await caption(page, 'Day 7: pick the client and "Proposal follow-up, day 7".'); await shot(4);
+		await page.evaluate(() => window.scrollTo(0, 120));
+		await caption(page, 'Scope, price or timing: which part does not fit?'); await shot(4.5);
+		await scrollToButton('Copy email');
+		await caption(page, 'Name and project filled in. Copy it. Send it from your inbox.'); await shot(3.5);
+		await endCard();
 	} else if (scene === 'onboarding') {
 		await page.setContent(card('New client just paid?', 'Welcome email, intake questions, kickoff. Real app, sample clients.'));
 		await page.evaluate(() => document.fonts.ready); await shot(3);

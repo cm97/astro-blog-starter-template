@@ -853,3 +853,11 @@ Next time, ask at kickoff: "Who signs off on each round?" One approver saves you
 
 The Buzzyfly Digital System's onboarding plan puts the kickoff on your Today list, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=one-approver
+
+### demo-video-proposal-day7 | ready | youtube, instagram: SAMS Service, facebook: professional portfolio
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-proposal-day7.mp4
+Title: Proposal quiet for a week? Ask which part doesn't fit
+A week after the proposal and still no reply. Make it easy to answer. This is the real Buzzyfly app with sample clients: on day 7, pick the client and "Proposal follow-up, day 7". The email asks whether the scope, the price or the timing doesn't fit, offers to adjust it, and says it's fine if now isn't the right time. Name and project are filled in. Copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-day7
+$49 once, no subscription.
