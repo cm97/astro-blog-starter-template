@@ -7,7 +7,7 @@ category: 'sales'
 heroImage: '/blog-placeholder-2.jpg'
 featuredProductTitle: 'Buzzyfly Digital System'
 featuredProductPrice: '$49'
-featuredProductDescription: 'Browser app with the same-day start line after the first yes, 10-step onboarding, Today list for due follow-ups, and the 20-minute Monday reset so week one never dies when you are slammed. One-time. Opens after checkout.'
+featuredProductDescription: 'Browser app with the 10-step onboarding plan, a Today list for due follow-ups, and the 20-minute Monday reset, with each email ready to copy. One-time. Opens after checkout.'
 featuredProductUrl: 'https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00'
 ---
 

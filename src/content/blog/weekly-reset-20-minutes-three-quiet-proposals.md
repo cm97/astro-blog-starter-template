@@ -1,7 +1,7 @@
 ---
 title: "The Exact 20-Minute Weekly Reset When 3 Proposals Are Quiet"
 seoTitle: "20-Minute Weekly Reset for Quiet Proposals"
-description: "A 20-minute Monday reset for solo operators with open quiet proposals. Exact order, templates, and the one note that stops them dying in your head."
+description: "A 20-minute Monday reset for solo operators with open quiet proposals. Exact order, templates, and one note to keep them out of your head."
 category: planning
 pubDate: 2026-12-17
 featuredProductTitle: "Buzzyfly Digital System"
@@ -66,6 +66,6 @@ Open the same note. Mark any replies. For silence, move to the next template or 
 
 You will run this on a calm Monday. You will skip it on the Monday after a late delivery. The three names stay in your head until Thursday and the follow-ups never leave.
 
-The same 20-minute Monday reset, the proposal follow-up emails, and the onboarding checklist live inside the Buzzyfly Digital System so the quiet proposals still get the exact next email when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't access the app or it isn't as described.
+The same 20-minute Monday reset, the proposal follow-up emails, and the onboarding checklist live inside the Buzzyfly Digital System, so the next email for each quiet proposal is ready to copy when delivery is on fire. You send it yourself. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
