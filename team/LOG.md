@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-18 social-poster: posted enquiry-to-booking to Facebook "professional portfolio" (1115192551682116_122154042573356277) | - | -
 2026-12-18 sales-a: 5 new real leads L87 to L91 with replies R87 to R91 (past-due invoice while the client asks about next steps, opposite feedback from two client contacts, an Upwork refund after the work, deposits seen as a scam, managing clients and payments), FAQ, scoreboard rows for 4 posts since 12-16, 2 posts queued (next-steps-invoice, one-approver), ad set still parked (#509) | the web index now repeats last week's threads; a Reddit search provider (scrapecreators, 6 credits) found fresh ones with exact dates | owner: post R87 and R91 (0 of 91 replies posted so far); confirm the 11-25 Stripe orders
 SECURITY: 2026-12-18 three more blog commits went straight to main without a PR (b78b799, 125d684, 4e2aaae). Checked: build green, no banned items in src/, only the 4 allowed Stripe links. Route posts through a PR.
 2026-12-18 Test team: 20 of 20 checks pass (scripts/test-team.cjs, local D1, Playwright 375/1280; /for/coaches added). Fixed 3 direct-push posts: "rush replies" the app doesn't have, a short refund line in a post body (rule 4), a "same-day start line" app feature that doesn't exist, and five outcome promises. Stripe connector still not signed in.
