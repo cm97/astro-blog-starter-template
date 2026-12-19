@@ -70,6 +70,15 @@ The Design Lead adds page and component specs here.
   `--gray` on white (AA for large text only).
 
 Reviews:
+- 2026-12-19 (Mobile & Access): strengthened the global keyboard focus ring.
+  The global `:focus-visible` outline is the accent blue; on the accent-blue
+  CTA pills (e.g. the top-chrome "Get the System · $price") the ring was the
+  same blue as the button, so the focus indicator barely separated from it
+  (WCAG 2.4.11 Focus Appearance). Added `box-shadow: 0 0 0 2px #fff` to the
+  global focus rule — a white separator ring that shows the indicator clearly
+  on blue backgrounds and is invisible on light ones (other elements unchanged;
+  the hero `.btn-primary` keeps its own black-outline focus style). Global
+  change in `src/styles/global.css`, flagging for the Design Lead.
 - 2026-12-12 (Mobile & Access): fixed a 320px reflow on `/`. The StartChrome
   top bar (logo + theme toggle + the nowrap "Get the System · $price" pill) was
   4px wider than a 320px viewport, forcing a horizontal page scroll on small

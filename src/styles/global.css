@@ -193,6 +193,11 @@ textarea:focus-visible,
 summary:focus-visible {
 	outline: 3px solid var(--accent);
 	outline-offset: 2px;
+	/* White separator ring so the focus indicator stays visible even when the
+	   focused element's own background is the accent blue (the CTA pills),
+	   where an accent-only outline blended into the button. Invisible on light
+	   backgrounds, so other elements look unchanged. (WCAG 2.4.11.) */
+	box-shadow: 0 0 0 2px #fff;
 }
 @media (prefers-reduced-motion: reduce) {
 	*,

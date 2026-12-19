@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-19 design-mobile: (3) keyboard focus ring on blue CTAs — the global `:focus-visible` outline is accent blue, so on the accent-blue CTA pills (e.g. the top-chrome "Get the System · $price") the ring matched the button and barely separated from it (WCAG 2.4.11); added `box-shadow: 0 0 0 2px #fff` to the global focus rule in global.css for a white separator ring, visible on blue, invisible on light backgrounds, noted in DESIGN.md (PR #TBD) | at 375px and 320px everything else is clean (no overflow, one h1/no skips, alt + control names fine, no real contrast fails after prior weeks' fixes); the hero `.btn-primary` already had its own black-outline focus, so it's untouched | -
 2026-12-19 Test team: 20/20 pass; fixed 2 outcome promises in a direct-pushed invoice post | 3 posts pushed straight to main since 12-18 | Stripe connector not signed in, so check 16 reads src/
 2026-12-19 SECURITY: b78b799, 4e2aaae and 125d684 went to main without a PR. Copy-checked; one overclaim fixed here.
 2026-12-18 video-poster: YouTube demo-video-proposal-day7 SAMqZ-9jjvA (new video, PR #515); Instagram demo-video-proposal-send "still processing" twice more, now blocked for instagram after 4 tries (latest media still 17917190661555270 from 11-25); Facebook skipped (social-poster posted today) | 23 days with no Reel accepted; 9 demo videos now blocked for instagram | owner: reconnect Instagram for Business (SAMS Service) in Zapier
