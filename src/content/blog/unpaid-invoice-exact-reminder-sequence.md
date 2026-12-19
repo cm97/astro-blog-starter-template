@@ -1,7 +1,7 @@
 ---
 title: "Client Late on Invoice? Exact Day-by-Day Reminder Sequence"
 seoTitle: "Unpaid Invoice Reminder Sequence for Freelancers"
-description: "Paste-ready day-1, day-7, day-14 invoice reminders that get paid without sounding desperate. For solo operators."
+description: "Paste-ready day-1, day-7, day-14 invoice reminders that ask for payment without sounding desperate. For solo operators."
 pubDate: 2026-12-18
 category: follow-up
 heroImage: "/blog-placeholder-1.jpg"
@@ -13,7 +13,7 @@ featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 
 Invoice went out Monday. It’s now Friday. No reply. You tell yourself they’ll pay next week. Next week they still haven’t. The cash is stuck and the next proposal is waiting.
 
-This is the day-by-day sequence that moves the money without a new CRM or a longer email. Same three lines. Same calendar holds. Stops at day 14.
+This is the day-by-day sequence for chasing payment without a new CRM or a longer email. Same three lines. Same calendar holds. Stops at day 14.
 
 ## The 60-second log you open first
 
