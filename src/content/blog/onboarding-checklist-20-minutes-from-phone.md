@@ -3,6 +3,7 @@ title: "Onboarding Checklist You Finish in 20 Minutes From Your Phone"
 seoTitle: "20-Minute Phone Onboarding Checklist"
 description: "Exact 20-minute phone-only onboarding for solo operators when a client pays and you are not at a desk. Welcome, intake, kickoff, log."
 pubDate: 2026-12-10
+updatedDate: 2026-12-22
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -82,6 +83,53 @@ Day-3 intake nudge if nothing arrived:
 Day-7 status if quiet:
 
 > Quick check. First deliverable still set for [date]. Need anything from you before then, or are we good?
+
+## Extra concrete steps that stop the silence
+
+- Write the exact dollar amount and “paid in full / deposit only” in the private note the same minute the payment notification arrives. Missing numbers become missing cash later.
+- Cap the welcome email at five sentences. Longer versions get rewritten under pressure and never ship from the phone.
+- If they reply with access details instead of the form, copy the key points into the note and still ask for the form. Do not skip the record.
+- Add the first check-in as a calendar hold titled “[Client] day-7 check” so the weekly reset finds it without searching.
+- If three new clients land the same week, run only Day 0 and Day 2 for each. Park the rest until the weekly reset.
+- Pre-schedule the day-3 intake nudge the same minute the welcome goes out. If it is not on the calendar, it dies when the next message arrives.
+
+## Phone-only cash locks (add these three before you close the app)
+
+1. Scope sentence in the welcome: “This start covers [exact deliverable]. Anything outside that is a separate quote.”
+2. Amount on the client note: “$[number] paid in full on [date]” or “deposit $[amount], balance due [date]”.
+3. Pre-written day-2 or day-3 nudge already on the calendar with the exact text filled.
+
+If any of those three is missing when you close the phone, the first week is already leaking.
+
+## When the yes arrives after hours or on a weekend
+
+Most first clients die here because the welcome waits until “Monday morning.” Do not wait. Run this 8-minute phone sequence the moment the payment notification lands, even at 11pm.
+
+1. Open Notes. Paste the phone welcome. Fill the brackets. Send it from your email app.
+2. Create the client note card with the exact amount and “paid in full [date]” or deposit status.
+3. Set two phone reminders: one for the Day-3 intake nudge (exact text already in the note), one for kickoff time if you already know it.
+4. Add one line to the Monday reset note you already keep: “New client [Name] — next date: ________”.
+5. Close the apps. Do not open Slack or the inbox for anything else.
+
+Exact after-hours welcome (under 160 chars ready):
+
+> Hi [Name], payment cleared. Start [date]. Need [file] by [date]. Kickoff [time]. Reply window weekdays before 4. Out of scope: [one line].
+
+If the kickoff time is not set yet:
+
+> Hi [Name], payment cleared. Start [date]. Need [file] by [date]. Reply window weekdays before 4. Out of scope: [one line]. Kickoff time coming Monday.
+
+Log it before you sleep:
+
+```
+After-hours yes: ________
+Welcome sent: ________
+Amount locked: ________
+Day-3 reminder set: yes / no
+Monday note line: yes / no
+```
+
+The client does not care that it is Saturday. They care that the process started the hour they paid.
 
 ## What still breaks when this only lives in your head
 
