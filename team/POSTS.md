@@ -567,7 +567,7 @@ The Buzzyfly Digital System's onboarding plan has a day-10 step to deliver the f
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-scattered-feedback
 $49 once. Browser app. No subscription.
 
-### paid-before-the-holidays | ready | facebook: professional portfolio
+### paid-before-the-holidays | posted 2026-12-22, id 1115192551682116_122154793191356277 | facebook: professional portfolio
 Image: none
 Every December the same thing happens: work's done, invoices sent, and clients go quiet until "after New Year". Get ahead of it this week:
 
