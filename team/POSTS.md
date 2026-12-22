@@ -436,7 +436,7 @@ Monday already feels behind by 10am? A short reset first thing makes the week ea
 We made a free, working version of a 20-minute Monday reset: four timed passes that clear the decks, close last week, pick one priority and block the week. No sign-up.
 https://buzzyfly.com/tools/weekly-reset.html?utm_source=facebook&utm_medium=social&utm_campaign=weekly-reset-free-tool
 
-### cartoon-30-day-checkin | posted 2026-11-27, youtube id ffPxoWJ7JaY (https://www.youtube.com/watch?v=ffPxoWJ7JaY) after 429s on 11-24 and 11-25; ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-30-day-checkin | posted 2026-11-27, youtube id ffPxoWJ7JaY (https://www.youtube.com/watch?v=ffPxoWJ7JaY) after 429s on 11-24 and 11-25; posted 2026-12-22, instagram id 18352942348285065 (https://www.instagram.com/reel/DhROenFNciy/), on the retry after "still processing"; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-30-day-checkin.mp4
 Title: Project done? Don't forget the 30-day check-in
 Project delivered. On to the next one. A month later you never asked how it went, and now it feels too late.
@@ -862,7 +862,7 @@ A week after the proposal and still no reply. Make it easy to answer. This is th
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-day7
 $49 once, no subscription.
 
-### cartoon-after-the-yes | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-after-the-yes | youtube tried 2026-12-22, 429 Too Many Requests twice, not uploaded (uploads list checked after); ready | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-after-the-yes.mp4
 Title: New client said yes? Send this before you go quiet
 The client says yes. You go quiet to plan the work. By day 4 they're wondering if you're still on.
