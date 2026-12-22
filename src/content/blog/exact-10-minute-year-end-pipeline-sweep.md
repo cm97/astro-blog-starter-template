@@ -46,7 +46,7 @@ First move: ________
 
 ## Exact emails (copy these)
 
-Proposal, no reply after day 5:
+Proposal, no reply after day 7:
 
 > Subject: Still holding [date] start for [project]?
 > Checking in on the [project] proposal I sent [date]. Still want me to hold the [start date], or should I release it?
@@ -99,5 +99,3 @@ A static note still lives in a folder you forget to open. The $49 Digital System
 One-time. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
-
-Or the Complete Business Bundle for $97 if you want every template and the full system in one payment: https://buy.stripe.com/bJeeVf3WU1sOgri5BsaVa08

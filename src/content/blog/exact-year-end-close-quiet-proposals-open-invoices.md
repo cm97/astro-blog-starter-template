@@ -1,7 +1,7 @@
 ---
 title: "Exact Year-End Close for Quiet Proposals and Open Invoices"
 seoTitle: "Year-End Close Quiet Proposals Open Invoices Exact Emails"
-description: "Paste-ready emails that close or restart quiet proposals and unpaid invoices before the year ends, without restarting the pitch."
+description: "Paste-ready emails for quiet proposals and unpaid invoices before the year ends, without restarting the pitch."
 pubDate: 2026-12-19
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
