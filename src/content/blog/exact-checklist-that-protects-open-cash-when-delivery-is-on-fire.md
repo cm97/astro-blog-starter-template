@@ -81,7 +81,7 @@ Send at most two. Mark the send time in the note. Set the next check for three b
 
 The list disappears the moment a new client message lands or delivery is on fire. The exact email gets rewritten from memory and lands softer than it should. The next date never gets written, so the same quiet proposal is still quiet next week.
 
-A static note still lives in a folder you forget to open. The $49 Digital System puts the quiet proposals, late invoices, and open scope asks on your Today screen with the email already filled in (client name and project already there), next to the 10-step onboarding plan and the 20-minute Monday reset, so the list is waiting when you open the app. You still send each email yourself from your own inbox.
+A static note still lives in a folder you forget to open. The $49 Digital System puts the quiet proposals and late invoices on your Today screen with the email already filled in (client name and project already there), keeps ready replies for out-of-scope requests and change orders, and holds the 10-step onboarding plan and the 20-minute Monday reset, so the list is waiting when you open the app. You still send each email yourself from your own inbox.
 
 One-time. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
