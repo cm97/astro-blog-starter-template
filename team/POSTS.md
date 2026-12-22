@@ -861,3 +861,13 @@ A week after the proposal and still no reply. Make it easy to answer. This is th
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-day7
 $49 once, no subscription.
+
+### cartoon-after-the-yes | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-after-the-yes.mp4
+Title: New client said yes? Send this before you go quiet
+The client says yes. You go quiet to plan the work. By day 4 they're wondering if you're still on.
+
+The Buzzyfly Digital System puts "Send the welcome email" on your Today list on day 0, already written: what happens next, intake questions today, a kickoff call this week, a written summary with dates after the call. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-after-the-yes
+$49 once. Browser app. No subscription.
