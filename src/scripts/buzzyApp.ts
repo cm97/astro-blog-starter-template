@@ -191,9 +191,11 @@ function demoState(): State {
 		id, name, email: `${name.split(" ")[0].toLowerCase()}@example.com`, project, amount, stage,
 		stageDate: addDays(todayIso(), -days), notes: "Sample client for the demo.", sent: {}, onboarding: {},
 	});
+	// Proposal sent 3 days ago and invoice sent 7 days ago, so both follow-ups
+	// fall due today: the demo's Today list never shows a stale "due" date.
 	s.clients = [
-		client("demo-1", "Jane Rivera", "Website refresh", "$2,400", "proposal", 5),
-		client("demo-2", "Acme Studio", "Logo and brand kit", "$800", "invoiced", 8),
+		client("demo-1", "Jane Rivera", "Website refresh", "$2,400", "proposal", 3),
+		client("demo-2", "Acme Studio", "Logo and brand kit", "$800", "invoiced", 7),
 		client("demo-3", "Priya Shah", "Monthly coaching", "$450", "active", 0),
 	];
 	return s;
