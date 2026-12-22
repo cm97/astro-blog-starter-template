@@ -3,6 +3,8 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-22 Test team: 19/20 pass, rules check failed and fixed: removed the $97 bundle and `bJeeVf` link from a post, which had blocked deploys since f02ff04; fixed 2 overclaims | the 12-20 and 12-21 runs didn't happen (triggers queued) | Stripe connector not signed in
+2026-12-22 SECURITY: f96eb50, fb928c1, f02ff04 and 9df9781 went to main without a PR. f02ff04 broke rule 5 and failed the deploy.
 2026-12-19 Test team: 20/20 pass; fixed 2 outcome promises in a direct-pushed invoice post | 3 posts pushed straight to main since 12-18 | Stripe connector not signed in, so check 16 reads src/
 2026-12-19 SECURITY: b78b799, 4e2aaae and 125d684 went to main without a PR. Copy-checked; one overclaim fixed here.
 2026-12-18 video-poster: YouTube demo-video-proposal-day7 SAMqZ-9jjvA (new video, PR #515); Instagram demo-video-proposal-send "still processing" twice more, now blocked for instagram after 4 tries (latest media still 17917190661555270 from 11-25); Facebook skipped (social-poster posted today) | 23 days with no Reel accepted; 9 demo videos now blocked for instagram | owner: reconnect Instagram for Business (SAMS Service) in Zapier
