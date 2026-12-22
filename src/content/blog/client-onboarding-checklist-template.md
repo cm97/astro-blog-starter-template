@@ -2,7 +2,7 @@
 title: "Client Onboarding Checklist Template (Copy and Use Today)"
 description: "A client onboarding checklist template for coaches and consultants. Every step from signed contract to kickoff call, ready to run without memory."
 pubDate: "Sep 13 2026"
-updatedDate: "Dec 16 2026"
+updatedDate: "Dec 22 2026"
 heroImage: "/blog-placeholder-2.jpg"
 category: "onboarding"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -237,6 +237,32 @@ Mark each one sent in the client note the same hour. The Digital System app puts
 3. Pre-written day-2 nudge on calendar:
 
 > Hi [Name] — still need the intake so kickoff is useful. Link again: [link]. Deadline stays [date]. Reply if something is blocking it.
+
+## Extra cash-protect steps for the first 30 days (add these to every new client)
+
+These keep money and scope locked even when delivery is on fire. Run them the same day the trigger happens. No new tools.
+
+1. Write the deposit amount and paid date into the client note within 10 minutes of the Stripe notification. Missing number = missing cash later.
+2. Set the Day 2 intake reminder as a calendar event the same hour. Title it "Intake nudge — [Name]". Unscheduled = skipped.
+3. After kickoff summary, copy the next check-in date into the Monday reset sheet before you close the laptop. Blank date = silence by Friday.
+4. Pre-write the Day 7 retention line in Notes the day payment clears. Paste and send on Day 7 even if the week is slammed.
+5. If a scope ask arrives before Day 7, reply with the park line only: "Got it. Checking locked scope. Two options by tomorrow 10am." Do not price inside the first week.
+6. At the Friday close of week one, list any Day 0–7 items still open. Those become the #1 priority on the next Monday reset.
+7. Screenshot the filled Day 0 block and paste it into the same note as the weekly reset. Monday never starts from a blank page.
+8. Cap new-client sequences at two full Day 0–7 runs per week. A third client gets Day 0 only until the next reset.
+9. Log the original scope sentence in the client note before the welcome email leaves. That sentence is what every later boundary reply points at.
+10. On Day 14, send one check-in line and add the client to the retention list in the same note. No new process. Just the date written.
+
+Phone version of the cash-protect list (dictate into Notes):
+
+```
+Deposit logged: ________
+Day 2 calendar: set
+Next check-in date on reset sheet: ________
+Day 7 line pre-written: yes
+Scope park sent if asked: yes / n/a
+Friday open items listed: ________
+```
 
 ## Why the first week still dies even with this list
 
