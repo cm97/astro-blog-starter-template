@@ -3,11 +3,11 @@ title: "The 12-Minute Weekly Reset When You Have Three Clients and No Time"
 seoTitle: "12-Minute Weekly Reset for Three Clients and No Time"
 description: "Exact 12-minute Monday reset for solo operators with multiple clients — three cash moves, two follow-ups, one open date list so the week cannot erase them."
 pubDate: 2026-10-28
-updatedDate: 2026-11-11
+updatedDate: 2026-12-23
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
-featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
+featuredProductDescription: "Browser app with the weekly reset, onboarding plan and follow-up emails so three clients still have dates and next moves on a slammed Monday. One-time."
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 ---
 
@@ -154,6 +154,31 @@ Wednesday catch-up: ________
 - If a client texts during the reset, answer in one line and re-paste the next date. Do not open a new thread.
 - Screenshot the filled blocks and drop them into the same note the onboarding checklist lives in. Future Monday finds them without searching.
 - If all three clients are quiet, the first cash move becomes the oldest unpaid invoice or the oldest open proposal.
+
+## Three-client failure modes that still kill the reset (added Dec 2026)
+
+1. **Three cash moves written, zero calendar blocks.** The list exists. The week still erases it. Fix: put the three blocks on the calendar before you close the 12 minutes.
+
+2. **Client 2 has no next date.** You skipped the line because it felt obvious. Fix: blank date = that client is the follow-up today. Do not leave the field empty.
+
+3. **You sent two follow-ups then opened a third draft.** The third draft eats the remaining morning. Fix: two only. Log them. Stop.
+
+4. **Friday close skipped because delivery ran long.** Monday starts from blank again. Fix: the 4-minute Friday close is non-negotiable. It feeds the next three.
+
+5. **Holiday week, one client wants a January start.** You keep the slot open in your head. Fix: name the hold date and the release date on the cash-move line the same Monday.
+
+Copy these five into the bottom of the Monday note so they stay visible.
+
+## Phone-only cash lock when you are already in the car or the kitchen
+
+Dictate into Notes, then paste:
+
+1. Three cash moves (one line each).
+2. Two follow-ups sent (name + time).
+3. Tomorrow first move (one line).
+4. Wednesday reminder set.
+
+Total under 8 minutes from a phone. The Digital System puts the due follow-ups on Today so you do not hunt the note later.
 
 ## What still breaks when this only lives in your head
 
