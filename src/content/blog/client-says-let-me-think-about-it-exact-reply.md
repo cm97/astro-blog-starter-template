@@ -3,10 +3,11 @@ title: "Client Said ‘Let Me Think About It’? Send This Exact Reply"
 description: "Paste-ready reply when a prospect goes quiet after the call or proposal so the deal does not die in your inbox."
 category: sales
 pubDate: 2026-10-28
-updatedDate: 2026-10-29
+updatedDate: 2026-12-23
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
-featuredProductDescription: Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed. Includes the exact reply for ‘let me think about it.’
+featuredProductUrl: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+featuredProductDescription: Browser app that shows who to follow up with today, fills the email, and runs the 20-minute Monday reset so ‘let me think about it’ does not die in the inbox. One-time.
 ---
 
 They liked the call. They said the proposal looked good. Then: “Let me think about it.”
@@ -58,6 +59,11 @@ One paragraph. Binary. Dated. No “let me know if you have questions.”
 8. On the reply-due morning, open the log first. If status is still waiting, send the closing email before 11am. Do not wait for a “better” feeling.
 9. After any yes, invoice the same hour and add one line to next Monday’s onboarding sheet: “[Name] — day-2 intake or kickoff due.” The follow-up ends when money lands; onboarding starts.
 10. At the next weekly reset, add a row: “Open ‘think about it’ past reply-due.” If none, write none.
+11. Pre-write both the binary reply and the closing email in the same note the day you send the proposal. The 2-hour window is paste, not draft.
+12. If the message arrives after 4 p.m., still send the binary reply the same evening. Waiting until morning cools the date.
+13. Phone-only: dictate the filled reply into Notes, paste into the thread, send, then set the reminder. Do not open the full inbox after.
+14. Never add a discount line inside the binary reply. Price stays the number already named.
+15. If they reply with a new concern, restate the binary close in the same message. Do not open a new negotiation.
 
 Fill this after every send:
 
