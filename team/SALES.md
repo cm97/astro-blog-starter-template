@@ -69,7 +69,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | scope-creep-image, deposit-before-you-draw | Facebook: professional portfolio | 2026-12-16, 2026-12-17 | ? | ? | ? |
 | demo-video-intake, cartoon-still-working-unpaid | YouTube Shorts | 2026-12-16, 2026-12-17 | ? | ? | ? |
 | next-steps-invoice, one-approver | Facebook queue (POSTS.md, added 2026-12-18) | not posted yet | - | - | - |
-| Community replies R1 to R91 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| enquiry-to-booking, paid-before-the-holidays | Facebook: professional portfolio | 2026-12-18, 2026-12-22 | ? | ? | ? |
+| demo-video-proposal-day7 (YouTube), cartoon-30-day-checkin (Instagram Reel, first one live since 11-25) | YouTube Shorts / Instagram | 2026-12-18, 2026-12-22 | ? | ? | ? |
+| pause-for-late-payer, retainer-invoice-first | Facebook queue (POSTS.md, added 2026-12-23) | not posted yet | - | - | - |
+| Community replies R1 to R97 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-12-14) | YouTube Shorts, Instagram Reels | 2026-12-07 to 12-14 | YouTube channel: 388 views total, 34 videos, 0 subscribers. D1 funnel_daily youtube rows: every upload day shows the same 2 /demo views, 3 /store views and 1 buy_click for that day's utm_campaign within minutes of upload (12-08..12-14, incl. today), so these look like link checks by a crawler, not people; count as 0 real. Facebook: /store 9 (12-10), /overdue-invoice-email 6 (12-11). Instagram: no new Reel live since 11-25, no insights | see left | 0 real | 0 |
@@ -179,6 +182,12 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L89 | 2026-12-18 | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1ynvjr6/my_client_scammed_me_out_of_my_money/) | "My client screwed me out of the $225 I had earned after a week of work ... the platform that automatically issued a refund" | warm | R89 | draft, owner posts |
 | L90 | 2026-12-14 | [r/freelance](https://www.reddit.com/r/freelance/comments/1ykml8e/why_are_so_many_western_clients_happy_to_waste/) | "Why are so many Western clients happy to waste freelancers' time but unwilling to pay ... Ask for a deposit, and you encounter the same trust barrier." | warm | R90 | draft, owner posts |
 | L91 | 2026-12-16 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1ym1uo5/freelancers_how_do_you_manage_your_clients_and/) | "Freelancers, how do you manage your clients and payments?" | warm | R91 | draft, owner posts |
+| L92 | 2026-12-19 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yohzdr/at_what_point_do_you_pause_work_for_a_client_who/) | "At what point do you pause work for a client who always pays late? ... 'net 30' somehow turns into 45-60 days every single time" | hot | R92 | draft, owner posts |
+| L93 | 2026-12-21 | [r/freelance](https://www.reddit.com/r/freelance/comments/1yqj0la/those_with_retainers_what_is_your_invoicing/) | "Those with retainers, what is your invoicing schedule? ... Is it the first or last of the month?" | warm | R93 | draft, owner posts |
+| L94 | 2026-12-22 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yr06wg/is_it_just_me_or_has_getting_paid_for_completed/) | "Is it just me, or has getting paid for completed freelance work become unnecessarily difficult for some clients?" | hot | R94 | draft, owner posts |
+| L95 | 2026-12-21 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1ypy3or/what_lightweight_setup_actually_sticks_for/) | "what lightweight setup actually sticks for manging 1-5 design clients? ... share milestones, files, and updates without everything getting scattered around email threads" | hot | R95 | draft, owner posts |
+| L96 | 2026-12-19 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1youz9b/charging_a_premium_for_clients_for_extended/) | "Charging a premium for clients for extended payment terms ... one of our larger corporate clients operates on Net 90" | warm | R96 | draft, owner posts |
+| L97 | 2026-12-18 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yo514s/newbie_question/) | "Do you give clients a one-page sample design before they sign the contract? ... this client wants a demo to check it matches her style" | warm | R97 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -890,6 +899,56 @@ The weekly check matters more than which tool you use.
 
 Best two to post first this round: **R87** (a specific, friendly late-invoice script, very close to the app's reminders) and **R91** (exactly the weekly reset and follow-up list the app has).
 
+### Draft replies, round 18 (team A, role 4, 2026-12-23; covers the missed 12-21 run)
+
+Found 2026-12-23 with the Reddit search provider (scrapecreators, 4 credits), past week only,
+dates from each post's created time. The 12-21 trigger reached this session two days late, so
+this round covers both. Same limits: snippets only, the owner checks each thread and the sub's
+rules. No links on Reddit. Skipped: vendor posts asking "would you use my tool", first-client
+posts, rate-rise questions from an invoicing vendor, and Upwork platform complaints.
+
+**R92 (L92, when to pause work for a client who always pays late).**
+You don't have to choose between a late fee and saying nothing. Set the rule once, kindly, then apply it every time:
+"Quick note for the new year: from January, invoices are due in 30 days, and new work starts once the previous invoice is paid. Happy to set up automatic payment if that's easier on your side."
+Then do it. When the next invoice hits day 31, send a short note: "Invoice [#] is now due. I'll start [next piece] as soon as it clears." Most good-but-slow clients fix it within one cycle. Their payment process just needed a reason to move you up the list.
+
+**R93 (L93, invoicing schedule for a monthly retainer).**
+Bill in advance: invoice on the 1st for that month's work, due within 7 to 14 days. That way you're never more than a few days of work exposed. Practical bits:
+- Put the date in the contract: "Invoiced on the 1st, due by the 10th. Work pauses if unpaid by the 15th."
+- Set it up as a recurring invoice in Stripe, PayPal or your accounting tool, so it goes out without you remembering.
+- If you start mid-month, pro-rate the first invoice and send it before you start.
+Billing at month end for work already done turns a retainer into a 30 to 60 day loan to the client.
+
+**R94 (L94, getting paid for completed work feels harder).**
+You're not imagining it, and the fix is mostly upfront:
+- A deposit before starting (30 to 50%), then milestones. You're never owed the whole thing.
+- Final files after the final payment. Send watermarked or low-res previews for sign-off.
+- Written sign-off on each stage: "Approved, please go ahead" in an email counts.
+- A reminder schedule you don't have to think about: on the due date, one week late, two weeks late with a date when work pauses.
+Trial periods and "we'll pay when it's done" are where most of the unpaid work comes from. Make the trial small and paid.
+
+**R95 (L95, a lightweight setup for 1 to 5 design clients).**
+For that size, simpler beats a full client portal:
+- One shared doc or folder per client with the milestones, dates and links at the top. Send that link every time instead of digging through email.
+- One list across all clients with each one's next step and the date it's due.
+- A short Friday update to each active client: what's done, what's next, what you need from them.
+- 20 minutes on Monday to go through the list and send any follow-ups or invoices that are due.
+The tools matter less than the weekly habit. Whatever you pick, choose the one you'll actually open on a busy Monday.
+
+**R96 (L96, charging more for Net 90 terms).**
+Pricing it in is normal and fair. A few ways people do it:
+- Two prices in the quote: standard terms at your normal rate, Net 90 at your rate plus a stated percentage (often 1.5 to 2% per extra 30 days) to cover the cost of waiting.
+- Or the reverse: an early-payment discount (for example 2% if paid in 10 days), which procurement teams sometimes jump at.
+- Ask procurement whether they have a small-supplier or fast-pay programme. Many big companies do, but they don't advertise it.
+- If you take Net 90, invoice the moment each piece is done, not at month end, so the clock starts sooner.
+
+**R97 (L97, client wants a free sample design before signing).**
+It's common to be asked, but you don't have to do free work. Offer a small paid first step instead:
+"I don't do free samples, but I can do a paid style direction for [small fee]: a moodboard and one sample section in your style. If you go ahead with the full site, that fee comes off the total."
+Also send the two or three portfolio pieces closest to her style, plus a short call to talk through what she likes. Serious clients usually take the paid step. People who only want free work tend to drop away, and that's useful to know early.
+
+Best two to post first this round: **R92** (a clear, kind script for the most common late-payment case) and **R95** (the one-list weekly habit the app is built around).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -951,6 +1010,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-16:** 0 businesses added. Questions answered above (L82 to L86). No cold notes drafted.
 
 **2026-12-18:** 0 businesses added. Questions answered above (L87 to L91). No cold notes drafted.
+
+**2026-12-23:** 0 businesses added. Questions answered above (L92 to L97). No cold notes drafted.
 
 ## Partners
 
@@ -1381,9 +1442,17 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Clients think a deposit is a scam." Pay through a platform they trust, plus a small paid first step.
 - "How do you manage clients and payments?" One list with a next action and date, plus a weekly check. The core Buzzyfly pitch, in the buyer's own words.
 
+### Added 2026-12-23 (from L92 to L97)
+- "When do I pause work for a client who always pays late?" Post idea: pause-for-late-payer (POSTS.md). Set the rule once: new work starts when the last invoice is paid.
+- "What date do I invoice a retainer?" Post idea: retainer-invoice-first (POSTS.md). Bill on the 1st, in advance.
+- "Getting paid for finished work keeps getting harder." Deposit, milestones, final files after final payment, and a fixed reminder schedule.
+- "Lightweight setup for a few clients?" One list with each client's next step and date, plus a weekly check. The core Buzzyfly pitch again, in a designer's words.
+- "Big client wants Net 90." Price it in, or offer an early-pay discount.
+- "Client wants a free sample before signing." A small paid first step, credited to the project.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-18): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-23): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg

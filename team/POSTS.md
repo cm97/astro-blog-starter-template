@@ -871,3 +871,26 @@ The Buzzyfly Digital System puts "Send the welcome email" on your Today list on 
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-after-the-yes
 $49 once. Browser app. No subscription.
+
+### pause-for-late-payer | ready | facebook: professional portfolio
+Image: none
+Good client. Always pays. Just never on time: "net 30" keeps turning into 60.
+
+You don't need a late fee or an awkward talk. Set one rule, kindly:
+"From January, invoices are due in 30 days, and new work starts once the previous invoice is paid. Happy to set up automatic payment if that's easier."
+
+Then apply it every time: "Invoice [#] is now due. I'll start the next piece as soon as it clears."
+
+Want the reminder written for you? Our free writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=pause-for-late-payer
+
+### retainer-invoice-first | ready | facebook: professional portfolio
+Image: none
+On a monthly retainer? Invoice on the 1st, for that month, before the work.
+
+Billing at the end of the month for work already done turns your retainer into a 30 to 60 day loan to the client.
+
+Put it in the agreement: "Invoiced on the 1st, due by the 10th. Work pauses if unpaid by the 15th." Then set the invoice to recur, so it goes out without you remembering.
+
+Buzzyfly has a monthly retainer offer email ready for when a project wraps, plus invoice reminders for 1 day, 1 week and 2 weeks late. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=retainer-invoice-first
