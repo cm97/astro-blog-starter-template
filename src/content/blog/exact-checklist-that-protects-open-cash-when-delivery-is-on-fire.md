@@ -1,7 +1,7 @@
 ---
 title: Exact Checklist That Protects Open Cash When Delivery Is on Fire
 seoTitle: Exact Cash Protection Checklist for Slammed Weeks
-description: A 15-minute phone checklist that surfaces quiet proposals, late invoices, and open scope asks so the money still moves when delivery is slammed.
+description: A 15-minute phone checklist that surfaces quiet proposals, late invoices, and open scope asks so they still get chased when delivery is slammed.
 category: systems
 pubDate: Dec 22 2026
 featuredProductTitle: Buzzyfly Digital System
@@ -47,7 +47,7 @@ First move: ________
 
 ## Exact emails (copy these)
 
-Proposal, no reply after day 5 or 7:
+Proposal, no reply after day 7:
 
 > Subject: Still holding [date] start for [project]?
 > Checking in on the [project] proposal I sent [date]. Still want me to hold the [start date], or should I release it?
