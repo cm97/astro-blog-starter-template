@@ -3,7 +3,7 @@ title: The 5 Templates People Ask For After a Client Ghosts
 description: Exact day-3, day-6, and day-12 follow-up lines plus intake, scope, and Monday reset copy after a client goes quiet.
 category: sales
 pubDate: Oct 02 2026
-updatedDate: Dec 16 2026
+updatedDate: Dec 23 2026
 heroImage: '/blog-placeholder-1.jpg'
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
@@ -165,3 +165,15 @@ Copy these into texts, DMs, or posts. Each points at the templates and the $49 s
 9. Stop waiting for the calm hour to follow up. Calendar the day 3/6/12 the minute you send the proposal. Templates: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 checkout: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
 
 10. Ghosted client eating Monday? Exact day-3, day-6, day-12, intake after YES, and the scope line when they add work. https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts App opens in browser, $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+## 5 additional paste-ready phone snippets
+
+11. Client went silent after the proposal. One-question day-3 bump, binary day-6, hard close day-12. https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 Digital System has the follow-ups ready: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+12. Do not rewrite the pitch. Send the day-3 date check. Full templates + intake + scope reply: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Open the app for $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+13. Quiet proposal is an open file. Close it with the Friday line or move it. Copy the five templates: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Digital System $49 one-time: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+14. Put the next date on the calendar the minute you send the proposal. Templates people ask for after a ghost: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Get the system $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+15. Monday reset keeps the ghosted list from dying. Exact lines here: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Browser app $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
