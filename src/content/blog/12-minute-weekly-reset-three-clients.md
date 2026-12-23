@@ -52,7 +52,7 @@ Cap at paid clients plus any proposal that is still open. Old leads with no repl
 
 Usually one quiet proposal and one finished project with no check-in, or one unpaid invoice.
 
-Proposal, quiet (day 5–7):
+Proposal, quiet (day 7):
 
 > Still want me to hold the [date] start, or should I release it? One line is enough.
 
@@ -184,7 +184,7 @@ Total under 8 minutes from a phone. The Digital System puts the due follow-ups o
 
 The three priorities change every time a new fire appears. Client dates live in threads you will not reopen until they complain. Follow-ups wait for a good moment, and the moment is never Monday at 9:12. The invoice stays a feeling instead of a sent file.
 
-The words have to sit next to the onboarding checklist and the follow-up sequences, in the same place, so a slammed Monday still has a list to open. That is the weekly reset inside the Digital System.
+The words have to sit next to the onboarding checklist and the follow-up sequences, in the same place, so a slammed Monday still has a list to open. That is what the 20-minute weekly reset inside the Digital System is for.
 
 The Digital System ($49) is the reset plus onboarding and follow-ups so a slammed Monday still has the list.
 
