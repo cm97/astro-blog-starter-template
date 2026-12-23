@@ -579,7 +579,7 @@ Every December the same thing happens: work's done, invoices sent, and clients g
 Our free reminder writer drafts the polite version in 30 seconds. No sign-up.
 https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=paid-before-the-holidays
 
-### texted-changes | ready | facebook: professional portfolio
+### texted-changes | posted 2026-12-23, id 1115192551682116_122154966171356277 | facebook: professional portfolio
 Image: none
 Clients texting "one small change" is how scope creep hides. It never feels like a request.
 
