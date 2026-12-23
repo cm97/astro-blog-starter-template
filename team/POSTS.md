@@ -894,3 +894,9 @@ Put it in the agreement: "Invoiced on the 1st, due by the 10th. Work pauses if u
 
 Buzzyfly has a monthly retainer offer email ready for when a project wraps, plus invoice reminders for 1 day, 1 week and 2 weeks late. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=retainer-invoice-first
+
+### revisions-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-revisions.jpg
+Round five of "small changes"? Set the rule when you deliver, then hold it politely. The Buzzyfly Digital System's first-delivery email asks for one list of changes in one reply. When the rounds in your proposal are used up, a ready reply offers a paid extra round or locking the current version. A new request gets a written change confirmation with the price and new date. You send each one yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=revisions-image
