@@ -52,7 +52,11 @@ const categoryCounts = allPosts.reduce<Record<string, number>>((acc, p) => {
 		<style>
 			.blog-page { width: auto; max-width: 1100px; margin: 0 auto; padding: 2em 1em 5em; }
 			.blog-hero { text-align: center; margin-bottom: 2.5em; }
-			.blog-hero h1 { font-size: 2.6em; margin: 0 0 0.4em; }
+			.blog-hero h1 { font-size: 2.6em; margin: 0; }
+			/* Short brand accent rule under the masthead, matching every post's
+			   title treatment (BlogPost.astro .title hr), so the blog index and
+			   the posts read as one branded set. */
+			.blog-hero .hero-rule { width: 60px; height: 4px; margin: 0.5em auto 1.1em; border-radius: 999px; background: var(--accent); }
 			.blog-hero p { max-width: 46em; margin: 0 auto; color: rgb(var(--gray-dark)); font-size: 1.1em; }
 			.cat-bar { display: flex; flex-wrap: wrap; gap: 0.5em; justify-content: center; margin: 1.5em 0 2.5em; }
 			.cat-pill { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 0.4em 0.9em; border-radius: 999px; border: 1px solid rgb(var(--gray-light)); text-decoration: none; color: rgb(var(--gray-dark)); font-size: 0.9em; font-weight: 600; }
@@ -107,6 +111,7 @@ const categoryCounts = allPosts.reduce<Record<string, number>>((acc, p) => {
 		<main class="blog-page">
 			<section class="blog-hero">
 				<h1>The Buzzyfly Notebook</h1>
+				<div class="hero-rule" aria-hidden="true"></div>
 				<p>Real workflows, checklists, and the ugly truths about running a one-person business — written so you stop rebuilding everything from memory.</p>
 			</section>
 
