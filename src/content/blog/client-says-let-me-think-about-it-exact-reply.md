@@ -101,6 +101,6 @@ The sentence lets them leave the decision open forever. Your reply turns it into
 
 You can paste it today. It works until a slammed week. Then the two-hour window passes, the log is blank, and the prospect sits in sent items until you notice two weeks later.
 
-The same reply, the three-touch proposal cadence, the onboarding checklist, and the 20-minute Monday reset live inside the Buzzyfly Digital System so the decision still gets forced when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can’t access the app or it isn’t as described.
+The three-touch proposal cadence (days 3, 7 and 14), the onboarding checklist and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save this reply as your own email. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
