@@ -2,7 +2,7 @@
 title: 'The 7-Day Sprint to Land Your First Paying Client'
 description: 'No audience required. A day-by-day sprint to get one paying client, then run the same-day start line so week one does not die in your head.'
 pubDate: '2026-09-01'
-updatedDate: 'Dec 18 2026'
+updatedDate: 'Dec 24 2026'
 category: 'sales'
 heroImage: '/blog-placeholder-2.jpg'
 featuredProductTitle: 'Buzzyfly Digital System'
@@ -280,6 +280,28 @@ Set the next reminder before you close the app.
 - When they say “send me more info”: “The audit is the info. Three fixes, you keep the notes. Reply with a time or I close this Friday.”
 - When they go quiet after the audit: “Still useful, or should I close the notes?”
 - When they ask for a discount: “Scope and start date stay the same. Price is [number]. Reply yes and the welcome goes out today.”
+
+## Exact lines when the first yes stalls on price or timing
+
+Most first clients die in the last message, not the first. Copy these. Do not rewrite.
+
+- Price stall: "Price is [number]. Scope and start date stay the same. Reply yes and the welcome goes out today."
+- Timing stall: "Start window is [date]. If that misses your calendar, the next open is [next date]. Which one?"
+- "Let me think": "Close or clear: reply yes by Friday or I release the slot."
+- Partner check: "Send me the one question they have. I will answer it in one line."
+- After-hours yes: use the phone welcome above. Do not wait until morning.
+
+Phone paste (under 160):
+
+> Price stays [number]. Start [date]. Reply yes and welcome goes today. Slot holds until Friday.
+
+Log after the stall reply:
+
+```
+Stall type: price / timing / think / partner
+Line sent: ________
+Close date: ________
+```
 
 ## Phone recovery when the first yes never arrives (8 minutes)
 
