@@ -481,7 +481,7 @@ Write a late-invoice reminder. Reply to a scope-creep request. Work out your low
 Each one opens in your browser and you keep what you write.
 https://buzzyfly.com/tools/?utm_source=facebook&utm_medium=social&utm_campaign=free-tools-hub
 
-### cartoon-lead-gone-quiet | posted 2026-12-01, youtube id L3xVTxpRI4U (https://www.youtube.com/watch?v=L3xVTxpRI4U); instagram tried 2026-12-23, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-lead-gone-quiet | posted 2026-12-01, youtube id L3xVTxpRI4U (https://www.youtube.com/watch?v=L3xVTxpRI4U); instagram tried 2026-12-23 and 2026-12-24, "still processing" 4 times over 2 days, not live (media checked before and after each try); blocked for instagram; ready for facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-lead-gone-quiet.mp4
 Title: "Let me think about it" then silence? Send this on day 6
 Great call. Then "let me think about it." Six days later, nothing.
@@ -862,7 +862,7 @@ A week after the proposal and still no reply. Make it easy to answer. This is th
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-day7
 $49 once, no subscription.
 
-### cartoon-after-the-yes | youtube tried 2026-12-22 and 2026-12-23, 429 Too Many Requests 4 times, not uploaded (uploads list checked each time); ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-after-the-yes | youtube tried 2026-12-22, 2026-12-23 and 2026-12-24, 429 Too Many Requests 5 times, not uploaded (uploads list checked each time); ready | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-after-the-yes.mp4
 Title: New client said yes? Send this before you go quiet
 The client says yes. You go quiet to plan the work. By day 4 they're wondering if you're still on.
