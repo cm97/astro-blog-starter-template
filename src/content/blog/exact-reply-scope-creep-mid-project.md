@@ -56,7 +56,7 @@ No third option of squeezing it in for free. No "I'll try." The reply forces a w
 
 You remember the reply on a calm afternoon. You forget it when the message lands during delivery. You rewrite it three times, add an apology, and the ask stays open. The hours get spent. The invoice never moves.
 
-A note in a folder still requires you to remember to open it. The $49 Digital System keeps the client list, the due dates and the scope replies ready to copy in one browser app. Open Today, copy the filled draft, send it from your own inbox, mark it done. The 20-minute Monday reset sits next to it, so the reply is in front of you on a slammed week.
+A note in a folder still requires you to remember to open it. The $49 Digital System keeps the client list, the due dates and the scope replies ready to copy in one browser app. Open the scope replies, copy the filled draft, send it from your own inbox, mark it done. The 20-minute Monday reset sits next to it, so the reply is in front of you on a slammed week.
 
 One-time. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
