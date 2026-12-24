@@ -3,7 +3,7 @@ title: "Stop Rebuilding Client Onboarding From Scratch (20-Minute System)"
 seoTitle: "Stop Rebuilding Client Onboarding From Scratch"
 description: "Exact 20-minute onboarding sequence so new clients get welcome, intake, and kickoff without you rebuilding it from memory every time."
 pubDate: "Nov 11 2026"
-updatedDate: "Dec 10 2026"
+updatedDate: "Dec 24 2026"
 heroImage: "/blog-placeholder-1.jpg"
 category: "systems"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -46,7 +46,7 @@ Intake link sent: ________
 Kickoff time confirmed: ________
 First check-in date set: ________
 Scope sentence written: ________
-Paid amount: $\________ (deposit / full)
+Paid amount: $________ (deposit / full)
 ```
 
 ## Exact emails that do the work
@@ -97,6 +97,37 @@ Anything outside that is a change order. Kickoff stays on the written plan.
 
 These cover the first 48 hours. Nothing is rebuilt from memory.
 
+## Day 0–7 exact sequence (tick every line)
+
+Copy this block into the client note the hour payment clears. Run it in order. If a day is late, send the late version the same day you notice it.
+
+**Day 0 (payment day)**  
+- [ ] Welcome + intake link sent  
+- [ ] Scope sentence locked in the note and the email  
+- [ ] Paid amount + deposit/full written  
+- [ ] Kickoff time confirmed or calendar link sent  
+- [ ] Day-2 reminder set  
+- [ ] Client row added to Monday reset  
+
+**Day 2**  
+- [ ] Intake received or day-2 nudge sent  
+- Fill-in: Still need the intake so kickoff is useful. Link again: [link].  
+
+**Day 3–4**  
+- [ ] Intake reviewed — two clarifying questions written for the call  
+- [ ] Kickoff held or new date written  
+- [ ] Kickoff summary sent within 60 minutes  
+
+**Day 5–6**  
+- [ ] First status line or milestone note sent  
+- Fill-in: Quick status: [what moved]. Next piece due [date]. Anything blocked?  
+
+**Day 7**  
+- [ ] Client added to retention / weekly check so week two is not silence  
+- [ ] Next paid deliverable date written on the note  
+
+If any day is missed, do not restart. Send the missed touch, mark the date, continue.
+
 ## Extra concrete steps that keep the first week clean
 
 - Send the welcome the same calendar day the payment clears. Delay past 24 hours and the client starts wondering if you are still on it.
@@ -115,6 +146,10 @@ These cover the first 48 hours. Nothing is rebuilt from memory.
 - Cap any free clarification questions in the welcome thread to one reply. Then re-paste the intake link.
 - Add the client row to the weekly reset sheet before you close the 20 minutes. Missing row = missing Monday.
 - Keep the intake link, scope sentence, and kickoff time in one note titled with the client name. One open, all available.
+- After any yes from a proposal follow-up, open this sequence the same hour. The close ends when money lands; onboarding starts.
+- Cap full Day 0–7 runs at two new clients per week. A third gets Day 0 only until the next Monday reset.
+- At Friday close, list any Day 0–7 items still open. Those become Monday priority 2.
+- If a scope ask arrives before Day 7, park it with: "Got it. Checking locked scope. Two options by tomorrow 10am." Do not price inside the first week.
 
 ## Phone-only version (15 minutes from your phone)
 
@@ -154,6 +189,8 @@ Scope written: yes
 - Cap free extra questions in the welcome thread to one reply. Then re-paste the intake link and stop.
 - After the kickoff is confirmed, write the next paid deliverable date on the note. Blank date = drift by day 7.
 - If the intake never arrives, the kickoff still happens on the original scope sentence. Do not invent new work in the call.
+- Write the invoice number or payment ID on the note the same hour payment lands.
+- On Day 14 send one check-in line and confirm the client is still on the retention list. No new process. Just the date written.
 
 ## What still breaks when the sequence lives only in a doc
 
