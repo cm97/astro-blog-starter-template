@@ -900,3 +900,13 @@ Image: https://buzzyfly.com/social/buzzyfly-revisions.jpg
 Round five of "small changes"? Set the rule when you deliver, then hold it politely. The Buzzyfly Digital System's first-delivery email asks for one list of changes in one reply. When the rounds in your proposal are used up, a ready reply offers a paid extra round or locking the current version. A new request gets a written change confirmation with the price and new date. You send each one yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=revisions-image
+
+### cartoon-kickoff-ping-pong | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-kickoff-ping-pong.mp4
+Title: Stuck in "what time works?" emails? Send this instead
+New client, and the "what time works?" ping-pong starts. Seven emails later, still no kickoff call.
+
+The Buzzyfly Digital System puts "Book the kickoff call" on your Today list on day 1, already written: a 30-minute kickoff, three times to choose from in one email, and what the call will confirm. You add your times and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-kickoff-ping-pong
+$49 once. Browser app. No subscription.
