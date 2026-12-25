@@ -3,7 +3,7 @@ title: "The Client Follow-Up System That Runs Itself (Even on a Slammed Week)"
 seoTitle: "Client Follow-Up System That Runs Itself"
 description: "A 20-minute weekly process plus ready emails so follow-ups still happen when you are buried in delivery. Exact templates included."
 pubDate: "Nov 02 2026"
-updatedDate: "Dec 04 2026"
+updatedDate: "Dec 25 2026"
 heroImage: "/blog-placeholder-3.jpg"
 category: "follow-up"
 featuredProductTitle: "Buzzyfly Digital System"
@@ -190,6 +190,27 @@ Follow-up sent [date] [time]. Open: $[amount]. Next check: [date]. Break-up if q
 ```
 
 That turns the send into a cash decision instead of another open loop.
+
+## Year-end follow-up scan (Dec 25–Jan 5)
+
+Holidays kill momentum. Run this 12-minute version instead of the full 20.
+
+1. Open proposals older than 10 days. Send the day-14 close or the "still holding the start" line. Cap at two.
+2. Any deposit paid with intake missing: send the intake nudge once. No second chase.
+3. One past client from the last six months gets the re-engagement note. One only.
+4. Write the next open start date you can actually take in January. Put it on the note.
+
+Year-end log:
+
+```
+Holiday scan: ________
+Closes sent: ________
+Intake nudge: ________
+Past client: ________
+January first open: ________
+```
+
+Do not invent new offers. Clear the board so January starts with real slots, not hope.
 
 ## What still breaks when templates live only in a doc
 
