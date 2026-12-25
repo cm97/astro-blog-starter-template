@@ -72,7 +72,9 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | enquiry-to-booking, paid-before-the-holidays | Facebook: professional portfolio | 2026-12-18, 2026-12-22 | ? | ? | ? |
 | demo-video-proposal-day7 (YouTube), cartoon-30-day-checkin (Instagram Reel, first one live since 11-25) | YouTube Shorts / Instagram | 2026-12-18, 2026-12-22 | ? | ? | ? |
 | pause-for-late-payer, retainer-invoice-first | Facebook queue (POSTS.md, added 2026-12-23) | not posted yet | - | - | - |
-| Community replies R1 to R97 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| texted-changes, after-project-image | Facebook: professional portfolio | 2026-12-23, 2026-12-24 | ? | ? | ? |
+| no-sorry-reminder, new-year-check-in | Facebook queue (POSTS.md, added 2026-12-25) | not posted yet | - | - | - |
+| Community replies R1 to R102 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-12-14) | YouTube Shorts, Instagram Reels | 2026-12-07 to 12-14 | YouTube channel: 388 views total, 34 videos, 0 subscribers. D1 funnel_daily youtube rows: every upload day shows the same 2 /demo views, 3 /store views and 1 buy_click for that day's utm_campaign within minutes of upload (12-08..12-14, incl. today), so these look like link checks by a crawler, not people; count as 0 real. Facebook: /store 9 (12-10), /overdue-invoice-email 6 (12-11). Instagram: no new Reel live since 11-25, no insights | see left | 0 real | 0 |
@@ -188,6 +190,11 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L95 | 2026-12-21 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1ypy3or/what_lightweight_setup_actually_sticks_for/) | "what lightweight setup actually sticks for manging 1-5 design clients? ... share milestones, files, and updates without everything getting scattered around email threads" | hot | R95 | draft, owner posts |
 | L96 | 2026-12-19 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1youz9b/charging_a_premium_for_clients_for_extended/) | "Charging a premium for clients for extended payment terms ... one of our larger corporate clients operates on Net 90" | warm | R96 | draft, owner posts |
 | L97 | 2026-12-18 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yo514s/newbie_question/) | "Do you give clients a one-page sample design before they sign the contract? ... this client wants a demo to check it matches her style" | warm | R97 | draft, owner posts |
+| L98 | 2026-12-23 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yrzr85/how_do_you_actually_chase_a_late_invoice_without/) | "How do you actually chase a late invoice without apologising for existing? ... writes 'sorry to bother you again', which trains clients that deadlines are optional" | hot | R98 | draft, owner posts |
+| L99 | 2026-12-25 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yt6ywe/freelancers_how_do_you_handle_hosting_and/) | "Freelancers, how do you handle hosting and third-party service costs when charging clients?" | warm | R99 | draft, owner posts |
+| L100 | 2026-12-24 | [r/web_design](https://www.reddit.com/r/web_design/comments/1yssrho/how_do_you_simplify_the_revision_process_with/) | "How do you simplify the revision process with website clients? ... I haven't figured out the best way for clients to get their revision notes to me" | hot | R100 | draft, owner posts |
+| L101 | 2026-12-21 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yq30wu/i_logged_every_deck_i_built_in_4_years_and_i_am/) | "I logged every deck I built in 4 years ... client, pages, hours, rate, how many rounds of changes, did they pay late ... I kept feeling busy and broke at the same time" | warm | R101 | draft, owner posts |
+| L102 | 2026-12-23 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yrrg2q/your_greeting_cards/) | "do you send Christmas greetings (cards or digital) to your clients? I feel like I'm so exhausted of being creative for everyone else" | warm | R102 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -949,6 +956,50 @@ Also send the two or three portfolio pieces closest to her style, plus a short c
 
 Best two to post first this round: **R92** (a clear, kind script for the most common late-payment case) and **R95** (the one-list weekly habit the app is built around).
 
+### Draft replies, round 19 (team A, role 4, 2026-12-25)
+
+Found 2026-12-25 with the Reddit search provider (scrapecreators, 9 credits across 9 searches),
+past week only, dates from each post's created time. Holiday week, so threads are thin. Same
+limits: snippets only, the owner checks each thread and the sub's rules. No links on Reddit.
+Skipped: a vendor's "late payment tool research" post, job-hunting and portfolio posts, a
+"here's what I changed" post, and threads already answered (L93, L94, L95).
+
+**R98 (L98, chasing a late invoice without apologising).**
+Drop the apology and make it about the invoice, not about them:
+- Due date: "Hi [name], a reminder that invoice [#] for [amount] is due today. The payment link is here: [link]."
+- 1 week late: "Invoice [#] is now a week overdue. Could you let me know when it's scheduled?"
+- 2 weeks late: "Invoice [#] is two weeks overdue. I'll need it settled by [date] before I can continue with [next piece]."
+No "sorry to bother you", no "just checking in". Neutral and dated reads as professional, and it works better than awkward. Writing all three in advance, like you're doing, is the right move.
+
+**R99 (L99, hosting and third-party costs when charging clients).**
+Three common ways, pick one and put it in the proposal:
+1. Client owns the accounts: they sign up for hosting, domain and APIs with their own card, and you get access. Cleanest, and they keep everything if you part ways.
+2. You pass costs through at cost (or with a small handling fee) on a monthly invoice, with receipts.
+3. A monthly care plan: hosting, updates and small fixes for one fixed fee that covers your costs plus your time.
+Whatever you choose, write down who owns the accounts and what happens if they stop paying. That's where most disputes start.
+
+**R100 (L100, simplifying website revisions).**
+What makes it easier for both of you:
+- Ask for one consolidated list per round, in one place (a shared doc, or a comment tool on the staging site), not spread across email, texts and calls.
+- Give them a short template: "Page, what to change, why (optional)".
+- Set the number of rounds in the proposal (two is common), and count them out loud: "Here's round 1. Send everything you'd like changed in one list by [date]."
+- If they send changes in pieces, reply: "Got it. I'll hold this until you send the rest, then do them together."
+Consolidated rounds make the work faster and keep scope creep visible.
+
+**R101 (L101, logged every deck and still feeling busy and broke).**
+That sheet is gold. The two columns that usually explain "busy and broke" are rounds of changes and late payment. Some ideas from what you've tracked:
+- Price per deck with rounds included (say two), and charge for extra rounds. If the data shows most clients take four, your price is really for four.
+- Clients who always pay late: deposit upfront, or invoice on delivery with a due date of 7 days.
+- Raise the rate for new clients first, and use the sheet to show existing ones what changed.
+Getting faster without changing how you price means the client gets the speed, not you. Pricing per deck rather than per hour lets you keep it.
+
+**R102 (L102, sending holiday greetings to clients).**
+It doesn't have to be creative or a card. A short, personal email in the first week of January often lands better than one in the December rush:
+"Hi [name], happy new year. I really enjoyed working on [project] with you this year. If anything's coming up in [month], I'd love to hear about it."
+It's warm, it takes two minutes per client, and it reminds them you're there right when they're planning. Rest first. The email can wait until January.
+
+Best two to post first this round: **R98** (a ready three-step reminder ladder, the same schedule as the app's invoice reminders) and **R100** (a concrete revision process for a small agency).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -1012,6 +1063,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-18:** 0 businesses added. Questions answered above (L87 to L91). No cold notes drafted.
 
 **2026-12-23:** 0 businesses added. Questions answered above (L92 to L97). No cold notes drafted.
+
+**2026-12-25:** 0 businesses added. Questions answered above (L98 to L102). No cold notes drafted.
 
 ## Partners
 
@@ -1453,9 +1506,16 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Big client wants Net 90." Price it in, or offer an early-pay discount.
 - "Client wants a free sample before signing." A small paid first step, credited to the project.
 
+### Added 2026-12-25 (from L98 to L102)
+- "How do I chase a late invoice without apologising?" Post idea: no-sorry-reminder (POSTS.md). Neutral and dated: due date, 1 week, 2 weeks.
+- "Who pays for hosting and third-party tools?" Decide account ownership in the proposal.
+- "How do I simplify website revisions?" One consolidated list per round, with the number of rounds set in the proposal.
+- "Busy and broke even though I'm faster." Price per deliverable with rounds included, not per hour.
+- "Do I send holiday greetings to clients?" Post idea: new-year-check-in (POSTS.md). A short personal email in the first week of January.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-23): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-25): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg

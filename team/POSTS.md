@@ -910,3 +910,26 @@ The Buzzyfly Digital System puts "Book the kickoff call" on your Today list on d
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-kickoff-ping-pong
 $49 once. Browser app. No subscription.
+
+### no-sorry-reminder | ready | facebook: professional portfolio
+Image: none
+"Sorry to bother you again, but..." teaches clients that your due dates are optional.
+
+Drop the apology. Keep it neutral and dated:
+Due date: "A reminder that invoice [#] for [amount] is due today. The payment link is here."
+1 week late: "Invoice [#] is now a week overdue. Could you let me know when it's scheduled?"
+2 weeks late: "Invoice [#] is two weeks overdue. I'll need it settled by [date] before I continue with the next piece."
+
+Want the polite version written for you? Our free reminder writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=no-sorry-reminder
+
+### new-year-check-in | ready | facebook: professional portfolio
+Image: none
+Too tired to send clients a holiday card? Skip it. Send one short email in the first week of January instead:
+
+"Hi [name], happy new year. I really enjoyed working on [project] with you this year. If anything's coming up in [month], I'd love to hear about it."
+
+Two minutes per client, and it lands right when they're planning the year.
+
+The Buzzyfly Digital System puts a 30-day check-in on your Today list after every project, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=new-year-check-in
