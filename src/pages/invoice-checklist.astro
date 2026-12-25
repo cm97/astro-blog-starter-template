@@ -1,0 +1,178 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import ProductCallout from "../components/ProductCallout.astro";
+
+// Free tool: a tick-box check of what goes on a freelance invoice before it is
+// sent. Sales finding (team/SALES.md, L9 to L14): "I'm new to invoicing. What
+// goes on it?" The follow-up copy names only the app's real invoice reminders
+// (src/data/appContent.ts invoice-1/2/3: 1 day, 1 week, 2 weeks overdue).
+// Ticks live in the page only. Nothing is saved or sent. No network calls.
+
+const MUST = [
+	{ id: "number", label: "The word “Invoice” and a unique invoice number", hint: "Number them in order (INV-001, INV-002) so you and the client can refer to one invoice." },
+	{ id: "dates", label: "The invoice date and a due date written as a date", hint: "“Due 15 January” is clearer than “Net 30” alone." },
+	{ id: "you", label: "Your name or business name and how to reach you", hint: "Email at least. Add your address if your country or the client needs it." },
+	{ id: "client", label: "The client’s business name and the person it goes to", hint: "Send it to whoever pays, not only whoever briefed you." },
+	{ id: "lines", label: "What you did, line by line, with a price for each", hint: "Hours × rate, or each milestone or deliverable with its fixed price." },
+	{ id: "total", label: "The total due, with the currency", hint: "Say USD, GBP, EUR and so on if the client is in another country." },
+	{ id: "pay", label: "How to pay you", hint: "Bank details or a payment link. Make paying the easiest step." },
+];
+const GOOD = [
+	{ id: "ref", label: "The project name or the client’s PO number", hint: "Accounts teams often hold invoices that don’t match a PO." },
+	{ id: "tax", label: "Tax lines and your tax number, if your country requires them", hint: "Rules differ by country. Check yours or ask an accountant." },
+	{ id: "deposit", label: "Any deposit already paid, taken off the total", hint: "Show it as its own line so the balance is clear." },
+	{ id: "terms", label: "The payment terms you agreed in the contract", hint: "Repeat what was agreed. Don’t add new terms on the invoice." },
+	{ id: "contact", label: "Who to contact with questions, and a short thank-you", hint: "One line is enough." },
+];
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Freelance Invoice Checklist (Free): What Goes on an Invoice — Buzzyfly"
+			description="Tick through what a freelance invoice needs before you send it: number, dates, line items, total, how to pay and more. Free, no sign-up, nothing leaves your browser."
+		/>
+		<style>
+			main { width: 960px; }
+			.hero { text-align: center; padding: 1.5em 0 1em; }
+			.hero h1 { font-size: clamp(1.7em, 5vw, 2.5em); line-height: 1.15; margin: 0 0 0.35em; }
+			.hero p { color: rgb(var(--gray-dark)); max-width: 620px; margin: 0 auto; line-height: 1.6; }
+			.privacy { font-size: 0.85em; color: rgb(var(--gray)); margin-top: 0.6em; }
+			.tool { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5em; margin: 1.5em 0 2.5em; align-items: start; }
+			@media (max-width: 760px) { .tool { grid-template-columns: 1fr; } }
+			.panel { border: 1px solid rgb(var(--gray-light)); border-radius: 14px; padding: 1.25em; background: #fff; }
+			.panel h2 { font-size: 1.1em; margin: 0 0 0.6em; }
+			.panel h2 + .note { margin-top: -0.3em; }
+			fieldset { border: 0; padding: 0; margin: 0 0 1.2em; min-width: 0; }
+			legend { font-weight: 800; font-size: 1em; padding: 0; margin-bottom: 0.4em; }
+			.note { font-size: 0.9em; color: rgb(var(--gray)); margin: 0 0 0.6em; }
+			.item { display: flex; gap: 0.75em; align-items: flex-start; padding: 0.55em 0; border-bottom: 1px solid rgb(var(--gray-light)); min-height: 44px; cursor: pointer; }
+			.item input { width: 22px; height: 22px; margin: 0.15em 0 0; flex: none; accent-color: var(--accent); cursor: pointer; }
+			.item input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+			.item strong { display: block; font-size: 0.98em; line-height: 1.4; }
+			.item span span { display: block; font-size: 0.88em; color: rgb(var(--gray-dark)); line-height: 1.5; margin-top: 0.15em; }
+			.status { position: sticky; top: 1em; }
+			.big { font-size: clamp(2.2em, 8vw, 3em); font-weight: 800; line-height: 1; margin: 0.1em 0 0.2em; color: rgb(var(--black)); }
+			.sub { color: rgb(var(--gray-dark)); margin: 0 0 0.9em; }
+			.verdict { border-radius: 10px; padding: 0.8em 1em; font-size: 0.95em; line-height: 1.5; background: #fff1d6; color: #6b4600; margin: 0 0 0.8em; }
+			.verdict[data-tone="ok"] { background: #e3f5ea; color: #1d5c36; }
+			.missing { font-size: 0.92em; line-height: 1.5; padding-left: 1.2em; margin: 0 0 1em; color: rgb(var(--gray-dark)); }
+			.missing li { margin-bottom: 0.25em; }
+			.reset { min-height: 44px; padding: 0.5em 1em; border-radius: 999px; border: 1px solid rgb(var(--gray-light)); background: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+			.reset:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+			.after { max-width: 640px; margin: 0 auto 2.5em; }
+			.after h2 { font-size: clamp(1.2em, 4vw, 1.5em); margin: 0 0 0.5em; }
+			.after p, .after li { color: rgb(var(--gray-dark)); line-height: 1.6; }
+			.after ul { padding-left: 1.2em; }
+			.after a.inline { font-weight: 700; }
+			.offer { max-width: 640px; margin: 0 auto 3em; text-align: center; }
+			.offer h2 { font-size: clamp(1.3em, 4.5vw, 1.7em); margin: 0 0 0.4em; }
+			.offer > p { color: rgb(var(--gray-dark)); line-height: 1.6; margin: 0 auto; }
+			.offer :global(.product-callout) { text-align: left; margin-top: 1.5em; }
+			.offer .demo-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; margin-top: 0.6em; }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section class="hero">
+				<h1>Check your invoice before it goes out.</h1>
+				<p>New to invoicing, or never sure you've put everything on it? Tick through this list with your invoice open. It shows what's still missing. Free. No sign-up.</p>
+				<p class="privacy">Nothing you tick here is saved or sent anywhere.</p>
+			</section>
+
+			<section class="tool" aria-label="Invoice checklist">
+				<form class="panel" id="inv-form" onsubmit="return false">
+					<h2>Your invoice has…</h2>
+					<fieldset>
+						<legend>Must have</legend>
+						{MUST.map((i) => (
+							<label class="item">
+								<input type="checkbox" name="must" value={i.id} data-label={i.label} />
+								<span><strong>{i.label}</strong><span>{i.hint}</span></span>
+							</label>
+						))}
+					</fieldset>
+					<fieldset>
+						<legend>Good to have</legend>
+						{GOOD.map((i) => (
+							<label class="item">
+								<input type="checkbox" name="good" value={i.id} data-label={i.label} />
+								<span><strong>{i.label}</strong><span>{i.hint}</span></span>
+							</label>
+						))}
+					</fieldset>
+					<p class="note">This is a practical list, not legal or tax advice.</p>
+				</form>
+
+				<div class="panel status" aria-live="polite">
+					<h2>Ready to send?</h2>
+					<p class="big" id="count">0 of {MUST.length}</p>
+					<p class="sub">must-haves ticked</p>
+					<p class="verdict" id="verdict">Still missing {MUST.length} must-haves.</p>
+					<ul class="missing" id="missing">
+						{MUST.map((i) => <li>{i.label}</li>)}
+					</ul>
+					<button class="reset" type="button" id="reset">Start a new invoice</button>
+				</div>
+			</section>
+
+			<section class="after" aria-labelledby="after-title">
+				<h2 id="after-title">After you send it</h2>
+				<ul>
+					<li>Note the due date somewhere you'll see it on the day.</li>
+					<li>If the day passes, send a short reminder the next day. Ask when it's scheduled to be paid.</li>
+					<li>A week late, ask if anything is holding it up, like a missing PO number or a different billing contact.</li>
+				</ul>
+				<p>Need the wording now? The free <a class="inline" href="/overdue-invoice-email">overdue invoice email</a> writes the reminder with the number, amount and payment link filled in.</p>
+			</section>
+
+			<section class="offer" aria-labelledby="offer-title">
+				<h2 id="offer-title">Let the app remember the due date for you.</h2>
+				<p>In the Buzzyfly Digital System, mark a client as invoiced and the reminders come up on your Today list: 1 day, 1 week and 2 weeks overdue. Each email is written with the client's name, project and amount filled in. You copy it and send it from your own inbox.</p>
+				<a class="demo-link" href="/demo">Try the free demo first, no sign-up →</a>
+				<ProductCallout productId="buzzyfly-digital-system" headingLevel="h3" />
+			</section>
+		</main>
+		<Footer />
+
+		<script>
+			const form = document.getElementById("inv-form") as HTMLFormElement;
+			const count = document.getElementById("count")!;
+			const verdict = document.getElementById("verdict")!;
+			const missing = document.getElementById("missing")!;
+			const must = [...form.querySelectorAll<HTMLInputElement>('input[name="must"]')];
+
+			function update() {
+				const left = must.filter((i) => !i.checked);
+				const done = must.length - left.length;
+				count.textContent = `${done} of ${must.length}`;
+				missing.replaceChildren(
+					...left.map((i) => {
+						const li = document.createElement("li");
+						li.textContent = i.dataset.label ?? "";
+						return li;
+					}),
+				);
+				missing.hidden = left.length === 0;
+				if (left.length === 0) {
+					verdict.dataset.tone = "ok";
+					verdict.textContent = "Every must-have is on it. Check the good-to-haves, then send it.";
+				} else {
+					delete verdict.dataset.tone;
+					verdict.textContent = `Still missing ${left.length} must-have${left.length === 1 ? "" : "s"}.`;
+				}
+			}
+
+			form.addEventListener("change", update);
+			document.getElementById("reset")!.addEventListener("click", () => {
+				form.reset();
+				update();
+			});
+			update();
+		</script>
+	</body>
+</html>
