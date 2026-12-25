@@ -1,7 +1,7 @@
 ---
 title: "Exact Reply When Client Says I'll Decide After the Holidays"
 seoTitle: "Client Says Decide After Holidays: Exact Reply"
-description: "Paste-ready reply that forces a January date or a close when a client says they will decide after the holidays so the proposal does not die in January."
+description: "Paste-ready reply that asks for a January date or a clear no when a client says they will decide after the holidays."
 category: follow-up
 pubDate: 2026-12-24
 featuredProductTitle: "Buzzyfly Digital System"

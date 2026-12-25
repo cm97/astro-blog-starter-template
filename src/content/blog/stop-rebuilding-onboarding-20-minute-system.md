@@ -198,7 +198,7 @@ The steps work until the week is on fire. Then you skip the welcome because find
 
 The system that survives is the one that already knows the welcome text, the intake link, and which clients are due for the next step. You open it, copy, send, done.
 
-That is what the $49 Digital System is. The Today screen shows who needs the welcome or the check-in. The email writer fills the name. The weekly reset forces the 20-minute sequence. One-time payment. Opens in the browser. No subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+That is what the $49 Digital System is. The Today screen shows who needs the welcome or the check-in. The email writer fills the name. The 10-step onboarding plan holds the sequence. One-time payment. Opens in the browser. No subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
 
