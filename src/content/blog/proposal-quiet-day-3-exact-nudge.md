@@ -3,6 +3,7 @@ title: "Proposal Quiet for 3 Days? Send This Exact Nudge"
 seoTitle: "Proposal Quiet 3 Days: Exact Nudge Email"
 description: "Paste-ready day-3 nudge when a proposal sits silent. It asks for a yes or a no, or lets you free the calendar, without guessing."
 pubDate: 2026-12-15
+updatedDate: 2026-12-25
 category: sales
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -49,6 +50,22 @@ Phone-paste under 160 chars:
 
 > Still holding the [start date] start for [project]. Keep it or release the slot?
 
+## Extra exact lines for common replies (copy, do not rewrite)
+
+- They ask a clarifying question: Answer in one sentence, then repeat the ask. "[One-line answer]. Still holding the [start date] start. Keep or release?"
+- They say "let me check with my partner": "Send me the one question they have. I will answer it in one line. Slot holds until Friday."
+- They say "thinking about it": "Close or clear: reply yes by Friday or I release the slot."
+- They ask for a discount: "Scope and start date stay the same. Price is [number]. Reply yes and the welcome goes out today."
+- After-hours reply: Use the phone-paste version. Do not wait until morning.
+
+Log after any reply:
+
+```
+Reply type: yes / no / question / stall / discount
+Line sent: ________
+Next date: ________
+```
+
 ## What to do if they reply
 
 - Yes, keep it: send the deposit link the same hour. "Confirmed. 50% deposit of [amount] holds the [date] start. Pay here: [link]. Due in 48 hours."
@@ -58,6 +75,17 @@ Phone-paste under 160 chars:
 ## If they stay silent
 
 Do not send a second version of the same email. On day 7 send the next nudge that names the calendar is closing. The day-3 message already asked the binary. Silence after that is the answer until day 7.
+
+Day-7 close line you can pre-write now:
+
+> Hi [name], releasing the [start date] slot for [project] today. Reply if timing changed and we can reopen next week.
+
+## Phone-only version (from your phone, under 3 minutes)
+
+1. Open Notes. Paste the phone nudge. Fill the two brackets.
+2. Open the email or message app. Send it.
+3. Set a phone reminder for day 7 with the close line already in the note.
+4. Close the apps. Do not check the thread again until the reminder fires.
 
 ## What still breaks when this only lives in your head
 
