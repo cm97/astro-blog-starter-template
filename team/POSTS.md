@@ -521,7 +521,7 @@ Image: https://buzzyfly.com/social/buzzyfly-scope-creep.jpg
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=scope-creep-image
 
-### cartoon-was-it-the-price | posted 2026-12-02, youtube id FzJVQMe9p5A (https://www.youtube.com/watch?v=FzJVQMe9p5A); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-was-it-the-price | posted 2026-12-02, youtube id FzJVQMe9p5A (https://www.youtube.com/watch?v=FzJVQMe9p5A); instagram tried 2026-12-25, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-was-it-the-price.mp4
 Title: Proposal quiet for a week? Don't guess the price, ask this
 Proposal sent. A week of quiet. Was it the price? The scope? The timing? So you guess, or you cut your price.
@@ -862,7 +862,7 @@ A week after the proposal and still no reply. Make it easy to answer. This is th
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-day7
 $49 once, no subscription.
 
-### cartoon-after-the-yes | youtube tried 2026-12-22, 2026-12-23 and 2026-12-24, 429 Too Many Requests 5 times, not uploaded (uploads list checked each time); ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-after-the-yes | youtube tried 2026-12-22 to 2026-12-25, 429 Too Many Requests 6 times, not uploaded (uploads list checked each time); ready | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-after-the-yes.mp4
 Title: New client said yes? Send this before you go quiet
 The client says yes. You go quiet to plan the work. By day 4 they're wondering if you're still on.
