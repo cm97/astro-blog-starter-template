@@ -630,7 +630,7 @@ The Buzzyfly Digital System's onboarding plan puts a mid-week check-in on day 7,
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-midweek-checkin
 $49 once. Browser app. No subscription.
 
-### rush-request-unpaid | ready | facebook: professional portfolio
+### rush-request-unpaid | posted 2026-12-25, id 1115192551682116_122155285347356277 | facebook: professional portfolio
 Image: none
 Client went quiet for two months. Invoice still unpaid. Now it's December and they need something rushed.
 
