@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-26 coder3: nothing to ship. No open BACKLOG item for a coder (0d is in PR #184; the weather/privacy item, 0b, 0e, 0h, 0i wait on the owner; the rest are owned or done). Checked: build, tsc, test:email, test:jobs, check:secrets green; 309 URLs, no broken internal links; 250 pages at 375px and 1280px incl. the new /invoice-checklist, no sideways scroll or console errors (PR #557) | - | owner: 0i (the $49 Stripe checkout text still describes an Excel download)
 2026-12-26 social-poster: posted just-checking-in (1115192551682116_122155466475356277) | - | -
 2026-12-26 design-mobile: (3) keyboard focus ring on blue CTAs — the global `:focus-visible` outline is accent blue, so on the accent-blue CTA pills (e.g. the top-chrome "Get the System · $price") the ring matched the button and barely separated from it (WCAG 2.4.11); added `box-shadow: 0 0 0 2px #fff` to the global focus rule in global.css for a white separator ring, visible on blue, invisible on light backgrounds, noted in DESIGN.md (PR #555) | everything else is clean at 375px/320px (no overflow, one h1/no skips, alt + control names fine, no real contrast fails); the hero `.btn-primary` already had its own black-outline focus, untouched; last week's run prepared this same fix but its PR never landed, so it shipped this week | -
 2026-12-26 Test team: 20/20 pass; fixed 1 outcome promise in a direct-pushed post; harness now covers /invoice-checklist | Stripe connector not signed in
