@@ -643,7 +643,7 @@ Don't discount the rush to win them back. If they pay, you've lost nothing.
 Need the reminder for that old invoice? Our free writer drafts it in 30 seconds. No sign-up.
 https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=rush-request-unpaid
 
-### just-checking-in | ready | facebook: professional portfolio
+### just-checking-in | posted 2026-12-26, id 1115192551682116_122155466475356277 | facebook: professional portfolio
 Image: none
 "Just checking in" gets ignored because there's nothing to answer.
 
