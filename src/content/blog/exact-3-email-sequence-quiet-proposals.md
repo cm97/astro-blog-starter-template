@@ -1,7 +1,7 @@
 ---
 title: "The Exact 3-Email Sequence That Closes or Releases Quiet Proposals"
 seoTitle: "Exact 3-Email Sequence for Quiet Proposals"
-description: "Send these three emails on day 3, 7, and 14 so a silent proposal either moves to yes or frees your calendar. No rewriting."
+description: "Send these three emails on day 3, 7, and 14 to ask a silent proposal for a yes or a no, or free your calendar. No rewriting."
 category: follow-up
 pubDate: Dec 25 2026
 updatedDate: Dec 25 2026
