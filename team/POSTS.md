@@ -673,12 +673,12 @@ The Buzzyfly Digital System's onboarding plan puts the intake questions on day 0
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-intake-questions
 $49 once. Browser app. No subscription.
 
-### first-two-weeks | ready | facebook: professional portfolio
+### first-two-weeks | posted 2026-12-27, id 1115192551682116_122155645587356277 | facebook: professional portfolio
 Image: none
 New client, week two, and they've gone a bit quiet. Then: "When will we start seeing results?"
 
 That question usually means they don't know what's happening. Give the first two weeks a shape:
-Day 1: kickoff, goals and who approves what, in writing.
+Day 3: the kickoff call, then goals and who approves what, in writing.
 Day 5: confirm the first delivery date.
 Day 7: a short check-in. What's done, what's next, what you need from them.
 Day 10: show them the first piece of work, even a small one.

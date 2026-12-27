@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-27 social-poster: posted first-two-weeks (1115192551682116_122155645587356277); kickoff line changed from day 1 to day 3 to match the app's onboarding plan | - | -
 2026-12-27 Test team: 20/20 pass; fixed a "day-10 close" app claim in 2 post product cards | Stripe connector not signed in
 2026-12-27 SECURITY: fc16b03 went to main without a PR.
 2026-12-26 video-poster: YouTube cartoon-after-the-yes not uploaded, 429 Too Many Requests again (7 over 5 days; newest upload still SAMqZ-9jjvA from 12-18, uploads list checked first); Instagram cartoon-was-it-the-price "still processing" twice more, not live (4 tries over 2 days, so marked blocked for instagram; newest media still 18352942348285065 from 12-22, checked before and after); Facebook skipped (social-poster posted today, #556) | both accounts have now refused every video for 4 to 5 days, so this is an account or connection limit, not the files | owner: check YouTube Studio (Gelly S) for an upload limit or notice, and try posting one Reel by hand in the Instagram app to see if it processes
