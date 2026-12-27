@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-27 developer: nothing shipped to the site. Health: last 10 Deploy runs green; /, /store, /blog, /jobs, /api/health 200 (/app 402 is the paywall), /api/health all true, /jobs shows 5 of 100 Jobicy jobs (paywall preview); build, tsc and all 7 test suites pass; only the 4 allowed Stripe links, no banned items, owner email not on any built page; open team/* PRs #275 and #165 green; the 3 posts changed since 12-26 end on the $49 link or /store | nothing open on the site priorities; still no owner word after the 12-24 funding date | owner: say whether the project continues; confirm the 11-25 Stripe orders; sign the Stripe connector in; review #200 and #184; route Grok pushes through PRs
 2026-12-27 social-poster: posted first-two-weeks (1115192551682116_122155645587356277); kickoff line changed from day 1 to day 3 to match the app's onboarding plan | - | -
 2026-12-27 Test team: 20/20 pass; fixed a "day-10 close" app claim in 2 post product cards | Stripe connector not signed in
 2026-12-27 SECURITY: fc16b03 went to main without a PR.
