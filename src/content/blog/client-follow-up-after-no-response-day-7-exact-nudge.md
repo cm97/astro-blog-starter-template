@@ -8,7 +8,7 @@ category: "sales"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Day-7 nudge, day-3, day-10 close, onboarding and weekly reset so the process still exists on the weeks you are slammed. One-time."
+featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Day-3, day-7 and day-14 proposal follow-ups, the onboarding plan and the weekly reset so the process still exists on the weeks you are slammed. One-time."
 ---
 
 You sent the proposal. Day 3 bump went out. Still nothing. Now it is day 7. The start date you named is still on the calendar. Every morning you check the thread and rewrite a softer version in your head. Silence at day 7 is not a maybe. It is a file that needs one exact next message so the date stays real or gets released.
