@@ -4,10 +4,10 @@ seoTitle: "20-Minute Weekly Reset: Quiet Proposal + Late Invoice"
 description: "Exact 20-minute Monday reset for solo operators when one proposal is quiet and one invoice is late. Clear the cash first, then the rest."
 pubDate: 2026-12-22
 category: systems
-featuredProductTitle: "Complete Business Bundle"
-featuredProductPrice: "$97"
-featuredProductUrl: "https://buy.stripe.com/bJeeVf3WU1sOgri5BsaVa08"
-featuredProductDescription: "Full set of browser apps and templates for onboarding, follow-ups, weekly reset, proposals and scope. One-time. Opens after purchase."
+featuredProductTitle: "Buzzyfly Digital System"
+featuredProductPrice: "$49"
+featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
+featuredProductDescription: "Browser app that shows who to follow up with today, fills the email, and runs the 20-minute Monday reset so quiet proposals and late invoices do not sit until Friday. One-time."
 ---
 
 Monday starts and two things are already late: a proposal you sent last week that has gone quiet, and an invoice that was due last Friday. Everything else feels urgent. The quiet proposal is money you already did the work to ask for. The late invoice is money that is already earned. Both die if you open email first and start answering new messages.
@@ -121,8 +121,6 @@ Hi [Name], deposit landed [date]. Kickoff ready once intake is back: [link]. For
 
 You open email, see a new request, answer it, and the quiet proposal and late invoice stay unsent. By Wednesday the proposal feels awkward to chase and the invoice feels too late to mention. Cash that was already earned or already asked for sits until next week.
 
-A note you have to remember to open still requires memory. The $97 Complete Business Bundle includes the browser apps for Today (who to follow up with), the 10-step onboarding plan, the weekly reset timer, and the filled emails so the Monday list does not live in your head. One-time. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+A note you have to remember to open still requires memory. The $49 Digital System puts the due follow-ups on Today, fills the client name and project, and keeps the 10-step onboarding plan and the 20-minute Monday reset in the same browser app, so the Monday list does not live in your head. One-time. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
-[Get the Complete Business Bundle — $97](https://buy.stripe.com/bJeeVf3WU1sOgri5BsaVa08)
-
-Or the $49 Digital System alone: [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
+[Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
