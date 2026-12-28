@@ -958,3 +958,9 @@ Usually it's a new bookkeeper or a new approval step, not a problem with you.
 
 Buzzyfly has invoice reminders ready for 1 day, 1 week and 2 weeks late, written for you to copy and send. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=call-before-fee
+
+### discount-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-discount.jpg
+"Can you do it for less?" Keep your price and change the scope instead. The Buzzyfly Digital System has a ready reply: it thanks the client, restates the price for the scope in the proposal, and offers to take something out for a lower price. Name and project are filled in, and you send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=discount-image
