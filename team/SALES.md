@@ -74,7 +74,9 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | pause-for-late-payer, retainer-invoice-first | Facebook queue (POSTS.md, added 2026-12-23) | not posted yet | - | - | - |
 | texted-changes, after-project-image | Facebook: professional portfolio | 2026-12-23, 2026-12-24 | ? | ? | ? |
 | no-sorry-reminder, new-year-check-in | Facebook queue (POSTS.md, added 2026-12-25) | not posted yet | - | - | - |
-| Community replies R1 to R102 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| rush-request-unpaid, just-checking-in, first-two-weeks | Facebook: professional portfolio | 2026-12-25..27 | ? | ? | ? |
+| split-the-late-invoice, call-before-fee | Facebook queue (POSTS.md, added 2026-12-28) | not posted yet | - | - | - |
+| Community replies R1 to R107 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-12-14) | YouTube Shorts, Instagram Reels | 2026-12-07 to 12-14 | YouTube channel: 388 views total, 34 videos, 0 subscribers. D1 funnel_daily youtube rows: every upload day shows the same 2 /demo views, 3 /store views and 1 buy_click for that day's utm_campaign within minutes of upload (12-08..12-14, incl. today), so these look like link checks by a crawler, not people; count as 0 real. Facebook: /store 9 (12-10), /overdue-invoice-email 6 (12-11). Instagram: no new Reel live since 11-25, no insights | see left | 0 real | 0 |
@@ -195,6 +197,11 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L100 | 2026-12-24 | [r/web_design](https://www.reddit.com/r/web_design/comments/1yssrho/how_do_you_simplify_the_revision_process_with/) | "How do you simplify the revision process with website clients? ... I haven't figured out the best way for clients to get their revision notes to me" | hot | R100 | draft, owner posts |
 | L101 | 2026-12-21 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yq30wu/i_logged_every_deck_i_built_in_4_years_and_i_am/) | "I logged every deck I built in 4 years ... client, pages, hours, rate, how many rounds of changes, did they pay late ... I kept feeling busy and broke at the same time" | warm | R101 | draft, owner posts |
 | L102 | 2026-12-23 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yrrg2q/your_greeting_cards/) | "do you send Christmas greetings (cards or digital) to your clients? I feel like I'm so exhausted of being creative for everyone else" | warm | R102 | draft, owner posts |
+| L103 | 2026-12-28 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yvkksh/a_client_invoice_is_overdue_and_now_three_of_our/) | "A client invoice is overdue and now three of our own payments are getting pushed back ... the work was comple[ted]" | hot | R103 | draft, owner posts |
+| L104 | 2026-12-27 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yuqavo/how_do_you_handle_good_longterm_customers_who/) | "How do you handle good long-term customers who start paying late? ... Reminder emails, late fees, switching to deposits, or just picking up the phone?" | hot | R104 | draft, owner posts |
+| L105 | 2026-12-27 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yuyyc7/how_do_you_stop_reentering_job_details_for/) | "I keep copying same client/job info from quote to invoice and chasing unpaid ones. What simple system do you use?" | hot | R105 | draft, owner posts |
+| L106 | 2026-12-26 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yucc2r/annoying_clients_pay_full_price_nice_ones_get_a/) | "annoying clients pay full price. nice ones get a $5k job for $2k ... plus extra stuff they never asked for" | warm | R106 | draft, owner posts |
+| L107 | 2026-12-26 | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yudjaz/theres_no_way_to_deal_with_trashy_clients_who/) | "a very trashy client who set an unrealistic workload for me, I had to quit the job" (then left a bad review) | warm | R107 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -1000,6 +1007,46 @@ It's warm, it takes two minutes per client, and it reminds them you're there rig
 
 Best two to post first this round: **R98** (a ready three-step reminder ladder, the same schedule as the app's invoice reminders) and **R100** (a concrete revision process for a small agency).
 
+### Draft replies, round 20 (team A, role 4, 2026-12-28)
+
+Found 2026-12-28 with the Reddit search provider (scrapecreators, 6 credits), past week only,
+dates from each post's created time. Same limits: snippets only, the owner checks each thread
+and the sub's rules. No links on Reddit. Skipped: "how do I get my first client" posts (many
+this week), vendor research posts about invoice tools, and Upwork platform complaints.
+
+**R103 (L103, a large client invoice overdue, and your own payments slipping because of it).**
+Two moves today, one on each side:
+1. With the client, be direct and give them a date: "Invoice [#] for [amount] was due on [date]. Can you confirm when it will be paid? If it helps, we can split it into two payments, with the first by [date]." Offering a split often gets money moving faster than waiting for the full amount.
+2. With your own suppliers, call before the due date, not after: "We're waiting on a late client payment. Can we pay [half] now and the rest by [date]?" Most suppliers prefer a call and a plan to silence.
+Then, for next time: deposits or milestone billing on big jobs, so one late client can't hold up three of your bills.
+
+**R104 (L104, good long-term customers who start paying 2 to 3 weeks late).**
+Start with a call, not a fee. Something has usually changed on their side (a new bookkeeper, cash flow, an approval step):
+"Hi [name], I noticed the last couple of invoices came in a few weeks late. Has something changed with your payment process? Happy to adjust the invoice date or send them to someone else if that helps."
+If it keeps happening, move them to a shorter cycle (invoice on delivery, due in 14 days) or to automatic card payments. Late fees work best written into new terms from a set date, not sprung on a client you like.
+
+**R105 (L105, re-entering job details from quote to invoice, and chasing unpaid ones).**
+Most invoicing tools (Wave, Zoho Invoice, QuickBooks, Square) can turn a quote into an invoice in one click, so you only enter the job once. Pick one that does that. For the chasing:
+- Set up automatic reminders in the same tool: on the due date, 7 days late, 14 days late.
+- Keep one short list of who owes what and when you'll next follow up, and check it every Monday.
+- Have your three reminder emails written once, so a chase takes a minute, not a fresh email each time.
+The goal is one place for each job, plus one day a week when you look at what's unpaid.
+
+**R106 (L106, nice clients get big discounts and extras, annoying ones pay full price).**
+It happens because the nice ones make it feel safe to give. Two fixes that keep the warmth without the losses:
+- Quote everyone from the same price list. If you want to give a nice client something, make it visible: "I've included [extra] at no charge this time." They notice and value it, and it doesn't quietly become the new normal.
+- Before you add anything they didn't ask for, ask yourself whether you'd bill for it. If yes, offer it as an option: "I could also do [X] for [price]. Want me to add it?"
+Your nice clients would almost certainly pay the full price. They're nice, after all.
+
+**R107 (L107, Upwork client with an unrealistic workload, then a bad review after you quit).**
+Sorry, that's frustrating after six years at 100%. A few things that help:
+- Reply publicly to the review, briefly and calmly: "The scope grew well past the original contract, so I ended it. I wish the client well." Future clients read the replies more than the review itself.
+- Ask Upwork support whether it breaks the feedback rules (for example, if it's retaliation over a refund or a dispute). They do sometimes remove those.
+- One review in six years won't sink your profile. Your history does more for you than one bad review does against you.
+For next time: when the workload starts growing, put it in writing in Upwork messages ("That's beyond the agreed scope. I can do it as a new milestone for [price]") before it gets to the point of quitting.
+
+Best two to post first this round: **R104** (a kind, practical answer for the most common late-payment case) and **R105** (exactly the one-list and reminder routine the app runs).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -1065,6 +1112,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-23:** 0 businesses added. Questions answered above (L92 to L97). No cold notes drafted.
 
 **2026-12-25:** 0 businesses added. Questions answered above (L98 to L102). No cold notes drafted.
+
+**2026-12-28:** 0 businesses added. Questions answered above (L103 to L107). No cold notes drafted.
 
 ## Partners
 
@@ -1513,9 +1562,16 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Busy and broke even though I'm faster." Price per deliverable with rounds included, not per hour.
 - "Do I send holiday greetings to clients?" Post idea: new-year-check-in (POSTS.md). A short personal email in the first week of January.
 
+### Added 2026-12-28 (from L103 to L107)
+- "A client's late payment is making me late on my own bills." Post idea: split-the-late-invoice (POSTS.md). Offer the client a split, and call your own suppliers before the due date.
+- "A good long-term client started paying late." Post idea: call-before-fee (POSTS.md). Ask what changed before adding a fee.
+- "I re-enter job details from quote to invoice." Turn quotes into invoices in one tool, with automatic reminders.
+- "Nice clients get discounts and extras." Quote everyone from one price list, and make any free extra visible.
+- "Upwork client set an unrealistic workload, then left a bad review." Reply briefly and calmly, and put scope changes in writing.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-25): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-28): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg

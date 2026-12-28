@@ -933,3 +933,28 @@ Two minutes per client, and it lands right when they're planning the year.
 
 The Buzzyfly Digital System puts a 30-day check-in on your Today list after every project, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=new-year-check-in
+
+### split-the-late-invoice | ready | facebook: professional portfolio
+Image: none
+One big client pays late, and suddenly you're late on your own bills.
+
+Two emails today:
+To the client: "Invoice [#] was due on [date]. Can you confirm when it will be paid? If it helps, we can split it into two payments, the first by [date]."
+To your own supplier, before the due date: "We're waiting on a late client payment. Can we pay half now and the rest by [date]?"
+
+A split often gets money moving faster than waiting for the full amount.
+
+Want the client email written for you? Our free reminder writer drafts it in 30 seconds. No sign-up.
+https://buzzyfly.com/overdue-invoice-email?utm_source=facebook&utm_medium=social&utm_campaign=split-the-late-invoice
+
+### call-before-fee | ready | facebook: professional portfolio
+Image: none
+Your best long-term client has started paying two or three weeks late. Don't reach for a late fee yet.
+
+Ask first:
+"I noticed the last couple of invoices came in a few weeks late. Has something changed with your payment process? Happy to send them to someone else if that helps."
+
+Usually it's a new bookkeeper or a new approval step, not a problem with you.
+
+Buzzyfly has invoice reminders ready for 1 day, 1 week and 2 weeks late, written for you to copy and send. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=call-before-fee
