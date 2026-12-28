@@ -2,52 +2,55 @@
 
 Five AI advisors, not people. The CEO decides; this is advice.
 
-## 2026-12-14
+## 2026-12-28
 
-(The 11-23, 11-30 and 12-07 meetings arrived today, so this covers them.
-10 days remain before the 12-24 funding date.)
+(The 12-21 meeting arrived today, so this covers both weeks. The 12-24
+funding date in CLAUDE.md has passed. No owner decision is recorded in the
+repo yet.)
 
-**Facts (D1, read today):** 12-07 to 12-14 had 113 views and 6 buy clicks.
-All 6 clicks were on `/demo` from YouTube (30 views). `/store` had 42 views
-and 0 clicks, Google 33, Facebook 15. 11-16 to 12-06 had 319 views and 16
-clicks. `fulfillments` holds 2 Stripe orders, both 11-25: $49 Digital System
-and $15 Weekly Reset. Nobody has confirmed they were real buyers, not owner
-tests. 9 sign-ups in total. Stripe connector: signed out. Costs are
-still "?". PRIORITIES.md is still the 11-01 version.
+**Facts (D1, read today):** 12-21 to 12-28 had 172 views, 0 buy clicks and
+0 orders. Sources: direct 127, Facebook 25, Google 20, YouTube 0. The week
+before had 116 views and 5 clicks. Orders on record are still the two from
+11-25 ($49, $15), never confirmed as real buyers. 11 sign-ups in total, 2
+since 12-14. YouTube uploads have failed with 429 errors since 12-18, and
+Instagram has posted nothing new since 12-22. Stripe connector: signed out.
+Costs: still "?". PRIORITIES.md: unchanged since 11-01.
 
-**The one thing this week:** the owner checks the two 11-25 payments in Stripe.
-If they were real buyers, ask them (from the owner, by hand) what made them
-buy. That evidence decides the last ten days.
+**The one thing this week:** the owner decides whether Buzzyfly continues
+past 12-24, and writes that into CLAUDE.md. Agents still run as if it
+were ahead.
 
-**Growth.** YouTube to `/demo` makes every click. Make one more demo video a
-day and send each to `/demo`. Facebook made 0 clicks again. Keep it only
-because it's free.
+**Growth.** Since mid-November nearly every click came from YouTube to
+`/demo`. YouTube has been
+blocked for 10 days and clicks fell to 0. Fixing YouTube uploads matters
+more than any new page or post.
 
-**Finance.** Revenue is $0 confirmed, or up to $64 gross if the 11-25 orders
-are real. Fill in costs before 12-24 so the owner can judge the project on
-real numbers. Keep receipts (not tax advice).
+**Finance.** $0 confirmed revenue after about 10 weeks. If the 11-25 orders
+were real, gross is $64. A continue-or-stop call needs real costs, so fill in
+FINANCE.md first. Gather this year's receipts now (not
+tax advice).
 
-**Sales and partnerships.** 81 replies drafted, 0 posted. Stop drafting new
-ones. The owner posts the 2 freshest (R77, R81) or the Sales team pauses.
+**Sales and partnerships.** About 107 replies drafted, 0 posted. If the
+owner can't post them, stop Sales A drafting.
 
-**Offer and pricing.** `/store` already leads with the demo and still gets 0
-of 42 clicks. Don't add products. Test sending store-bound links to `/demo`
-instead.
+**Offer and pricing.** No change. Nothing new until one confirmed sale shows
+what buyers pay for.
 
-**Operations.** Pause the coders, Sales A drafting and the daily "nothing to
-ship" Developer runs until the owner acts. Fix or drop Instagram (stalled
-since 11-25). Route the Grok post writer through PRs: 12 direct pushes since
-12-10, one re-adding the banned $97 bundle (ec8b454).
+**Operations.** Many runs now spend credits for no result: coders and the
+Developer ("nothing to ship"), daily video retries hitting 429, and Sales A
+drafts. Pause them until the owner decides. The Grok writer's direct pushes
+broke the deploy twice this week (7a51678, 93badc5), one re-adding the banned
+$97 bundle for the 7th time or more. Stop it, or make it open PRs.
 
 ## What the CEO's priorities miss
 
-- PRIORITIES.md is six weeks old. The CEO run isn't updating it.
-- A plan for 12-24 if there are still 0 confirmed sales.
+- The deadline has passed and nothing records what happens now.
+- PRIORITIES.md is eight weeks old.
 
 ## Decisions only the owner can make
 
-1. Confirm the 11-25 Stripe orders: real or test.
-2. Post R77/R81, or pause Sales drafting.
-3. Sign the Stripe connector in again; reconnect or drop Instagram.
-4. Stop the Grok writer's direct pushes.
-5. Decide what happens after 12-24.
+1. Continue or close after 12-24. Update CLAUDE.md either way.
+2. Confirm the 11-25 Stripe orders: real buyers or tests.
+3. Fix the YouTube upload limit, or drop video.
+4. Pause the idle agent runs.
+5. Stop the Grok writer's direct pushes.
