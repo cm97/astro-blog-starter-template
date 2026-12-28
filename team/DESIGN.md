@@ -11,7 +11,16 @@ match or update this file in the same PR — never let them drift.
   gradient; the UI token is the flat `#2337ff` above.)
 - Accent orange (logo wings): `#ffd166` → `#ff7a18`. Use sparingly for highlights.
 - Text tokens (RGB triplets): `--black` `15, 18, 25` (near-black `#0f1219`),
-  `--gray` `96, 115, 159`, `--gray-dark` `34, 41, 57`, `--gray-light` `229, 233, 240`.
+  `--gray` `89, 106, 148` (#596a94), `--gray-dark` `34, 41, 57`, `--gray-light` `229, 233, 240`.
+  **`--gray` is the muted / secondary text color.** At its new value it clears
+  WCAG AA (4.5:1) for normal text on white (5.4:1) *and* on the site's tinted
+  surfaces — the body gradient and the `--gray-light` chips/cards (~4.8:1). The
+  old `96,115,159` passed on white (4.7:1) but failed on those tints (~4.3:1),
+  which is why footer text and the post date had to be patched to `--gray-dark`
+  one surface at a time. Darkening the token fixes all ~68 muted-text uses at
+  once; the five low-opacity `rgba(var(--gray), …)` shadow uses shift
+  imperceptibly. Dark mode overrides `--gray` to `160,170,198` in
+  `startpage.css`, so this light-mode change does not touch it. (Shipped 2026-12-28.)
 - Font: **Atkinson** (self-hosted, `/fonts/atkinson-*.woff`, `font-display: swap`).
   No new font families — Atkinson is the one typeface. Big, confident headlines;
   calm body text.
@@ -66,10 +75,18 @@ match or update this file in the same PR — never let them drift.
 The Design Lead adds page and component specs here.
 - **Backlog for the Design Lead (next runs):** extract the repeated primary-CTA
   pill into one shared `.btn-primary` token/class in global styles so `/`,
-  `/store` and components stop duplicating it; audit heading contrast of
-  `--gray` on white (AA for large text only).
+  `/store` and components stop duplicating it. (The recurring `--gray`-on-tinted
+  contrast item is now resolved at the token level — see 2026-12-28 below.)
 
 Reviews:
+- 2026-12-28 (Design Lead): darkened the `--gray` text token from `96,115,159`
+  to `89,106,148` so muted/secondary text clears WCAG AA on the tinted surfaces,
+  not just on white. This resolves the recurring item that Mobile & Access had
+  been patching one surface at a time (footer 11-28, post date 12-05). Verified
+  color-only: `/`, `/store` and a blog post are pixel-identical in layout at
+  375px and 1280px before/after, with the only pixel changes being muted text
+  getting slightly darker; dark mode is overridden separately and unaffected.
+  Global token change in `src/styles/global.css`.
 - 2026-12-26 (Mobile & Access): strengthened the global keyboard focus ring.
   The global `:focus-visible` outline is the accent blue; on the accent-blue
   CTA pills (e.g. the top-chrome "Get the System · $price") the ring was the
