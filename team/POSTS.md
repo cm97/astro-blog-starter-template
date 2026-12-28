@@ -686,7 +686,7 @@ Day 10: show them the first piece of work, even a small one.
 The Buzzyfly Digital System puts each of these steps on your Today list, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
 https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=first-two-weeks
 
-### ai-feedback-list | ready | facebook: professional portfolio
+### ai-feedback-list | posted 2026-12-28, id 1115192551682116_122155868409356277 | facebook: professional portfolio
 Image: none
 New kind of scope creep: the client pastes a 20-point AI feedback list, and every bullet reads like a requirement.
 
