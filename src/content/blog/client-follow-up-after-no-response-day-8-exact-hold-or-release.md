@@ -1,13 +1,13 @@
 ---
 title: "Client Follow-Up After No Response: Exact Day 8 Hold or Release"
-seoTitle: "Client Follow-Up After No Response Day 8 Exact Hold or Release"
-description: "Paste-ready day-8 email when a proposal stays silent after the day-7 nudge. Forces a yes or frees the calendar before the hold expires."
+seoTitle: "Day 8 Proposal Follow-Up: Hold or Release"
+description: "Paste-ready day-8 email when a proposal stays silent after the day-7 nudge. Asks for a clear yes or frees the calendar before the hold expires."
 pubDate: 2026-12-28
 category: "sales"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Day-3, day-7, day-8 and day-14 proposal follow-ups, the onboarding plan and the weekly reset so the process still exists on the weeks you are slammed. One-time."
+featuredProductDescription: "Browser app that shows who to follow up with today and drafts the email. Day-3, day-7 and day-14 proposal follow-ups, the onboarding plan and the weekly reset, with each email written for you to copy and send. One-time."
 ---
 
 You sent the proposal. Day 3 bump went out. Day 7 nudge went out. Still nothing. Now it is day 8. The start date you named is still blocked on the calendar. Every morning you open the thread, rewrite a softer version in your head, and close it again. Silence at day 8 is not more thinking time. It is a file that needs one exact next message so the date stays real or gets released today.
@@ -124,6 +124,6 @@ Next action: day 10 close / onboarding opened / closed
 
 You can paste it today. It works until a slammed Thursday. Then the day-8 file sits, the start date stays blocked, and by Friday you have already started work for someone else because the silence felt safer than sending the email.
 
-The day-3, day-7, day-8 and day-14 proposal follow-ups and the 20-minute Monday reset live inside the Buzzyfly Digital System so the quiet proposal still gets the next message when delivery is on fire. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The day-3, day-7 and day-14 proposal follow-ups and the 20-minute Monday reset live inside the Buzzyfly Digital System, with each email written for you to copy and send. The day-8 hold email above is yours to add. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
