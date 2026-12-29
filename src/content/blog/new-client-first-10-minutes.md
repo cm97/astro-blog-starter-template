@@ -2,7 +2,7 @@
 title: "New Client Just Signed? Do This in the First 10 Minutes"
 description: "Exact sequence to run the moment a new client pays — welcome email, intake form, kickoff agenda, and calendar hold — so onboarding does not live in your head."
 pubDate: "Oct 16 2026"
-updatedDate: "Dec 04 2026"
+updatedDate: "Dec 29 2026"
 category: "onboarding"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -161,6 +161,24 @@ New clients are where free work starts. Lock these three before the laptop close
 3. Day-2 nudge already on the calendar with the text filled. Unscheduled nudges die.
 
 If any of those three is missing, the first week is already leaking money.
+
+## Tie the first 10 minutes to Monday so week two is not silence
+
+The 10-minute sequence ends the moment the laptop closes. Week two dies unless the new client is already on the Monday reset sheet.
+
+Before you close the payment window, add one line to next Monday’s Still open row:
+
+```
+New client [Name] — day-2 intake or day-7 hold due: ________
+```
+
+On Monday, open the same note. Confirm the intake landed or send the nudge. Confirm the day-7 block still exists. Move the line to Done only after both are true.
+
+If the intake is still blank on Monday, the reset becomes the day-2 or day-4 nudge. Do not invent a new email. Use the one already written.
+
+Phone paste for the Monday line:
+
+> New: [Name] intake due [date]. Kickoff [time]. Day-7 hold set.
 
 ## What still breaks when this lives only in your head
 
