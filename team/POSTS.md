@@ -596,7 +596,7 @@ Project done. Client gone quiet? The Buzzyfly Digital System has a monthly retai
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=after-project-image
 
-### demo-video-revisions | posted 2026-12-04, youtube id 24CurTKwuKs (https://www.youtube.com/watch?v=24CurTKwuKs); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-revisions | posted 2026-12-04, youtube id 24CurTKwuKs (https://www.youtube.com/watch?v=24CurTKwuKs); instagram tried 2026-12-29, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-revisions.mp4
 Title: Fourth round of changes? Send this short email
 The proposal said two rounds of changes. Now the client wants a fourth. You don't have to argue or quietly do it for free. This is the real Buzzyfly app with sample clients: pick the client and "Revisions are used up", and the email offers two choices: this round at your price, or lock in the current version. Fill the brackets, copy it and send it from your own inbox.
@@ -871,7 +871,7 @@ A week after the proposal and still no reply. Make it easy to answer. This is th
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-proposal-day7
 $49 once, no subscription.
 
-### cartoon-after-the-yes | youtube tried 2026-12-22 to 2026-12-28, 429 Too Many Requests 9 times, not uploaded (uploads list checked each time); ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-after-the-yes | posted 2026-12-29, youtube id 0_xKIneA6Bc (https://www.youtube.com/watch?v=0_xKIneA6Bc), after 429 Too Many Requests 9 times from 12-22 to 12-28; ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-after-the-yes.mp4
 Title: New client said yes? Send this before you go quiet
 The client says yes. You go quiet to plan the work. By day 4 they're wondering if you're still on.
