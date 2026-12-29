@@ -1,13 +1,14 @@
 ---
 title: "Exact Post-Holiday Monday Pipeline Restart Checklist"
 seoTitle: "Post-Holiday Monday Pipeline Restart Checklist"
-description: "5-step checklist to restart quiet proposals and late invoices the first Monday after the holidays. Paste the exact email."
+description: "12-minute checklist to restart quiet proposals and late invoices the first Monday after the holidays. Paste the exact email."
 pubDate: 2026-12-27
+updatedDate: 2026-12-29
 category: "systems"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Onboarding, weekly planning, and follow-ups as checklists you run in 20 minutes — so the process still exists on the weeks you are slammed."
+featuredProductDescription: "Browser app that shows who to follow up with today and fills in the email, plus a 10-step onboarding plan and a 20-minute Monday reset. One-time."
 ---
 
 The holidays ended. Your inbox has quiet proposals from December, invoices that went late while everyone was offline, and clients who said they would decide after the break. Monday arrives and you open the same threads you left on December 20. You rewrite a soft check-in in your head for twenty minutes and send nothing. The pipeline does not restart by itself.
@@ -24,6 +25,20 @@ This is the exact 12-minute restart you run the first Monday back. No new tools.
 
 If any list is longer than the cap, stop and park the extras. A longer list is how the restart dies by 10am.
 
+```
+Post-holiday restart [date]:
+Quiet proposals (pre-Dec 20):
+1) ________ sent ________ → next: reply by Friday / close
+2) ________
+Parked: ________
+Late invoices:
+1) ________ amount $________ due ________ → next: pay by ________
+January pickup:
+1) ________ said ________ → next: confirm by ________
+Total late dollars: $________
+Next sweep: Friday
+```
+
 ## Exact email for the quiet December proposal
 
 Subject: Still open for a January start?
@@ -38,6 +53,10 @@ Subject: Still open for a January start?
 
 Send it before 11am. One sitting. Do not rewrite it.
 
+Phone-paste under 160 characters:
+
+> Checking in on the [project] proposal. January window open through Friday, then released. One line yes or release?
+
 ## Exact note for the late invoice
 
 Subject: Invoice [number] — still open
@@ -49,6 +68,50 @@ Subject: Invoice [number] — still open
 > [Your name]
 
 No apology. No “I know it was the holidays.” The due date is the record.
+
+## Exact replies if they answer the restart email
+
+- **Yes / send deposit:** “Deposit link is in the next email. Kickoff holds at [date].” Then open the onboarding checklist the same hour.
+- **Still thinking / more time:** “Understood. Yes by end of day Friday or I release the slot.” Then stop. No second extension.
+- **Want different scope or price:** “Full scope stays [original price]. Or we cut [item] and the price is [lower]. Which one?” No middle discount.
+- **No / not now:** “File closed. Start date released. Reply if it opens again later.” Mark closed.
+- **Invoice paid:** Mark paid in the log. Move any related proposal to closed if it was the blocker.
+
+## Extra concrete steps that keep the restart from dying by Thursday
+
+1. Put a 12-minute calendar block titled “Post-holiday restart — do not move” for the first Monday back. If it is not protected, delivery eats it.
+2. Cap the working list at five proposals + three invoices. A sixth means you park the oldest quiet proposal before you send anything.
+3. Write the Friday close date on the calendar the same minute each email leaves. Unscheduled checks become silence.
+4. Screenshot the sent email into the restart note. Sent mail is not a system.
+5. If a new enquiry arrives during the restart, park it with: “Got it. Finishing the January restart first. Reply by tomorrow with the next step.”
+6. After any yes, add the new client to next Monday’s “Still open” row the same hour the deposit clears. Onboarding starts when money lands.
+7. At Friday close, move every no-reply from the restart block to parked. Write the release date.
+8. Phone-only: dictate the filled emails into Notes, paste, send, set the Friday reminder, close the apps. Do not reopen the full inbox.
+9. Pre-write both the proposal check and the invoice note in the same note the night before. Monday morning is paste, not draft.
+10. If three people reply yes the same day, run only Day 0 onboarding for each. Park the rest until the next Monday reset.
+11. Log total late invoice dollars at the bottom of the block. If it is still open Friday, that becomes next Monday’s first priority.
+12. Never add a discount line inside the restart emails. Original price and original scope stay the record.
+
+## Fill-in after every restart send
+
+```
+Emails sent: ________ (time)
+Friday close reminder set: yes / no
+Log filled: yes / no
+Screenshots saved: yes / no
+Yes replies so far: ________
+Late dollars still open: $________
+```
+
+## Phone-only version (8 minutes from your phone)
+
+Same emails. Smaller screen.
+
+1. Open Notes. Paste the restart block above. Fill the blanks for the three oldest quiet proposals and two oldest late invoices.
+2. Open email. Send the matching email. Fill name, project, date, amount only.
+3. Set a phone reminder for Friday morning: “Close or free the January slots.”
+4. Screenshot the sent messages into the note.
+5. Close the apps. Do not reopen the threads until Friday.
 
 ## What you do the minute the emails leave
 
