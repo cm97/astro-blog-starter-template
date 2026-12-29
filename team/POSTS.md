@@ -973,3 +973,13 @@ Image: https://buzzyfly.com/social/buzzyfly-discount.jpg
 "Can you do it for less?" Keep your price and change the scope instead. The Buzzyfly Digital System has a ready reply: it thanks the client, restates the price for the scope in the proposal, and offers to take something out for a lower price. Name and project are filled in, and you send it yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=discount-image
+
+### cartoon-awkward-reminder | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-awkward-reminder.mp4
+Title: Invoice due yesterday and too awkward to ask? Send this
+The invoice was due yesterday and asking feels awkward. Four drafts of "so sorry to bother you" later, it's still not sent.
+
+The Buzzyfly Digital System puts "Invoice is 1 day overdue" on your Today list, already written: a quick reminder that it was due, and when is it scheduled to be paid. You copy it and send it from your own inbox.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-awkward-reminder
+$49 once. Browser app. No subscription.
