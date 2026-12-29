@@ -60,7 +60,7 @@ const GOOD = [
 			.verdict { border-radius: 10px; padding: 0.8em 1em; font-size: 0.95em; line-height: 1.5; background: #fff1d6; color: #6b4600; margin: 0 0 0.8em; }
 			.verdict[data-tone="ok"] { background: #e3f5ea; color: #1d5c36; }
 			.missing { font-size: 0.92em; line-height: 1.5; padding-left: 1.2em; margin: 0 0 1em; color: rgb(var(--gray-dark)); }
-			.missing li { margin-bottom: 0.25em; }
+			.missing :global(li) { margin-bottom: 0.25em; }
 			.reset { min-height: 44px; padding: 0.5em 1em; border-radius: 999px; border: 1px solid rgb(var(--gray-light)); background: #fff; font: inherit; font-weight: 700; cursor: pointer; }
 			.reset:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 			.after { max-width: 640px; margin: 0 auto 2.5em; }

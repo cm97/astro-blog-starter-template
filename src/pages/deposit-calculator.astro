@@ -1,0 +1,199 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import ProductCallout from "../components/ProductCallout.astro";
+
+// Free tool: splits a project price into a deposit and the payments after it,
+// and writes the payment-terms line to paste into a proposal. Sales finding
+// (team/SALES.md, L9 to L14): "How should clients pay me?" (deposit, payment
+// link, due date). The offer copy names only the app's real onboarding step
+// "Confirm the deposit is paid" (src/data/appContent.ts, day 1).
+// Nothing typed here is saved or sent. No network calls.
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Freelance Deposit Calculator (Free): Deposit and Payment Schedule — Buzzyfly"
+			description="Split a project price into a deposit and the payments after it, and get the payment-terms line to paste into your proposal. Free, no sign-up, nothing leaves your browser."
+		/>
+		<style>
+			main { width: 960px; }
+			.hero { text-align: center; padding: 1.5em 0 1em; }
+			.hero h1 { font-size: clamp(1.7em, 5vw, 2.5em); line-height: 1.15; margin: 0 0 0.35em; }
+			.hero p { color: rgb(var(--gray-dark)); max-width: 620px; margin: 0 auto; line-height: 1.6; }
+			.privacy { font-size: 0.85em; color: rgb(var(--gray)); margin-top: 0.6em; }
+			.tool { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5em; margin: 1.5em 0 2.5em; align-items: start; }
+			@media (max-width: 760px) { .tool { grid-template-columns: 1fr; } }
+			.panel { border: 1px solid rgb(var(--gray-light)); border-radius: 14px; padding: 1.25em; background: #fff; }
+			.panel h2 { font-size: 1.1em; margin: 0 0 0.8em; }
+			.field { margin-bottom: 0.9em; }
+			.field label, .field legend { display: block; font-weight: 700; font-size: 0.9em; margin-bottom: 0.3em; padding: 0; }
+			.field .hint { font-weight: 400; color: rgb(var(--gray)); }
+			.field input, .field select {
+				width: 100%; box-sizing: border-box; min-height: 44px; padding: 0.55em 0.7em;
+				border: 1px solid rgb(var(--gray-light)); border-radius: 8px; font: inherit; background: #fff;
+			}
+			.field input:focus-visible, .field select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+			.lines { list-style: none; padding: 0; margin: 0 0 1em; border-top: 1px solid rgb(var(--gray-light)); }
+			.lines :global(li) { display: flex; justify-content: space-between; gap: 1em; padding: 0.6em 0; border-bottom: 1px solid rgb(var(--gray-light)); font-size: 0.95em; }
+			.lines :global(strong) { white-space: nowrap; }
+			.lines :global(li.first strong) { font-size: 1.25em; color: rgb(var(--black)); }
+			.terms { width: 100%; box-sizing: border-box; min-height: 11em; padding: 0.7em; border: 1px solid rgb(var(--gray-light)); border-radius: 8px; font: inherit; font-size: 0.95em; line-height: 1.5; resize: vertical; background: #fafafa; }
+			.copy { min-height: 44px; padding: 0.5em 1.2em; border-radius: 999px; border: 0; background: var(--accent); color: #fff; font: inherit; font-weight: 700; cursor: pointer; margin-top: 0.6em; }
+			.copy:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+			.copied { margin-left: 0.6em; font-size: 0.9em; color: #1d5c36; }
+			.tips { font-size: 0.9em; color: rgb(var(--gray-dark)); line-height: 1.6; padding-left: 1.2em; margin: 1em 0 0; }
+			.tips li { margin-bottom: 0.3em; }
+			.offer { max-width: 640px; margin: 0 auto 3em; text-align: center; }
+			.offer h2 { font-size: clamp(1.3em, 4.5vw, 1.7em); margin: 0 0 0.4em; }
+			.offer > p { color: rgb(var(--gray-dark)); line-height: 1.6; margin: 0 auto; }
+			.offer :global(.product-callout) { text-align: left; margin-top: 1.5em; }
+			.offer .demo-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; margin-top: 0.6em; }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section class="hero">
+				<h1>Get the deposit before you start.</h1>
+				<p>Put in the project price and how you want to be paid. Get the deposit, the payments after it, and a payment-terms line to paste into your proposal. Free. No sign-up.</p>
+				<p class="privacy">Nothing you type here leaves your browser.</p>
+			</section>
+
+			<section class="tool" aria-label="Deposit and payment schedule calculator">
+				<form class="panel" id="dep-form" autocomplete="off" onsubmit="return false">
+					<h2>1. The project</h2>
+					<div class="field">
+						<label for="price">Project price ($)</label>
+						<input id="price" type="number" min="0" step="50" inputmode="decimal" value="2400" />
+					</div>
+					<div class="field">
+						<label for="pct">Deposit <span class="hint">(before any work starts)</span></label>
+						<select id="pct">
+							<option value="25">25%</option>
+							<option value="30">30%</option>
+							<option value="40">40%</option>
+							<option value="50" selected>50%</option>
+							<option value="100">100% up front</option>
+						</select>
+					</div>
+					<div class="field">
+						<label for="split">The rest is paid</label>
+						<select id="split">
+							<option value="delivery" selected>in one payment on delivery</option>
+							<option value="midway">half midway, half on delivery</option>
+						</select>
+					</div>
+					<div class="field">
+						<label for="days">Each invoice is due within <span class="hint">(days)</span></label>
+						<input id="days" type="number" min="0" max="90" step="1" inputmode="numeric" value="7" />
+					</div>
+				</form>
+
+				<div class="panel" aria-live="polite">
+					<h2>2. Your payment schedule</h2>
+					<ul class="lines" id="lines"></ul>
+					<label for="terms"><strong>Payment terms for your proposal</strong></label>
+					<textarea class="terms" id="terms" readonly></textarea>
+					<button class="copy" type="button" id="copy">Copy the terms</button><span class="copied" id="copied" role="status"></span>
+					<ul class="tips">
+						<li>Send the deposit invoice the day they say yes, with a payment link on it.</li>
+						<li>Don't book the start date until the deposit has landed.</li>
+						<li>This is a practical template, not legal advice. Match it to your contract.</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="offer" aria-labelledby="offer-title">
+				<h2 id="offer-title">Never start work on an unpaid deposit.</h2>
+				<p>In the Buzzyfly Digital System, a new client gets a 10-step onboarding plan with due dates. "Confirm the deposit is paid" comes up on your Today list on day 1, next to the welcome email and the kickoff invite, which are already written. If the final invoice goes quiet, the 1-day, 1-week and 2-week reminders come up too, with the amount filled in.</p>
+				<a class="demo-link" href="/demo">Try the free demo first, no sign-up →</a>
+				<ProductCallout productId="buzzyfly-digital-system" headingLevel="h3" />
+			</section>
+		</main>
+		<Footer />
+
+		<script>
+			const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+			const money = (n: number) => "$" + n.toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+			const round2 = (n: number) => Math.round(n * 100) / 100;
+
+			function calc() {
+				const price = Math.max(0, parseFloat($<HTMLInputElement>("price").value) || 0);
+				const pct = parseInt($<HTMLSelectElement>("pct").value, 10);
+				const split = $<HTMLSelectElement>("split").value;
+				const daysRaw = parseInt($<HTMLInputElement>("days").value, 10);
+				const days = Number.isFinite(daysRaw) && daysRaw >= 0 ? Math.min(90, daysRaw) : 7;
+				const lines = $<HTMLUListElement>("lines");
+				const terms = $<HTMLTextAreaElement>("terms");
+
+				if (!price) {
+					lines.innerHTML = "";
+					const li = document.createElement("li");
+					li.textContent = "Enter a project price.";
+					lines.append(li);
+					terms.value = "";
+					return;
+				}
+
+				const deposit = round2((price * pct) / 100);
+				const rest = round2(price - deposit);
+				const rows: [string, number][] = [[`Deposit (${pct}%), before work starts`, deposit]];
+				if (rest > 0) {
+					if (split === "midway") {
+						const mid = round2(rest / 2);
+						rows.push(["Midway payment", mid], ["On delivery", round2(rest - mid)]);
+					} else {
+						rows.push(["On delivery", rest]);
+					}
+				}
+
+				lines.replaceChildren(
+					...rows.map(([label, amount], i) => {
+						const li = document.createElement("li");
+						if (i === 0) li.className = "first";
+						const span = document.createElement("span");
+						span.textContent = label;
+						const strong = document.createElement("strong");
+						strong.textContent = money(amount);
+						li.append(span, strong);
+						return li;
+					}),
+				);
+
+				const due = days === 0 ? "on receipt" : `within ${days} day${days === 1 ? "" : "s"} of the invoice`;
+				let text = `Payment terms: the project price is ${money(price)}. `;
+				if (pct === 100) {
+					text += `It is paid in full before work starts, due ${due}. `;
+				} else {
+					text += `A ${pct}% deposit of ${money(deposit)} is due before work starts, ${due}. `;
+					text += split === "midway"
+						? `The remaining ${money(rest)} is paid in two parts: ${money(rows[1][1])} at the midway point and ${money(rows[2][1])} on delivery, each due ${due}. `
+						: `The remaining ${money(rest)} is due on delivery, ${due}. `;
+				}
+				text += pct === 100 ? "The start date is confirmed once payment has been received." : "The start date is confirmed once the deposit has been received.";
+				terms.value = text;
+				$("copied").textContent = "";
+			}
+
+			["price", "pct", "split", "days"].forEach((id) => {
+				$(id).addEventListener("input", calc);
+				$(id).addEventListener("change", calc);
+			});
+			$("copy").addEventListener("click", async () => {
+				const terms = $<HTMLTextAreaElement>("terms");
+				try {
+					await navigator.clipboard.writeText(terms.value);
+				} catch {
+					terms.select();
+					document.execCommand("copy");
+				}
+				$("copied").textContent = "Copied.";
+			});
+			calc();
+		</script>
+	</body>
+</html>
