@@ -761,6 +761,15 @@ The deposit is paid, and the next step is the kickoff call. Book it in one email
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-kickoff-invite
 $49 once, no subscription.
 
+### invoice-checklist-free-tool | ready | facebook: professional portfolio
+Image: none
+New year, first invoice. Before you hit send, check it has what a client's accounts team needs to pay it without asking you questions:
+
+An invoice number. The date and the due date. Who it's from and who it's to. Each line of work with its price. The total. How to pay you.
+
+Our free checklist walks you through it, with a few good-to-haves too. No sign-up, and nothing leaves your browser.
+https://buzzyfly.com/invoice-checklist?utm_source=facebook&utm_medium=social&utm_campaign=invoice-checklist-free-tool
+
 ### rates-2027-free-tool | ready | facebook: professional portfolio
 Image: none
 Setting your rates for next year? Check your floor before you pick a number.
