@@ -80,5 +80,3 @@ You rewrite every email. You skip the oldest because it feels awkward. You never
 The Today screen that shows which proposal follow-up is due, the email already filled with the client name and project, the 10-step onboarding, and the guided 20-minute Monday reset live inside the Buzzyfly Digital System, so the next email is in front of you when the year starts and the inbox is still quiet. You send each one yourself. One browser app. One-time $49. Opens after purchase. No download. Not a subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
-
-Need the full set of checklists, onboarding, follow-ups, and the reset in one payment? The Complete Business Bundle is $97: https://buy.stripe.com/bJeeVf3WU1sOgri5BsaVa08
