@@ -1,7 +1,7 @@
 ---
 title: "Exact First Workday of January Open Cash Restart Checklist"
 seoTitle: "First Workday January Open Cash Restart"
-description: "5-step checklist and paste-ready emails to restart quiet proposals and late invoices on the first workday of January so cash moves before the week fills."
+description: "5-step checklist and paste-ready emails to restart quiet proposals and late invoices on the first workday of January, before the week fills."
 pubDate: 2026-12-29
 category: "sales"
 featuredProductTitle: "Buzzyfly Digital System"
