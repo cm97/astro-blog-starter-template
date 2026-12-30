@@ -728,7 +728,7 @@ A week into a project, the client starts to wonder how it's going. Tell them bef
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-midweek
 $49 once, no subscription.
 
-### feedback-moves-the-date | ready | facebook: professional portfolio
+### feedback-moves-the-date | posted 2026-12-30, id 1115192551682116_122156249223356277 | facebook: professional portfolio
 Image: none
 You send the first draft. The client goes quiet for a month. Then: "So we're still launching on the 15th?"
 
