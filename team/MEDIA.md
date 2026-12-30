@@ -2,43 +2,51 @@
 
 Kept by the Media associate. Ready to use; nothing here has been sent, posted or uploaded.
 
-## YouTube channel: week of 2026-12-23
+## YouTube channel: week of 2026-12-30
 
 Channel: Fund Monetization (@fundmonetization).
 
-35 of the 36 team videos in `public/social/video/` are already Shorts (IDs in
+36 of the 38 team videos in `public/social/video/` are already Shorts (IDs in
 `team/POSTS.md`). Don't upload those again.
 
-### Upload this week: 1 Short
-`public/social/video/cartoon-after-the-yes.mp4` is the only one not on YouTube.
-The video poster tried on 12-22, and Zapier returned "429 Too Many Requests"
-twice, so nothing went up (it checked the uploads list after each try). It
-stays `ready` in POSTS.md, so the next video-poster run retries it. **If the
-owner uploads it by hand, mark it `posted` in POSTS.md the same day.**
+**Why this matters most this week:** almost every buy click so far came from
+YouTube via /demo (ADVICE.md). Zapier returned "429 Too Many Requests" on every
+upload from 12-18 to 12-28, and clicks fell to 0 (12-21 to 12-28). It cleared on
+12-29 (after-the-yes went up), but the block can come back for a week. **If these
+2 aren't up by Friday, upload them by hand in YouTube Studio** (about 5 minutes
+each). Then mark each one `posted` in POSTS.md the same day, with its YouTube
+ID, so the poster doesn't upload it twice.
 
-- **Title (49):** New client said yes? Send this before you go quiet
-- **Description:** The client says yes. You go quiet to plan the work. By day 4 they're wondering if you're still on. The Buzzyfly Digital System puts "Send the welcome email" on your Today list on day 0, already written: what happens next, intake questions today, a kickoff call this week, and a written summary with dates after the call. You copy it and send it from your own inbox. Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=cartoon-after-the-yes. Full app, $49 once, no subscription: https://www.buzzyfly.com/store
-- **Tags:** client onboarding, welcome email, new client, freelancer tips, client communication
-- **Pinned comment:** After a client says yes, how long before they hear from you? See the day-0 welcome email in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
+### Upload this week: 2 Shorts
 
-### Pin the /demo comment on the 3 Shorts added since 12-16
+**1. `public/social/video/cartoon-kickoff-ping-pong.mp4`**
+- **Title (53):** Stuck in "what time works?" emails? Send this instead
+- **Description:** New client, and the "what time works?" ping-pong starts. Seven emails later, still no kickoff call. The Buzzyfly Digital System puts "Book the kickoff call" on your Today list on day 1, already written: a 30-minute kickoff, three times to choose from in one email, and what the call will confirm. You add your times and send it from your own inbox. Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=cartoon-kickoff-ping-pong. Full app, $49 once, no subscription: https://www.buzzyfly.com/store
+- **Tags:** kickoff call, scheduling emails, new client, client onboarding, freelancer tips
+- **Pinned comment:** How many emails does it take you to book a kickoff call? See the one-email version in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
+
+**2. `public/social/video/cartoon-awkward-reminder.mp4`**
+- **Title (55):** Invoice due yesterday and too awkward to ask? Send this
+- **Description:** The invoice was due yesterday and asking feels awkward. Four drafts of "so sorry to bother you" later, it's still not sent. The Buzzyfly Digital System puts "Invoice is 1 day overdue" on your Today list, already written: a quick reminder that it was due, and a question about when it's scheduled to be paid. You copy it and send it from your own inbox. Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=cartoon-awkward-reminder. Full app, $49 once, no subscription: https://www.buzzyfly.com/store
+- **Tags:** invoice reminder, late payment, getting paid, freelancer tips, small business
+- **Pinned comment:** Do you send the reminder the day after it's due, or wait a week? See the day-1 reminder in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
+
+### Pin the /demo comment on the Short added since 12-23
 
 | Short | ID | Pinned comment |
 |---|---|---|
-| intake | x78-NQCwOIE | What do you ask a new client before the kickoff call? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
-| still-working-unpaid | thBxlP4zn2k | Do you keep working when an invoice is two weeks late? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
-| proposal-day7 | SAMqZ-9jjvA | When a proposal goes quiet, do you ask which part doesn't fit? Free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
+| after-the-yes | 0_xKIneA6Bc | After a client says yes, how long before they hear from you? See the day-0 welcome email in the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment |
 
-The pinned comments from 12-09 and 12-16 are still open if they aren't done
-yet. The generic comment in the checklist below works on any Short.
+The pinned comments from 12-09, 12-16 and 12-23 are still open if they aren't
+done yet. The generic comment in the checklist below works on any Short.
 
 ### Still open from 11-18: owner, 15 minutes in YouTube Studio
-1. On each Short (all 36 once this week's is up), **pin this comment**:
+1. On each Short (all 38 once this week's are up), **pin this comment**:
 
    > Want to see it with real sample clients first? Free demo, no sign-up, nothing saved: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=comment
    > If it fits, it's $49 once at https://www.buzzyfly.com/store. No subscription. 30-day refund if you can't access the app or it isn't as described.
 
-2. **Description first line.** On the 3 newest Shorts, replace the first line of
+2. **Description first line.** On these 3 Shorts, replace the first line of
    the description with the demo link, and keep the store link lower down:
    - **chaotic-week (ICKQ9a4AcjY):** "Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=cartoon-chaotic-week. Full app: https://www.buzzyfly.com/store". Tags: weekly reset, freelancer productivity, monday routine, small business, plan your week
    - **discount (Jn-cW92ib-4):** "Try the free demo first, no sign-up: https://buzzyfly.com/demo?utm_source=youtube&utm_medium=social&utm_campaign=demo-video-discount. Full app: https://www.buzzyfly.com/store". Tags: client discount, freelance pricing, keep your rate, scope, freelancer tips
@@ -57,11 +65,87 @@ a finance channel and doesn't say Buzzyfly.
 YouTube keeps the videos and subscribers when you rename. Handle changes are
 limited, so change it only once. Owner's call.
 
-## Pitches: ready to send, week of 2026-12-23
+## Pitches: ready to send, week of 2026-12-30
 
 Both are free to pitch. Send from support@buzzyfly.com (or your own address),
-never from a bot. Each links the free demo, not the store. Holiday week: send in
-the first week of January, when inboxes are emptier.
+never from a bot. Each links the free demo, not the store. Send in the first
+full week of January, when inboxes are emptier.
+
+### P17. The Side Hustle Show (podcast, host Nick Loper, Side Hustle Nation)
+- **Why it fits:** A long-running weekly podcast for people running a business
+  on the side, many of them selling services (the 12-17 episode was about
+  retainer clients for local businesses). Side hustlers have the least time for
+  admin, so follow-ups and late invoices slip first.
+- **Angle (a useful story, not an ad):** "The 10-minute client admin routine
+  for people with a day job": who needs a follow-up today, which invoice is
+  late, and the exact words for each.
+- **Be honest about the fit:** guests on this show usually bring their own
+  business results. Buzzyfly has none to share yet, so pitch the routine and
+  the wording, not a success story. It may not land; it's free to try.
+- **Where to find the contact:** sidehustlenation.com, the show's own guest or
+  contact page (pitch-tracking sites list a public web form). Use the form on
+  the show's site, not an email address copied from a third-party list.
+  Sponsorship goes through YAP Media; don't use that route, it's for paid ads.
+- **Email (under 150 words):**
+
+  Subject: Episode idea: the 10-minute client admin routine for side hustlers
+
+  Hi Nick,
+
+  Your 12-17 episode on retainer clients made me think about the part that
+  comes after the sale. People with a day job lose clients in the admin gaps:
+  a proposal that goes quiet, an invoice nobody chases, a new client who hears
+  nothing for days.
+
+  I'd like to share a 10-minute daily routine for that. Who needs a follow-up
+  today, which invoice is late, and the exact wording for each, so nobody has
+  to write it from scratch at 10 pm. Listeners could set it up with a
+  spreadsheet the same evening.
+
+  I built a small browser app around this routine (Buzzyfly, free demo at
+  buzzyfly.com/demo), but the episode doesn't need to be about it.
+
+  Would that fit the show?
+
+  Thanks,
+  [Owner name]
+
+### P18. UnderPinned magazine (articles for freelancers)
+- **Why it fits:** UnderPinned, a UK platform for freelancers, runs a magazine
+  "dedicated to improving the practice of freelancing", with first-person
+  pieces by freelancers (recent topics: unpaid invoices, scope creep, time
+  tracking). It has taken pitches from outside writers before.
+- **Angle (a useful story, not an ad):** "Sorry to bother you: why apologising
+  in invoice reminders teaches clients to pay late", with the neutral wording
+  for the due date, one week late and two weeks late.
+- **Where to find the contact:** underpinned.com/magazine. Use the contact or
+  "write for us" route on underpinned.com. **Not confirmed:** I didn't find a
+  current published pitch email. Check the site's contact page before you
+  send, and send only if there is one.
+- **Email (under 150 words):**
+
+  Subject: Pitch: why "sorry to bother you" makes invoices later
+
+  Hi UnderPinned editors,
+
+  A pitch for the magazine: most freelancers' invoice reminders start with an
+  apology. "Sorry to bother you again, but..." It feels polite. It also tells
+  the client the due date is optional.
+
+  The piece would show the alternative: three short, neutral reminders with
+  dates (on the due date, one week late, two weeks late) and why each one works
+  without sounding pushy. Practical, about 800 words, and readers could copy
+  the wording that day.
+
+  I run Buzzyfly, a small browser app for client follow-ups (free demo at
+  buzzyfly.com/demo). The article wouldn't mention it beyond my bio.
+
+  Happy to send a full draft.
+
+  Thanks,
+  [Owner name]
+
+## Earlier pitches (still ready, not sent)
 
 ### P15. Business for Self-Employed Creatives (podcast, Amanda McCune, "Aardvark Girl")
 - **Why it fits:** A short-episode podcast about "the business side of things"
@@ -134,8 +218,6 @@ the first week of January, when inboxes are emptier.
 
   Thanks,
   [Owner name]
-
-## Earlier pitches (still ready, not sent)
 
 ### P13. Smashing Magazine (article)
 - **Why it fits:** Smashing Magazine is a long-running publication for web
@@ -673,8 +755,10 @@ the first week of January, when inboxes are emptier.
 | P14 | 2026-12-16 | The How of Business (Henry Lopez) | Podcast (guest form) | Admin habits that keep a service business paid | No | Not sent |
 | P15 | 2026-12-23 | Business for Self-Employed Creatives (Amanda McCune) | Podcast (topic email) | The 3 emails freelancers put off | No | Not sent |
 | P16 | 2026-12-23 | Freelance Friday (Latasha James) | Podcast / YouTube | Follow-up is a system, not a personality trait | No (contact route and activity not confirmed) | Not sent |
+| P17 | 2026-12-30 | The Side Hustle Show (Nick Loper) | Podcast (guest form) | 10-minute client admin routine for side hustlers | No (ads sold via YAP Media, not pitched) | Not sent |
+| P18 | 2026-12-30 | UnderPinned magazine | Article | Why "sorry to bother you" makes invoices later | No (pitch route not confirmed) | Not sent |
 
-Checked and dropped: Freelance Heroes (2026-11-25), and Copyhackers (2026-12-02, its "write for us" page now redirects to the home page, so there is no submission route); 2026-12-09: Shopify blog (page says it is "not accepting unsolicited guest posts or pitches"), Consulting Success podcast (only interviews consultants with 5+ years of consulting), Make Your Biz Extra (guest page returns 404). The Freelance Heroes domain
+Checked and dropped: Freelance Heroes (2026-11-25), and Copyhackers (2026-12-02, its "write for us" page now redirects to the home page, so there is no submission route); 2026-12-09: Shopify blog (page says it is "not accepting unsolicited guest posts or pitches"), Consulting Success podcast (only interviews consultants with 5+ years of consulting), Make Your Biz Extra (guest page returns 404); 2026-12-30: Doers Empire "write for us" (an SEO link-building blog asking for do-follow posts, not a fit). The Freelance Heroes domain
 (freelance-heroes.com) now serves an unrelated gambling site, so don't link to it.
 
 Owner: when you send one, change its status here (or tell the next run) with the date.
