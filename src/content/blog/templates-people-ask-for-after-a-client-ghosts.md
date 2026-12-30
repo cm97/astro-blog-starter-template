@@ -177,3 +177,15 @@ Copy these into texts, DMs, or posts. Each points at the templates and the $49 s
 14. Put the next date on the calendar the minute you send the proposal. Templates people ask for after a ghost: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Get the system $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
 
 15. Monday reset keeps the ghosted list from dying. Exact lines here: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Browser app $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+## 5 new paste-ready phone snippets (Dec 30)
+
+16. Proposal quiet for 3 days? Send the one-question date check. Exact day-3, day-6, day-12 lines + intake: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 Digital System keeps the cadence: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+17. Stop rewriting the proposal. Close the file or move it with these five templates. https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Browser app $49 one-time: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+18. They said yes then vanished. Day-3 bump today, binary on day 6, close Friday. Full write-up: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Get the system: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+19. Ghosted client has no next date = dead pipeline. Copy the calendar card and the five lines: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Digital System $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+20. Monday is for new work, not chasing silence. Exact follow-ups after a client ghosts: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts App opens after $49 checkout: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
