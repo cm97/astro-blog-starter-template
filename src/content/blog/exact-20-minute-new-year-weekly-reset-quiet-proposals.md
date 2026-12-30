@@ -53,6 +53,15 @@ Proposal 3: ________ amount $________ sent ________ next touch day 7
 
 Set one calendar reminder for day 7 on the oldest. Title it with the exact next action: "Day 7 close on [Name] [project]".
 
+## Extra concrete steps that keep the January board clear
+
+- Put the Monday 20-minute block on the calendar right now as a recurring hold titled "New Year reset — quiet proposals. Do not move." If it is not protected, delivery eats it by 10am.
+- After you send the three, open the calendar and add a 10-minute hold on day 7 for each. Title each "Day 7 close: [Name] [project]". Blank hold means the follow-up dies.
+- If a yes arrives the same day, stop the timer, log the start date, and run the first 15 minutes of onboarding before you close the laptop. Welcome email, intake link, first deliverable date on the calendar. Do not leave the yes sitting in the thread.
+- Cap open quiet proposals at three. A fourth means you are carrying December into February. Close the oldest before you add a new one.
+- Phone-only: dictate the three names and the hold-or-release into Notes, copy into email, send the oldest, set the day-7 reminder. Done. The other two can wait until you have a keyboard.
+- At Friday close, list any of the three still open with no reply. Those become Monday priority 1. Do not add new proposals until those three are closed or dated.
+
 ## Exact lines you can paste from the phone
 
 Hold-or-release already above.
@@ -69,9 +78,9 @@ Day-7 if still quiet:
 
 > Hi [Name], still no reply on the [project] proposal. Closing the file unless I hear a yes by [date]. Happy to reopen later if timing changes.
 
-## Phone-only version when you are not at a desk
+If they reply yes with a date:
 
-Open notes. Type the three names. Copy the hold-or-release into messages or email. Send the oldest. Set the day-7 reminder. Done. The rest can wait until you have a keyboard.
+> Got it. Start locked for [date]. Intake link is in the next email. First deliverable stays on [original date] unless we change it in writing.
 
 ## What still breaks when this only lives in your head
 
