@@ -596,7 +596,7 @@ Project done. Client gone quiet? The Buzzyfly Digital System has a monthly retai
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=after-project-image
 
-### demo-video-revisions | posted 2026-12-04, youtube id 24CurTKwuKs (https://www.youtube.com/watch?v=24CurTKwuKs); instagram tried 2026-12-29, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-revisions | posted 2026-12-04, youtube id 24CurTKwuKs (https://www.youtube.com/watch?v=24CurTKwuKs); instagram tried 2026-12-29 and 2026-12-30, "still processing" 4 times over 2 days, not live (media checked before and after each try); blocked for instagram; ready for facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-revisions.mp4
 Title: Fourth round of changes? Send this short email
 The proposal said two rounds of changes. Now the client wants a fourth. You don't have to argue or quietly do it for free. This is the real Buzzyfly app with sample clients: pick the client and "Revisions are used up", and the email offers two choices: this round at your price, or lock in the current version. Fill the brackets, copy it and send it from your own inbox.
@@ -910,7 +910,7 @@ Round five of "small changes"? Set the rule when you deliver, then hold it polit
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=revisions-image
 
-### cartoon-kickoff-ping-pong | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-kickoff-ping-pong | posted 2026-12-30, youtube id _sK0ofk7xoY (https://www.youtube.com/watch?v=_sK0ofk7xoY); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-kickoff-ping-pong.mp4
 Title: Stuck in "what time works?" emails? Send this instead
 New client, and the "what time works?" ping-pong starts. Seven emails later, still no kickoff call.
