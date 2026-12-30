@@ -983,3 +983,26 @@ The Buzzyfly Digital System puts "Invoice is 1 day overdue" on your Today list, 
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-awkward-reminder
 $49 once. Browser app. No subscription.
+
+### one-line-promise | ready | facebook: professional portfolio
+Image: none
+The big projects don't slip. The small "I'll get back to you" promises do: a vendor, a client question, a quote you said you'd check.
+
+One habit fixes most of it. The moment you say it, write one line: who, what, by when. Put it in one place, not in the email, text or call it came from.
+
+Then spend five minutes each morning: send what's due today and give the rest a new date.
+
+Buzzyfly's Today list shows which client follow-up is due today, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=one-line-promise
+
+### smaller-first-step | ready | facebook: professional portfolio
+Image: none
+Buyers are polite, ask good questions, then go quiet for three weeks. Sound familiar?
+
+When a decision feels big, make the next step smaller:
+"Would it help to start with [a smaller first phase] and take it from there?"
+
+You keep your rate, and a cautious buyer gets an easy yes. If there's still no reply after two weeks: "Shall I close this for now? Happy to reopen whenever suits."
+
+Buzzyfly has the day 3, 7 and 14 proposal follow-ups ready to copy for every client. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=smaller-first-step

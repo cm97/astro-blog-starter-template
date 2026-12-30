@@ -1,7 +1,7 @@
 ---
 title: "Exact 20-Minute Onboarding Checklist for the First Client of the Year"
 seoTitle: "20-Minute Onboarding Checklist First Client of Year"
-description: "Exact 20-minute onboarding checklist for the first client who signs in January. Welcome email, intake, kickoff date, and first deliverable locked before the week fills."
+description: "A 20-minute onboarding checklist for your first client in January: welcome email, intake, kickoff date and first deliverable, set before the week fills."
 pubDate: 2026-12-30
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
