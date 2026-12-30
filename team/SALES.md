@@ -76,7 +76,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | no-sorry-reminder, new-year-check-in | Facebook queue (POSTS.md, added 2026-12-25) | not posted yet | - | - | - |
 | rush-request-unpaid, just-checking-in, first-two-weeks | Facebook: professional portfolio | 2026-12-25..27 | ? | ? | ? |
 | split-the-late-invoice, call-before-fee | Facebook queue (POSTS.md, added 2026-12-28) | not posted yet | - | - | - |
-| Community replies R1 to R107 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| ai-feedback-list, proposal-silence-image | Facebook: professional portfolio | 2026-12-28, 2026-12-29 | ? | ? | ? |
+| cartoon-after-the-yes | YouTube Shorts (first upload since 12-18) | 2026-12-29 | ? | ? | ? |
+| one-line-promise, smaller-first-step | Facebook queue (POSTS.md, added 2026-12-30) | not posted yet | - | - | - |
+| Community replies R1 to R114 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-12-28) | YouTube Shorts, Instagram Reels | 2026-12-21 to 12-28 | YouTube channel: 390 views total (388 on 12-14), 39 public videos, 0 subscribers; no new upload since 12-18 (every upload since 12-22 refused with 429). Instagram: newest Reel 12-22, no insights. D1 funnel_daily since 12-21: 0 youtube or instagram rows; Facebook text posts only: /overdue-invoice-email 13, /demo 8, /store 4 | see left | 0 | 0 |
@@ -203,6 +206,13 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L105 | 2026-12-27 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yuyyc7/how_do_you_stop_reentering_job_details_for/) | "I keep copying same client/job info from quote to invoice and chasing unpaid ones. What simple system do you use?" | hot | R105 | draft, owner posts |
 | L106 | 2026-12-26 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yucc2r/annoying_clients_pay_full_price_nice_ones_get_a/) | "annoying clients pay full price. nice ones get a $5k job for $2k ... plus extra stuff they never asked for" | warm | R106 | draft, owner posts |
 | L107 | 2026-12-26 | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yudjaz/theres_no_way_to_deal_with_trashy_clients_who/) | "a very trashy client who set an unrealistic workload for me, I had to quit the job" (then left a bad review) | warm | R107 | draft, owner posts |
+| L108 | 2026-12-29 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1ywqv6b/how_do_you_keep_track_of_every_small_ill_get_back/) | "How do you keep track of every small 'I'll get back to you' across email, texts, and calls? ... What actually creates drag is the tiny stuff" | hot | R108 | draft, owner posts |
+| L109 | 2026-12-30 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yxaq5r/honest_checkin_are_your_customers_taking_twice_as/) | "are your customers taking twice as long to decide right now ... Buyers are polite, ask good questions and then go quiet for three weeks" | hot | R109 | draft, owner posts |
+| L110 | 2026-12-29 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yw57tj/do_you_put_scope_changes_in_writing_before_doing/) | "Do you put scope changes in writing before doing the extra work, or just trust the client? ... 'one small thing' mid-way, then another" | hot | R110 | draft, owner posts |
+| L111 | 2026-12-30 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yx18o5/a_client_who_always_pays_late_but_keeps_sending/) | "A client who always pays late but keeps sending work: do you keep saying yes? ... pays every invoice 30 to 60 days late" | hot | R111 | draft, owner posts |
+| L112 | 2026-12-29 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yws3hu/i_need_help_getting_out_of_an_annual_retainer/) | "I need help getting out of an annual retainer contract I signed in October ... a retainer client I've been working with for the past three years" | warm | R112 | draft, owner posts |
+| L113 | 2026-12-28 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yvsvly/client_left_me_for_a_big_seo_firm_because_they/) | "Client left me for a big seo firm because they charge more, now he wants to come back" | warm | R113 | draft, owner posts |
+| L114 | 2026-12-28 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yvssgm/first_time_freelancer_question/) | "a potential client reach out asking me for about 2 months of work for 3d modeling ... they asked me to just provide them a quote" | warm | R114 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -1048,6 +1058,60 @@ For next time: when the workload starts growing, put it in writing in Upwork mes
 
 Best two to post first this round: **R104** (a kind, practical answer for the most common late-payment case) and **R105** (exactly the one-list and reminder routine the app runs).
 
+### Draft replies, round 21 (team A, role 4, 2026-12-30)
+
+Found 2026-12-30 with the Reddit search provider (scrapecreators, 6 credits), past week only,
+dates from each post's created time. Same limits: snippets only, the owner checks each thread
+and the sub's rules. No links on Reddit. Skipped: first-client and "where do I find clients"
+posts, scam warnings, Upwork fee complaints, and a client who closed a contract for AI (no
+question we can help with).
+
+**R108 (L108, tracking every small "I'll get back to you").**
+The small promises slip because they never get a date or a place. What works:
+- The moment you say "I'll get back to you", write one line: who, what, by when. Same place every time, not the channel it came from.
+- One list sorted by date, checked first thing each morning. Five minutes: send what's due, give the rest a new date.
+- Keep your three or four most common replies written, so closing a small loop takes a minute.
+- Once a week, clear anything older than a week: do it, reschedule it, or tell the person it's off.
+The list doesn't need to be clever. It just needs to be the only place, and you need to look at it daily.
+
+**R109 (L109, buyers taking twice as long to decide and going quiet for three weeks).**
+You're not alone. Longer decisions are common in late December and early in the year. What helps is making the next step smaller and dated:
+- Day 3: "Any questions on the quote? Happy to go through it on a quick call."
+- Day 7: "Would it help to start with [smaller first phase] and take it from there?"
+- Day 14: "Shall I close this for now? Happy to reopen whenever suits."
+A smaller first step gives a cautious buyer an easy yes, and a "close it?" message often gets the reply three polite questions didn't.
+
+**R110 (L110, writing scope changes down before doing the extra work).**
+Always in writing, and it doesn't have to be formal. Same day, short:
+"Happy to add [change]. That's outside the original quote, so it's [price] and adds [time]. Shall I go ahead?"
+Start only after a yes in writing (an email or a text reply counts). For small things you're happy to do free, still write it down: "I'll include [change] at no charge." That way the end invoice holds no surprises for either of you, and the list of extras is right there if the job keeps growing.
+
+**R111 (L111, a client who always pays 30 to 60 days late but keeps sending good work).**
+You can keep the work and fix the payment side:
+- Move them to a deposit, or 50% upfront, on each new project. "From January, new projects start with a 50% deposit." Good clients usually agree.
+- Or price the delay in: a slightly higher rate for them, or a stated late fee from a set date.
+- Automate the reminders (due date, 7 days, 14 days) so chasing stops eating your time each month.
+If they won't accept any of that, you'll know how much they value the work. Most will.
+
+**R112 (L112, getting out of an annual retainer signed in October).**
+Start with the contract itself: look for a termination clause, notice period or break point (often 30 to 60 days' notice, or at a quarter end). If there is one, use it exactly as written. If there isn't, ask for a mutual early end, kindly:
+"I've really valued working with you for three years. My capacity has changed, and I can't give the retainer the attention it deserves. I'd like to propose ending it on [date] with [handover / finishing current work]. Happy to help you find a good replacement."
+Offering a clean handover and a referral is what keeps the relationship (and the referrals they send you) intact.
+
+**R113 (L113, client left for a big SEO firm and now wants to come back).**
+Take them back on your terms, not the old ones:
+"Glad to hear from you. I'd be happy to work together again. My current rate is [rate], with a [3-month] minimum and payment monthly in advance. I can start on [date]."
+Don't discount to win them back, and don't say "I told you so". The comparison has already made the point for you. Get the scope and results you're responsible for in writing this time.
+
+**R114 (L114, quoting two months of 3D work without a budget range).**
+Quote in phases rather than one big number:
+- Break the work into milestones (for example: models 1 to 5, textures, revisions, final delivery), estimate each, then add 15 to 20% for feedback and changes.
+- Price each milestone, with a deposit before you start and payment on each milestone.
+- State what's included (rounds of revisions, file formats) and what costs extra.
+Then send it: "Here's the quote in phases. Happy to adjust the scope if you have a budget in mind." That invites a budget without you guessing it.
+
+Best two to post first this round: **R108** (the core problem the app's Today list solves, in the owner's own words) and **R111** (a common, specific late-payment case with a clear script).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -1115,6 +1179,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-25:** 0 businesses added. Questions answered above (L98 to L102). No cold notes drafted.
 
 **2026-12-28:** 0 businesses added. Questions answered above (L103 to L107). No cold notes drafted.
+
+**2026-12-30:** 0 businesses added. Questions answered above (L108 to L114). No cold notes drafted.
 
 ## Partners
 
@@ -1575,9 +1641,18 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Nice clients get discounts and extras." Quote everyone from one price list, and make any free extra visible.
 - "Upwork client set an unrealistic workload, then left a bad review." Reply briefly and calmly, and put scope changes in writing.
 
+### Added 2026-12-30 (from L108 to L114)
+- "How do I keep track of every small 'I'll get back to you'?" The core Buzzyfly problem, word for word. Post idea: one-line-promise (POSTS.md).
+- "Buyers take twice as long to decide and go quiet." Post idea: smaller-first-step (POSTS.md). Offer a smaller first phase.
+- "Do you put scope changes in writing?" Always: same day, a price and a yes before you start.
+- "Client always pays late but keeps sending work." Deposit on new projects, plus automatic reminders.
+- "Get out of an annual retainer." Read the termination clause, or propose a mutual end with a handover.
+- "Client left for a bigger firm and wants to come back." Your current terms, with no discount.
+- "Quoting two months of work without a budget." Quote in milestones, with a deposit.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-28): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2026-12-30): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg
