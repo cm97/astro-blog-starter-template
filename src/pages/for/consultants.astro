@@ -1,0 +1,144 @@
+---
+// Audience landing page: consultants. Every feature named here is in the app
+// (src/data/appContent.ts) and passes the Test team's daily checks. Ends on /store.
+import BaseHead from "../../components/BaseHead.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import ProductCallout from "../../components/ProductCallout.astro";
+import { ALL_PRODUCTS, BUZZYFLY_CONFIG } from "../../data/monetization";
+
+const system = ALL_PRODUCTS.find((p) => p.id === "buzzyfly-digital-system")!;
+
+const MOMENTS = [
+	{
+		when: "After the discovery call",
+		pain: "The call went well. Then the notes sit in a doc and the prospect forgets half of what you agreed.",
+		app: "A recap email is ready the next day: what they want, what's in the way and when they'd like it done, ending with an offer to send the proposal. If they go quiet, a short second nudge follows.",
+	},
+	{
+		when: "When the proposal goes quiet",
+		pain: "You sent a careful proposal. A week passes. Chasing feels needy, so you wait, and the deal goes cold.",
+		app: "Follow-ups come up on day 3, day 7 and day 14 after you send it, each one already written. The day-7 email asks which part doesn't fit: scope, price or timing. The day-14 one closes the loop politely.",
+	},
+	{
+		when: "When the engagement starts to grow",
+		pain: "\"While you're in there, could you also look at…\" Each extra ask is small. Together they eat your margin.",
+		app: "Copy the ready reply: happy to help, it's outside the agreed scope, here's the price and the time it adds. There's also a change-order email to confirm the change and its price in writing.",
+	},
+	{
+		when: "When the project wraps",
+		pain: "The final invoice is late, and the client you'd love to keep working with just drifts away.",
+		app: "Invoice reminders come up at 1 day, 1 week and 2 weeks overdue. There's a ready email to offer a monthly retainer, and a 30-day check-in comes up after the project is finished.",
+	},
+];
+
+const FAQ = [
+	{
+		q: "Is this a CRM?",
+		a: "No. It's lighter than that. Add each client and the stage they're at (lead, proposal sent, active, invoice sent, finished). The Today list shows who needs an email today, with the email written.",
+	},
+	{
+		q: "Does it write proposals or send invoices?",
+		a: "It has a ready email to send a proposal, with scope, timeline, price and what's not included. Keep your own proposal and invoicing tools. Buzzyfly tells you when to follow up and has the follow-up written.",
+	},
+	{
+		q: "Does it send emails for me?",
+		a: "No. You copy the email, change anything you want, and send it from your own inbox. Clients never see the app.",
+	},
+	{
+		q: "Where is my client data kept?",
+		a: "The app keeps your client list, dates and notes, saved in your own browser on your device.",
+	},
+	{
+		q: "What if it isn't right for me?",
+		a: BUZZYFLY_CONFIG.guarantee,
+	},
+];
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Proposal follow-up app for consultants | Buzzyfly"
+			description="For independent consultants: follow up on proposals on day 3, 7 and 14 with the email already written, and handle scope creep in writing. $49 once."
+		/>
+		<style>
+			main { width: 1000px; }
+			.c-hero { text-align: center; padding: 1.4em 0 2em; }
+			.c-eyebrow { margin: 0 0 0.8em; font-size: 0.78em; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+			.c-hero h1 { font-size: clamp(1.7em, 5.6vw, 2.6em); line-height: 1.12; max-width: 16em; margin: 0 auto 0.5em; }
+			.c-lede { max-width: 33em; margin: 0 auto 1.4em; color: rgb(var(--gray-dark)); font-size: 1.05em; }
+			.c-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 60px; max-width: 100%; box-sizing: border-box; padding: 0.8em 2em; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 800; font-size: 1.25em; text-decoration: none; box-shadow: 0 6px 18px rgba(35, 55, 255, 0.3); text-align: center; }
+			.c-cta:hover { background: var(--accent-dark); color: #fff; }
+			.c-cta:focus-visible, .c-demo:focus-visible { outline: 3px solid rgb(var(--black)); outline-offset: 3px; }
+			.c-note { margin: 0.8em auto 0; font-size: 0.85em; color: rgb(var(--gray-dark)); max-width: 30em; }
+			.c-demo { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.4em; font-size: 0.95em; margin-top: 0.4em; }
+			.c-section { max-width: 820px; margin: 2.5em auto 0; }
+			.c-section > h2 { text-align: center; font-size: clamp(1.35em, 4.5vw, 1.8em); margin: 0 0 1em; }
+			.moments { display: grid; gap: 1em; }
+			.moment { border: 1px solid rgb(var(--gray-light)); border-radius: 14px; padding: 1.2em 1.3em; background: #fff; }
+			.moment h3 { margin: 0 0 0.6em; font-size: 1.1em; color: rgb(var(--black)); }
+			.moment p { margin: 0; font-size: 0.95em; line-height: 1.55; }
+			.moment .pain { color: rgb(var(--gray-dark)); margin-bottom: 0.7em; }
+			.moment .app { padding-left: 0.9em; border-left: 3px solid var(--accent); color: rgb(var(--black)); }
+			@media (min-width: 760px) { .moment { display: grid; grid-template-columns: 11em 1fr 1fr; gap: 1.2em; align-items: start; } .moment h3 { margin: 0; } .moment .pain { margin: 0; } }
+			.featured { max-width: 640px; margin: 0 auto; }
+			.faq details { border-bottom: 1px solid rgb(var(--gray-light)); }
+			.faq summary { cursor: pointer; padding: 0.7em 0; min-height: 44px; box-sizing: border-box; font-weight: 700; color: rgb(var(--black)); list-style-position: inside; }
+			.faq details p { margin: 0 0 1em; color: rgb(var(--gray-dark)); font-size: 0.95em; }
+			.c-final { text-align: center; max-width: 720px; margin: 3em auto 0; padding: 2em 1em; border-radius: 16px; background: rgba(35, 55, 255, 0.05); border: 1px solid rgba(35, 55, 255, 0.15); }
+			.c-final h2 { font-size: clamp(1.3em, 4.5vw, 1.7em); margin-top: 0; }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section class="c-hero">
+				<p class="c-eyebrow">For independent consultants</p>
+				<h1>Stop losing good proposals to silence.</h1>
+				<p class="c-lede">
+					You're paid to give clear advice, not to remember who to chase.
+					Buzzyfly shows which prospect or client needs an email today and has that email written.
+				</p>
+				<a class="c-cta" href="/store#digital-system">See the app and the price →</a>
+				<p class="c-note">{system.price} once. No subscription. Works in your browser and on your phone.</p>
+				<a class="c-demo" href="/demo">Or try the free demo first, no sign-up</a>
+			</section>
+
+			<section class="c-section" aria-labelledby="moments-heading">
+				<h2 id="moments-heading">Four moments that cost consultants time and money</h2>
+				<div class="moments">
+					{MOMENTS.map((m) => (
+						<div class="moment">
+							<h3>{m.when}</h3>
+							<p class="pain">{m.pain}</p>
+							<p class="app">{m.app}</p>
+						</div>
+					))}
+				</div>
+			</section>
+
+			<section class="c-section featured" id="digital-system">
+				<ProductCallout productId={system.id} featured headingLevel="h2" />
+			</section>
+
+			<section class="c-section faq" aria-labelledby="faq-heading">
+				<h2 id="faq-heading">Questions consultants ask</h2>
+				{FAQ.map((item) => (
+					<details>
+						<summary>{item.q}</summary>
+						<p>{item.a}</p>
+					</details>
+				))}
+			</section>
+
+			<section class="c-final">
+				<h2>Run your practice the way you'd tell a client to run theirs.</h2>
+				<a class="c-cta" href="/store#digital-system">Go to the store →</a>
+				<p class="c-note">One payment of {system.price}. {BUZZYFLY_CONFIG.guaranteeShort}</p>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
