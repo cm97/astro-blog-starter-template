@@ -1013,3 +1013,13 @@ You keep your rate, and a cautious buyer gets an easy yes. If there's still no r
 
 Buzzyfly has the day 3, 7 and 14 proposal follow-ups ready to copy for every client. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=smaller-first-step
+
+### cartoon-waiting-on-logins | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-waiting-on-logins.mp4
+Title: Start date, no logins? Ask for access on day 2
+The start date arrives and you still don't have the logins or the files. By day 6 you're still waiting on a password.
+
+The Buzzyfly Digital System puts "Get logins, files and access you need" on your Today list on day 2 of each client's onboarding, so it gets asked for early. Tick it off when you have it and the checklist moves on.
+
+Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-waiting-on-logins
+$49 once. Browser app. No subscription.
