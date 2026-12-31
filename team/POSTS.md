@@ -741,7 +741,7 @@ When they come back, the new date is already in writing.
 Buzzyfly has the scope reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=feedback-moves-the-date
 
-### welcome-back-terms | ready | facebook: professional portfolio
+### welcome-back-terms | posted 2026-12-31, id 1115192551682116_122156445057356277 | facebook: professional portfolio
 Image: none
 A client ghosted you for weeks. Now they're back: "Can we pick this up again?"
 
