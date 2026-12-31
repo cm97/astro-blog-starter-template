@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-31 design-appblog: the featured "lead story" card on /blog now lifts and turns its title accent-blue on hover (PR #595), matching the grid, related-reads and prev/next cards | the featured card was the only card on the blog missing the shared hover-lift, so hovering it felt dead; added transform+shadow with a prefers-reduced-motion guard, resting state unchanged, no overflow at 375/1280 | nothing blocked
 2026-12-31 sales-b: (15) Product Hunt kit: launch day picked, Tue 5 Jan 2027 at 12:01am PT (Wed 6 Jan back-up), schedulable today, free-tools line for the first comment, all launch images and 5 tool pages checked live + (16) free-tool post deposit-calculator-free-tool for /deposit-calculator + (17) backlog item free-tools-email: link the rate calculator and invoice tools from the subscriber emails | FUNDING.md was checked 12-29, so role 20 waits; newsletter search found no new freelancer-specific outlet with a published price, so none added | owner: schedule the Product Hunt launch today for 5 Jan; Secretsos and Amber close tonight; PP1-PP31 still unsent
 2026-12-31 SECURITY: 668f012, dc73ff7, 8d120a4 and 6a13c7e (blog post edits) went to main without a PR; live-site rules check passes on main.
 2026-12-31 Test team: 20/20 pass; fixed a payment-detection overclaim in a direct-pushed post | Stripe connector not signed in
