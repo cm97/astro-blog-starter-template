@@ -1444,6 +1444,13 @@ many sales. Post it from the owner's own HN account (an old account with some hi
 
 ### Product Hunt launch kit (role 15, 2026-11-03)
 
+**Update 2026-12-31 (role 15): pick the day and schedule it now.**
+- **Day:** Tuesday 5 January 2027, scheduled for 12:01am Pacific (Wednesday 6 January as the back-up). Product Hunt lets you schedule up to a month ahead, so the owner can submit and schedule today. It is the first full working week of the year, which fits a "set up your client follow-ups for the new year" angle.
+- **First gallery slot:** the 19-second demo SAMqZ-9jjvA (https://www.youtube.com/watch?v=SAMqZ-9jjvA) still works. Keep the three images after it (all three load on buzzyfly.com, checked 12-31).
+- **Add to the first comment, after the price line:** "There are also free tools on the site, no sign-up, nothing leaves your browser: an overdue-invoice email writer, a scope-creep reply, an hourly rate floor calculator, an invoice checklist and a deposit calculator (buzzyfly.com/tools)." All five pages load, checked 12-31.
+- **Morning-of check (owner, 5 minutes):** open /demo, /store and the $49 Stripe link; post the first comment; then reply to every comment through the day. Ask for feedback, never for upvotes.
+- **Day after:** log `ph-launch` visits, buy clicks and sales on the scoreboard from D1 funnel_daily.
+
 **Update 2026-12-22 (role 15):** use these changes on launch day.
 - **Link:** https://buzzyfly.com/demo?utm_source=producthunt&utm_medium=launch&utm_campaign=ph-launch (the free demo with sample clients; the site's header and video end cards now send visitors there first, and it links on to /store).
 - **First gallery slot:** a YouTube video, since the gallery takes one. Use the 19-second demo "Proposal quiet for a week? Ask which part doesn't fit" (https://www.youtube.com/watch?v=SAMqZ-9jjvA). Keep the three images after it.
