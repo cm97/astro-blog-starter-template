@@ -761,6 +761,13 @@ The deposit is paid, and the next step is the kickoff call. Book it in one email
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-kickoff-invite
 $49 once, no subscription.
 
+### deposit-calculator-free-tool | ready | facebook: professional portfolio
+Image: none
+Starting a new project in January? Decide the deposit before you send the proposal, not after the client says yes.
+
+Put in the project price and the share you want up front. The free deposit calculator splits it into the deposit and the payments after it, and gives you a payment-terms line to paste into your proposal. No sign-up, and nothing leaves your browser.
+https://buzzyfly.com/deposit-calculator?utm_source=facebook&utm_medium=social&utm_campaign=deposit-calculator-free-tool
+
 ### invoice-checklist-free-tool | ready | facebook: professional portfolio
 Image: none
 New year, first invoice. Before you hit send, check it has what a client's accounts team needs to pay it without asking you questions:

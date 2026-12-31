@@ -3,6 +3,8 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2026-12-31 sales-b: (15) Product Hunt kit: launch day picked, Tue 5 Jan 2027 at 12:01am PT (Wed 6 Jan back-up), schedulable today, free-tools line for the first comment, all launch images and 5 tool pages checked live + (16) free-tool post deposit-calculator-free-tool for /deposit-calculator + (17) backlog item free-tools-email: link the rate calculator and invoice tools from the subscriber emails | FUNDING.md was checked 12-29, so role 20 waits; newsletter search found no new freelancer-specific outlet with a published price, so none added | owner: schedule the Product Hunt launch today for 5 Jan; Secretsos and Amber close tonight; PP1-PP31 still unsent
+2026-12-31 SECURITY: 668f012, dc73ff7, 8d120a4 and 6a13c7e (blog post edits) went to main without a PR; live-site rules check passes on main.
 2026-12-31 Test team: 20/20 pass; fixed a payment-detection overclaim in a direct-pushed post | Stripe connector not signed in
 2026-12-31 SECURITY: 3aa0937, dd4cafb and 668f012 went to main without a PR.
 2026-12-30 video-poster: YouTube cartoon-kickoff-ping-pong (_sK0ofk7xoY, https://www.youtube.com/watch?v=_sK0ofk7xoY) uploaded; Instagram demo-video-revisions "still processing" twice more, not live (4 tries over 2 days, so marked blocked for instagram; newest media still 18352942348285065 from 12-22, checked before and after); Facebook skipped (social-poster posted today, #586) | YouTube is back to one upload a day; Instagram has published 1 Reel out of the last 17 tries | owner: post one Reel by hand in the Instagram app to see if it processes
