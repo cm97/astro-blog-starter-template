@@ -8,7 +8,7 @@ category: onboarding
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
-featuredProductDescription: "Browser app that puts the intake nudge on Today the moment the deposit lands, fills the client name and project, and keeps the full onboarding checklist next to the weekly reset. One-time."
+featuredProductDescription: "Browser app with a 10-step onboarding plan for every new client: the Today screen shows when the intake questions are due, the email is filled with the client name and project, and the weekly reset sits next to it. One-time."
 ---
 
 The deposit cleared. You sent the welcome and the intake link. Then nothing. The kickoff date is three days out and the form is still empty.
@@ -140,6 +140,6 @@ That is the whole sequence from the phone. No new document. No rewrite.
 
 You can paste them today. They work until a slammed Thursday. Then the day-2 window passes, the log is empty, and the kickoff arrives with no form and no private note.
 
-The same two lines, plus the full onboarding checklist and the 20-minute Monday reset, live inside the Buzzyfly Digital System so the cadence still runs when delivery is on fire. The Today screen shows the intake is due. The email is already filled with the name and project. You copy, send, and mark it done. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The 10-step onboarding plan (intake questions included) and the 20-minute Monday reset live inside the Buzzyfly Digital System, and you can save these two nudges as your own emails. The Today screen shows the intake is due. The email is already filled with the name and project. You copy, send, and mark it done. One browser app. One-time $49. Opens after purchase. No download. No Excel. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
