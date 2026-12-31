@@ -604,7 +604,7 @@ The proposal said two rounds of changes. Now the client wants a fourth. You don'
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-revisions
 $49 once, no subscription.
 
-### demo-video-change-order | posted 2026-12-05, youtube id e5O01mQrm4k (https://www.youtube.com/watch?v=e5O01mQrm4k); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
+### demo-video-change-order | posted 2026-12-05, youtube id e5O01mQrm4k (https://www.youtube.com/watch?v=e5O01mQrm4k); instagram tried 2026-12-31, "still processing" twice, not live (media checked before and after); ready for instagram, facebook | youtube, instagram: SAMS Service, facebook: professional portfolio
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/buzzyfly-demo-change-order.mp4
 Title: "Can you also add this?" Confirm it in writing first
 A client asks for one more thing and you say yes on a call. Two weeks later nobody remembers the price or the new date. This is the real Buzzyfly app with sample clients: pick the client and "Confirm a change in writing", and the email lists what's added, the extra price and the new delivery date, and asks them to reply "approved" before you start. Fill the brackets, copy it and send it from your own inbox.
@@ -981,7 +981,7 @@ Image: https://buzzyfly.com/social/buzzyfly-discount.jpg
 
 https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=discount-image
 
-### cartoon-awkward-reminder | ready | facebook: professional portfolio, instagram: SAMS Service, youtube
+### cartoon-awkward-reminder | posted 2026-12-31, youtube id JvC27Og_INY (https://www.youtube.com/watch?v=JvC27Og_INY); ready for instagram, facebook | facebook: professional portfolio, instagram: SAMS Service, youtube
 Video: https://raw.githubusercontent.com/cm97/astro-blog-starter-template/main/public/social/video/cartoon-awkward-reminder.mp4
 Title: Invoice due yesterday and too awkward to ask? Send this
 The invoice was due yesterday and asking feels awkward. Four drafts of "so sorry to bother you" later, it's still not sent.
