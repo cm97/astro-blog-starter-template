@@ -3,7 +3,7 @@ title: "The Exact 3-Line Email You Send on Day 3 When a Proposal Goes Quiet"
 seoTitle: "Day-3 Quiet Proposal Exact Nudge Email"
 description: "Paste-ready day-3 follow-up when a proposal has no reply. One short email to send before the weekend."
 pubDate: 2026-12-15
-updatedDate: 2026-12-16
+updatedDate: 2026-12-31
 category: follow-up
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -98,6 +98,11 @@ Same thread. Same subject. Send before 11am.
 18. Phone reminder the night before the day-3: title it with the client name and the three lines.
 19. If the proposal was texted, still log it and send the phone-paste version on day 3.
 20. Cap the open list at the three cash moves from the weekly reset. Extra proposals wait.
+21. Pre-write the day-3, day-7 and day-14 lines in the client note the same hour the proposal leaves so Monday is paste only.
+22. After you send the day-3, write the next touch date on the same line before you close the note. Blank date means it dies by Wednesday.
+23. If the proposal value is under $500, still run the full day-3/7/14 sequence. Small open amounts train you that silence is fine.
+24. Voice-to-text the subject and the three lines first on the phone so you do not type on the keyboard.
+25. At the end of any weekly reset, the only open proposals left are ones you just scheduled a next touch for. Everything else is not Monday work.
 
 ## Phone-only full sequence (from Notes)
 
