@@ -3,6 +3,7 @@ title: "Exact 20-Minute Onboarding Checklist for the First Client of the Year"
 seoTitle: "20-Minute Onboarding Checklist First Client of Year"
 description: "A 20-minute onboarding checklist for your first client in January: welcome email, intake, kickoff date and first deliverable, set before the week fills."
 pubDate: 2026-12-30
+updatedDate: 2027-01-01
 category: systems
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -57,6 +58,14 @@ Next action: confirm intake received
 
 5. **Set the next touch (5 min).** Calendar reminder for 48 hours titled "Check intake from [Name]". If the form is not back, send the one-line nudge. Do not wait until the kickoff.
 
+## If the intake comes back incomplete
+
+Do not restart the 20 minutes. Reply in the same thread with the exact missing fields and a hard date.
+
+> Hi [Name], thanks for the form. Still need [field 1] and [field 2] by [date] so the first deliverable stays on [original date]. Everything else looks good.
+
+If they miss that date, move the first deliverable in writing before you start work. Do not absorb the slip.
+
 ## Extra concrete steps that keep the first client on track
 
 - Put the 20-minute onboarding block on the calendar the moment the deposit lands. Title it "Onboard [Name] — do not move." Delivery will eat it if it is not protected.
@@ -65,6 +74,7 @@ Next action: confirm intake received
 - After you send the welcome, open the Today list and add the intake check as the next action. If it is not written, it disappears.
 - If they reply with the intake the same day, stop the timer, log the answers, and move the first deliverable date only if the answers change the scope in writing.
 - At Friday close, confirm the kickoff is still on the calendar and the first deliverable date is still locked. If either moved, send the one-line confirmation before you shut the laptop.
+- January note: the first client sets the tone. If onboarding is clean by Friday, the next quiet proposal gets a follow-up instead of another scramble.
 
 ## Exact lines you can paste from the phone
 
@@ -81,6 +91,10 @@ Intake nudge at 48 hours if quiet:
 If they ask to move the kickoff:
 
 > Got it. New kickoff [date and time]. First deliverable stays on [original date] unless we change it in writing.
+
+Incomplete intake reply:
+
+> Still need [missing fields] by [date] to keep the first deliverable on track. Rest of the form is good.
 
 ## What still breaks when this only lives in your head
 
