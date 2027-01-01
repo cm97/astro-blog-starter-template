@@ -3,7 +3,7 @@ title: "The 20-Minute Weekly Reset That Doesn't Die by Thursday"
 description: "A 20-minute weekly reset for solo operators. A Monday sheet, a Wednesday check and a 12-minute Thursday cash salvage that keep follow-ups alive."
 category: "planning"
 pubDate: "Sep 01 2026"
-updatedDate: "Dec 15 2026"
+updatedDate: "Jan 01 2027"
 heroImage: "/buzzyfly-brand-about.jpg"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
@@ -230,7 +230,7 @@ Set one reminder for Monday 9am titled "Reset — open the sheet."
 - Put the Monday slot on the calendar as a recurring 20-minute block titled "Reset — do not move." If it is not protected, delivery eats it.
 - Keep the filled Monday sheet in the same folder as the onboarding checklist and the scope reply. One open, all three available.
 - When a fourth priority appears mid-week, write it on a parking line. It does not enter the three until Monday.
-- After any client payment clears, add one line to next Monday's "Still open": the day-2 or day-7 onboarding touch. The reset is how week two stays quiet-free.
+- After any client payment clears, add one line to next Monday's "Still open", the day-2 or day-7 onboarding touch. The reset is how week two stays quiet-free.
 - Cap follow-ups at two per reset. Five becomes a blast and the habit dies.
 - Log the invoice amount on the same note the day it leaves. Missing numbers become missing cash.
 - If three clients reply at once, park the non-cash ones. The reset only protects money and the next delivery date.
@@ -279,3 +279,16 @@ The Digital System ($49) is the reset plus onboarding and follow-ups, so a slamm
 One-time. Yours to keep. Not a subscription. Not a coaching call. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
+
+## Extra cash-protect steps that survive a slammed Monday
+
+- Before you open the Monday sheet, check the last unpaid invoice. If it is past 7 days, send the reminder first. Cash before planning.
+- Cap the three priorities so one is always a money move: follow-up, invoice, or deposit collection.
+- After sending the two follow-ups, write the exact time next to each name. No time written means it did not leave.
+- If a scope ask is waiting, park it with the two-option line before you finish Block 4. Do not leave it for "later."
+- At the end of the 20 minutes, screenshot the filled sheet and drop it in the same note as the onboarding checklist. One place for all three systems.
+- On phone only: dictate the three priorities into Notes, send the two one-sentence follow-ups, set the calendar blocks, close the app. The full clear can wait.
+- If Monday is already gone, run the Thursday salvage the same day you remember. Do not restart the week from zero.
+- Log the dollar amount of open invoices at the bottom every week. If the number rises, next priority is the oldest one.
+- After any yes, open the onboarding sequence the same hour and add the client to next Monday's Still open before you close the tab.
+- Keep the Stripe link for the Digital System in the same note so the reset and the system stay next to each other.
