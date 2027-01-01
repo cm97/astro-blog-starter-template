@@ -1053,3 +1053,9 @@ No surprise, and you're not the bad guy.
 
 Buzzyfly has the revision-limit reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
 https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=count-the-rounds
+
+### every-client-image | ready | facebook: professional portfolio
+Image: https://buzzyfly.com/social/buzzyfly-every-client.jpg
+Clients spread across notes, DMs and your head? The Buzzyfly Digital System keeps every client on one list by stage (lead, proposal sent, active, invoice sent, finished). The Today screen shows what's due: follow-ups with the email already written, plus onboarding steps. Open invoices and the total still owed are at the top. You send each email yourself. $49 once, works in your browser, no subscription. Try the free demo first, no sign-up:
+
+https://www.buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=every-client-image
