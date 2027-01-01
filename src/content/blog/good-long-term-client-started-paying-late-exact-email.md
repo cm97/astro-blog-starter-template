@@ -6,7 +6,7 @@ pubDate: 2026-12-30
 category: "follow-up"
 featuredProductTitle: "Buzzyfly Digital System"
 featuredProductPrice: "$49"
-featuredProductDescription: "Browser app with invoice follow-ups 1, 7 and 14 days after you invoice, written and ready to copy when they're due."
+featuredProductDescription: "Browser app with invoice follow-ups 1, 7 and 14 days after the due date, written and ready to copy when they're due."
 featuredProductUrl: "https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00"
 ---
 
@@ -76,7 +76,7 @@ For a client who sends new work while an invoice is still open, see the [rush re
 
 The hard part isn't writing one email. It's noticing on day 7 that it's day 7.
 
-The Buzzyfly Digital System puts the invoice follow-ups on your Today list 1, 7 and 14 days after you move the client to "invoiced", already written with the client's name, project and amount. The day-7 one asks about a missing PO number or billing contact. The day-14 one pauses new work. You copy each one and send it from your own inbox.
+The Buzzyfly Digital System puts the invoice follow-ups on your Today list 1, 7 and 14 days after the due date you enter, already written with the client's name, project and amount. The day-7 one asks about a missing PO number or billing contact. The day-14 one pauses new work. You copy each one and send it from your own inbox.
 
 Want to see it first? [Try the free demo](/demo) with sample clients. No sign-up.
 
