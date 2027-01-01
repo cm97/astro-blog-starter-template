@@ -3,7 +3,7 @@ title: The 5 Templates People Ask For After a Client Ghosts
 description: Exact day-3, day-6, and day-12 follow-up lines plus intake, scope, and Monday reset copy after a client goes quiet.
 category: sales
 pubDate: Oct 02 2026
-updatedDate: Dec 23 2026
+updatedDate: Jan 01 2027
 heroImage: '/blog-placeholder-1.jpg'
 featuredProductTitle: Buzzyfly Digital System
 featuredProductPrice: $49
@@ -189,3 +189,15 @@ Copy these into texts, DMs, or posts. Each points at the templates and the $49 s
 19. Ghosted client has no next date = dead pipeline. Copy the calendar card and the five lines: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Digital System $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
 
 20. Monday is for new work, not chasing silence. Exact follow-ups after a client ghosts: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts App opens after $49 checkout: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+## 5 paste-ready phone snippets (Jan 1)
+
+21. Client ghosted after proposal? Send the day-3 one-question bump today. Full day-3/6/12 sequence + intake + scope: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts $49 Digital System: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+22. Silence after the proposal is an open file. Close it or move it with these exact lines. https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Browser app $49 one-time: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+23. Do not rewrite the pitch. Calendar the day-3 bump the minute you send the proposal. Templates: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Get the system $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+24. Ghosted client eating the week? Day-3 bump, day-6 yes/later/no, day-12 close, plus Monday reset. https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts Digital System $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
+
+25. Open proposals past day 6 with no next date = dead pipeline. Copy the five templates: https://buzzyfly.com/blog/templates-people-ask-for-after-a-client-ghosts App opens in browser after $49: https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00
