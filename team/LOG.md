@@ -3,6 +3,8 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2027-01-01 sales-a: 7 new real leads L115 to L121 with replies R115 to R121 (sloppy week-1 onboarding, enforcing a revision limit, asking for a promised review, knowing what's ready to invoice, a disputed change order, ghosting after free work, unpaid Upwork VAs), FAQ, scoreboard rows for 4 posts since 12-30, 2 posts queued (week-one-shape, count-the-rounds), ad set still parked; main was green on arrival (#604) | L115 describes the app's day 0 to 10 onboarding plan in a buyer's own words | owner: post R115 and R118 (0 of 121 replies posted so far); CLAUDE.md's 2026-12-24 funding date has passed, so decide whether to keep going
+SECURITY: 2027-01-01 three more blog commits went straight to main without a PR (b899740, 0c56209, 3f926d8). Checked: build green, no banned items in src/, only the 4 allowed Stripe links. Route posts through a PR.
 2027-01-01 Test team: 20/20 pass; fixed 2 overclaims in direct-pushed posts; harness now covers /for/consultants | Stripe connector not signed in
 2027-01-01 SECURITY: 6a13c7e and 3d8704a went to main without a PR.
 2026-12-31 video-poster: YouTube cartoon-awkward-reminder (JvC27Og_INY, https://www.youtube.com/watch?v=JvC27Og_INY) uploaded; Instagram demo-video-change-order "still processing" twice, not live (newest media still 18352942348285065 from 12-22, checked before and after); Facebook skipped (social-poster posted today, #596) | YouTube has taken 3 uploads in a row since the 429 cleared; Instagram has refused every Reel for 9 days | owner: post one Reel by hand in the Instagram app to see if it processes

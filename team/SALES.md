@@ -79,7 +79,10 @@ Kept by Sales teams A and B (TEAM.md "Sales team"). Real, public sources only.
 | ai-feedback-list, proposal-silence-image | Facebook: professional portfolio | 2026-12-28, 2026-12-29 | ? | ? | ? |
 | cartoon-after-the-yes | YouTube Shorts (first upload since 12-18) | 2026-12-29 | ? | ? | ? |
 | one-line-promise, smaller-first-step | Facebook queue (POSTS.md, added 2026-12-30) | not posted yet | - | - | - |
-| Community replies R1 to R114 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
+| feedback-moves-the-date, welcome-back-terms | Facebook: professional portfolio | 2026-12-30, 2026-12-31 | ? | ? | ? |
+| cartoon-kickoff-ping-pong, cartoon-awkward-reminder | YouTube Shorts | 2026-12-30, 2026-12-31 | ? | ? | ? |
+| week-one-shape, count-the-rounds | Facebook queue (POSTS.md, added 2027-01-01) | not posted yet | - | - | - |
+| Community replies R1 to R121 (leads below) | Reddit / Facebook groups, owner posts | not posted yet (no LOG line says otherwise) | - | - | - |
 | Whole site, ad check 2026-11-06 (LOG #215) | mostly direct | to 11-06 | 96 | 1 (first, direct to /) | 0 |
 | Whole site 11-03..04 (sales-b, LOG 2026-11-04) | 9 YouTube, rest direct | - | 38 views | 0 | 0 |
 | Demo videos (weekly check 2026-12-28) | YouTube Shorts, Instagram Reels | 2026-12-21 to 12-28 | YouTube channel: 390 views total (388 on 12-14), 39 public videos, 0 subscribers; no new upload since 12-18 (every upload since 12-22 refused with 429). Instagram: newest Reel 12-22, no insights. D1 funnel_daily since 12-21: 0 youtube or instagram rows; Facebook text posts only: /overdue-invoice-email 13, /demo 8, /store 4 | see left | 0 | 0 |
@@ -213,6 +216,13 @@ self-promotion rule in the sidebar, then post.** Reddit replies carry no link by
 | L112 | 2026-12-29 | [r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1yws3hu/i_need_help_getting_out_of_an_annual_retainer/) | "I need help getting out of an annual retainer contract I signed in October ... a retainer client I've been working with for the past three years" | warm | R112 | draft, owner posts |
 | L113 | 2026-12-28 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yvsvly/client_left_me_for_a_big_seo_firm_because_they/) | "Client left me for a big seo firm because they charge more, now he wants to come back" | warm | R113 | draft, owner posts |
 | L114 | 2026-12-28 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yvssgm/first_time_freelancer_question/) | "a potential client reach out asking me for about 2 months of work for 3d modeling ... they asked me to just provide them a quote" | warm | R114 | draft, owner posts |
+| L115 | 2026-12-31 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yy3ij2/do_you_think_most_difficult_clients_are_actually/) | "Do you think most 'difficult clients' are actually created during sloppy week-1 onboarding, or are bad clients just bad clients?" | hot | R115 | draft, owner posts |
+| L116 | 2026-12-30 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yximan/freelance_designers_how_do_you_actually_enforce/) | "how do you actually enforce your 2-revision limit without feeling like the 'bad guy' over email? ... right after round 2, the client replies with [more]" | hot | R116 | draft, owner posts |
+| L117 | 2026-12-31 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yxraxu/a_happy_client_said_he_would_leave_me_a_review/) | "A happy client said he would leave me a review and I keep putting off the reminder. How do you ask without it feeling like a chase?" | warm | R117 | draft, owner posts |
+| L118 | 2026-12-30 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yxn5i6/where_do_you_mark_a_job_ready_to_invoice_so_fri/) | "Where do you mark a job 'ready to invoice' so Fri billing is straightforward? ... Figuring out which jobs got approved means opening six email threads" | hot | R118 | draft, owner posts |
+| L119 | 2026-12-31 | [r/smallbusiness](https://www.reddit.com/r/smallbusiness/comments/1yxvins/how_do_service_owners_handle_disputed_change/) | "How do service owners handle disputed change orders without holding up the whole invoice?" | warm | R119 | draft, owner posts |
+| L120 | 2026-12-31 | [r/Freelancers](https://www.reddit.com/r/Freelancers/comments/1yxq8s9/first_time_young_freelancer_any_advice_is_welcome/) | "I've done some projects for free before, but have encountered problems with client ghosting, so I don't want to get my time wasted anymore" | warm | R120 | draft, owner posts |
+| L121 | 2026-12-30 | [r/Upwork](https://www.reddit.com/r/Upwork/comments/1yxgfzv/are_we_scammed_by_client/) | "Several other VAs and I have not been paid by our Upwork client ... the last two weeks are still unpaid. The client did not fund our contracts" | warm | R121 | draft, owner posts |
 
 ### Draft replies (team A, role 4, 2026-11-02)
 
@@ -1112,6 +1122,64 @@ Then send it: "Here's the quote in phases. Happy to adjust the scope if you have
 
 Best two to post first this round: **R108** (the core problem the app's Today list solves, in the owner's own words) and **R111** (a common, specific late-payment case with a clear script).
 
+### Draft replies, round 22 (team A, role 4, 2027-01-01)
+
+Found 2027-01-01 with the Reddit search provider (scrapecreators, 6 credits), past week only,
+dates from each post's created time. Same limits: snippets only, the owner checks each thread
+and the sub's rules. No links on Reddit. Skipped: first-client and platform posts, "would you
+pay for this" posts, and an SEO freelancer planting Reddit comments (not a fit, and not ours to join).
+
+**R115 (L115, are difficult clients created in a sloppy week-1 onboarding?).**
+In my experience, a lot of them are. When week one is vague, clients fill the gap with anxiety, and anxiety looks like micromanagement. What prevents most of it:
+- Day 0: a welcome email the same day they sign, with what happens next and when.
+- Day 1 to 3: a kickoff call, then a written summary: goals, who approves what, how you'll communicate, first delivery date.
+- Day 5: confirm that first delivery date in writing.
+- Day 7: a short check-in (what's done, what's next, what you need from them).
+- Day 10: deliver something visible, even small.
+A client who knows what's happening and when rarely needs to chase you. Some bad clients are just bad clients, but week one is where you find out which is which.
+
+**R116 (L116, enforcing a 2-revision limit without being the bad guy).**
+Don't enforce it at the end. Count it out loud the whole way, so round 3 is never a surprise:
+- Round 1: "Here's round 1 of 2. Send everything you'd like changed in one list."
+- Round 2: "Here's round 2, the last one included. After this, extra rounds are [price] each."
+- After round 2: "Happy to make these changes. They'd be a third round, which is [price]. Shall I go ahead, or would you like to pick the most important ones to fold into a small final tweak?"
+The last option gives them a way to say yes without feeling billed. Counting the rounds early keeps you from being the bad guy later.
+
+**R117 (L117, reminding a happy client about the review they promised).**
+Make it effortless and time-boxed, and send it once:
+"Hi [name], thanks again for the kind words on [project]. If you still have a minute, here's the direct link to leave a review: [link]. Two or three sentences is perfect. No worries at all if now's not a good time."
+The direct link matters more than the wording. If you'd like, offer a starting point: "Some people mention [what we did] and [how it went]." Then let it go. One friendly reminder is fine. A second starts to feel like a chase.
+
+**R118 (L118, knowing which jobs are ready to invoice on Friday).**
+Move the approval out of email and into one status:
+- One list of jobs with a status column: in progress, awaiting sign-off, approved (ready to invoice), invoiced, paid.
+- When a client says "looks good" anywhere, change the status that day and paste the quote (or the date) into a notes column.
+- Friday: filter for "approved", invoice them all, move them to "invoiced" with a due date.
+- Ask for sign-off in a consistent way: "Reply 'approved' and I'll send the invoice." That makes the thread easy to find later.
+Ten minutes of status upkeep during the week saves the Friday dig through six threads.
+
+**R119 (L119, disputed change orders holding up the whole invoice).**
+Split them. Invoice the agreed work now, and put the disputed change order on its own invoice or hold it as a separate line to settle:
+"Attached is the invoice for the original scope, due [date]. I've taken [change] off so it doesn't hold anything up. Let's agree that one separately: here's what was asked for on [date] and what it involved."
+Going forward, get each change approved in writing before doing it ("That's [price]. Shall I go ahead?"). A short reply saying yes is what stops the dispute later.
+
+**R120 (L120, new freelancer ghosted after free work).**
+The fix is to stop doing free projects and make the first step small and paid:
+- Offer a small paid starter (a single design, a short sample, a style direction) at a low fixed price, credited to the full project.
+- Take a deposit before starting anything bigger. 30 to 50% is normal.
+- Put the scope, the number of revisions and the payment terms in a short agreement, even an email the client replies "agreed" to.
+- Follow up on quotes on a schedule (day 3, 7, 14), then let it go.
+Clients who won't pay anything upfront tend to be the ones who ghost. A paid first step filters them kindly.
+
+**R121 (L121, VAs unpaid for two weeks on unfunded Upwork contracts).**
+Sorry, that's stressful. On hourly contracts, Upwork's payment protection covers hours logged with the desktop tracker (Work Diary) that match the contract, even if the client hasn't paid, so check how your hours were recorded. Then:
+- Open a support ticket straight away with the contract IDs, your logged hours and the messages. Several of you reporting the same client helps.
+- Stop work until payment is sorted.
+- Keep all communication on Upwork.
+For next time: on fixed-price, only work on funded milestones. On hourly, always track time with the Upwork app.
+
+Best two to post first this round: **R115** (exactly the onboarding plan the app has, day 0 to day 10) and **R118** (a clear weekly billing routine).
+
 ### Lead research and outreach (roles 5 and 6)
 
 No businesses added this run. The searches found only vendor blogs and courses, not small
@@ -1181,6 +1249,8 @@ sellers are reaching these threads too. Answer fast and helpfully, or not at all
 **2026-12-28:** 0 businesses added. Questions answered above (L103 to L107). No cold notes drafted.
 
 **2026-12-30:** 0 businesses added. Questions answered above (L108 to L114). No cold notes drafted.
+
+**2027-01-01:** 0 businesses added. Questions answered above (L115 to L121). No cold notes drafted.
 
 ## Partners
 
@@ -1657,9 +1727,18 @@ Buyer doubts about Buzzyfly to answer on /store (for the Web builders): "Is it a
 - "Client left for a bigger firm and wants to come back." Your current terms, with no discount.
 - "Quoting two months of work without a budget." Quote in milestones, with a deposit.
 
+### Added 2027-01-01 (from L115 to L121)
+- "Are difficult clients created by a sloppy week one?" Often, yes. Post idea: week-one-shape (POSTS.md). A dated onboarding plan from day 0 to day 10.
+- "How do I enforce a 2-revision limit without being the bad guy?" Post idea: count-the-rounds (POSTS.md). Count the rounds out loud from round 1.
+- "How do I remind a happy client about a review?" Once, with a direct link.
+- "How do I know which jobs are ready to invoice?" One status list, with approvals recorded the day they come in.
+- "A disputed change order is holding up the whole invoice." Invoice the agreed work now and settle the change separately.
+- "New freelancer ghosted after free work." A small paid first step, then a deposit.
+- "Upwork VAs unpaid on unfunded contracts." Tracked hours, a support ticket, and stop work.
+
 ## Ready ad set (role 9, waiting for the owner's yes and daily budget)
 
-Parked (still, checked 2026-12-30): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
+Parked (still, checked 2027-01-01): the owner said no paid ads on 2026-11-03, and the 5-day launch-ad-1 test ended 11-10 with 0 tracked visits, verdict stop. Kept ready only in case the owner changes that; it needs their yes and a daily budget. If it's ever used, send it to /demo, not /store: cold ad visitors need to see the app first.
 - Platform: Facebook and Instagram (Meta), objective "Traffic" to /store.
 - Audience: US, UK, CA, AU; ages 25 to 55; interests freelancing, Upwork, Fiverr, life coaching, small business owners, self-employment.
 - Image: https://buzzyfly.com/social/buzzyfly-digital-system-1.jpg

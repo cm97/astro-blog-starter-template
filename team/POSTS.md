@@ -1023,3 +1023,33 @@ The Buzzyfly Digital System puts "Get logins, files and access you need" on your
 
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=cartoon-waiting-on-logins
 $49 once. Browser app. No subscription.
+
+### week-one-shape | ready | facebook: professional portfolio
+Image: none
+A lot of "difficult clients" start as anxious clients in a vague first week.
+
+Give week one a shape:
+Day 0: welcome email the day they sign.
+Day 1 to 3: kickoff call, then a written summary of goals, approvals and dates.
+Day 5: confirm the first delivery date in writing.
+Day 7: a short check-in.
+Day 10: deliver something visible, even small.
+
+A client who knows what happens next rarely needs to chase you.
+
+The Buzzyfly Digital System's onboarding plan puts each of these steps on your Today list, with the email written for you to copy and send. Try the free demo, no sign-up. $49 once, no subscription.
+https://buzzyfly.com/demo?utm_source=facebook&utm_medium=social&utm_campaign=week-one-shape
+
+### count-the-rounds | ready | facebook: professional portfolio
+Image: none
+Your contract says two rounds of revisions. Round 3 still arrives as if it were round 1.
+
+Don't enforce the limit at the end. Count it out loud the whole way:
+Round 1: "Here's round 1 of 2. Send everything you'd like changed in one list."
+Round 2: "Here's round 2, the last one included. Extra rounds are [price] each."
+After that: "Happy to. That'd be a third round at [price]. Shall I go ahead?"
+
+No surprise, and you're not the bad guy.
+
+Buzzyfly has the revision-limit reply and change-order email ready to copy for every client. $49 once, works in your browser, no subscription.
+https://buzzyfly.com/store?utm_source=facebook&utm_medium=social&utm_campaign=count-the-rounds
