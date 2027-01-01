@@ -761,7 +761,7 @@ The deposit is paid, and the next step is the kickoff call. Book it in one email
 Try the free demo, no sign-up: https://buzzyfly.com/demo?utm_source=social&utm_medium=social&utm_campaign=demo-video-kickoff-invite
 $49 once, no subscription.
 
-### deposit-calculator-free-tool | ready | facebook: professional portfolio
+### deposit-calculator-free-tool | posted 2027-01-01, id 1115192551682116_122156624505356277 | facebook: professional portfolio
 Image: none
 Starting a new project in January? Decide the deposit before you send the proposal, not after the client says yes.
 
