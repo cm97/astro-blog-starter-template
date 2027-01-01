@@ -1,7 +1,7 @@
 ---
 title: "Exact 12-Minute January 2 Pipeline Sweep for Quiet Proposals and Late Invoices"
 seoTitle: "12-Minute January 2 Pipeline Sweep Quiet Proposals"
-description: "12-minute checklist and paste-ready emails to close or release quiet December proposals and late invoices on January 2 so the year starts with cash moving."
+description: "12-minute checklist and paste-ready emails to close or release quiet December proposals and late invoices on January 2."
 pubDate: 2026-12-31
 category: follow-up
 featuredProductTitle: "Buzzyfly Digital System"
