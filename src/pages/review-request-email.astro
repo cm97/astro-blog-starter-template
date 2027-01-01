@@ -1,0 +1,162 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import ProductCallout from "../components/ProductCallout.astro";
+
+// Free tool: writes the email that asks a happy client for a review, or
+// reminds one who promised. Sales lead L117 (team/SALES.md): "A happy client
+// said he would leave me a review and I keep putting off the reminder. How do
+// you ask without it feeling like a chase?" The offer copy names only the
+// app's real "30-day check-in after the project" email (appContent.ts,
+// done-checkin), which asks how it's going and for referrals, not reviews.
+// Nothing typed here is saved or sent. No network calls.
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Review Request Email (Free): Ask a Client for a Review Without Chasing — Buzzyfly"
+			description="Write the email that asks a happy client for a review, or reminds one who promised. Short, easy to say yes to, with your review link in it. Free, no sign-up, nothing leaves your browser."
+		/>
+		<style>
+			main { width: 960px; }
+			.hero { text-align: center; padding: 1.5em 0 1em; }
+			.hero h1 { font-size: clamp(1.7em, 5vw, 2.5em); line-height: 1.15; margin: 0 0 0.35em; }
+			.hero p { color: rgb(var(--gray-dark)); max-width: 620px; margin: 0 auto; line-height: 1.6; }
+			.privacy { font-size: 0.85em; color: rgb(var(--gray)); margin-top: 0.6em; }
+			.tool { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5em; margin: 1.5em 0 2.5em; align-items: start; }
+			@media (max-width: 760px) { .tool { grid-template-columns: 1fr; } }
+			.panel { border: 1px solid rgb(var(--gray-light)); border-radius: 14px; padding: 1.25em; background: #fff; }
+			.panel h2 { font-size: 1.1em; margin: 0 0 0.8em; }
+			.field { margin-bottom: 0.9em; border: 0; padding: 0; min-width: 0; }
+			.field > label, .field legend { display: block; font-weight: 700; font-size: 0.9em; margin-bottom: 0.3em; padding: 0; }
+			.field .hint { font-weight: 400; color: rgb(var(--gray)); }
+			.field input[type="text"], .field input[type="url"] {
+				width: 100%; box-sizing: border-box; min-height: 44px; padding: 0.55em 0.7em;
+				border: 1px solid rgb(var(--gray-light)); border-radius: 8px; font: inherit; background: #fff;
+			}
+			.field input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+			.field .choice { display: flex; gap: 0.6em; align-items: flex-start; min-height: 44px; padding: 0.35em 0; cursor: pointer; font-size: 0.95em; font-weight: 400; line-height: 1.4; }
+			.field .choice input { width: 20px; height: 20px; margin: 0.1em 0 0; flex: none; accent-color: var(--accent); }
+			.out-label { display: block; font-weight: 700; font-size: 0.9em; margin: 0 0 0.3em; }
+			.subject { width: 100%; box-sizing: border-box; min-height: 44px; padding: 0.55em 0.7em; border: 1px solid rgb(var(--gray-light)); border-radius: 8px; font: inherit; background: #fafafa; margin-bottom: 0.8em; }
+			.body { width: 100%; box-sizing: border-box; min-height: 15em; padding: 0.7em; border: 1px solid rgb(var(--gray-light)); border-radius: 8px; font: inherit; font-size: 0.95em; line-height: 1.5; resize: vertical; background: #fafafa; }
+			.copy { min-height: 44px; padding: 0.5em 1.2em; border-radius: 999px; border: 0; background: var(--accent); color: #fff; font: inherit; font-weight: 700; cursor: pointer; margin-top: 0.6em; }
+			.copy:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+			.copied { margin-left: 0.6em; font-size: 0.9em; color: #1d5c36; }
+			.tips { font-size: 0.9em; color: rgb(var(--gray-dark)); line-height: 1.6; padding-left: 1.2em; margin: 1em 0 0; }
+			.tips li { margin-bottom: 0.3em; }
+			.offer { max-width: 640px; margin: 0 auto 3em; text-align: center; }
+			.offer h2 { font-size: clamp(1.3em, 4.5vw, 1.7em); margin: 0 0 0.4em; }
+			.offer > p { color: rgb(var(--gray-dark)); line-height: 1.6; margin: 0 auto; }
+			.offer :global(.product-callout) { text-align: left; margin-top: 1.5em; }
+			.offer .demo-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; margin-top: 0.6em; }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section class="hero">
+				<h1>Ask for the review without feeling like you're chasing.</h1>
+				<p>A happy client said they'd leave a review, and it hasn't happened. Or you never asked. Fill in four fields and get a short email that's easy to say yes to, with your link in it. Free. No sign-up.</p>
+				<p class="privacy">Nothing you type here leaves your browser.</p>
+			</section>
+
+			<section class="tool" aria-label="Review request email writer">
+				<form class="panel" id="rev-form" autocomplete="off" onsubmit="return false">
+					<h2>1. The details</h2>
+					<fieldset class="field">
+						<legend>Where things stand</legend>
+						<label class="choice"><input type="radio" name="situation" value="first" checked /> <span>I haven't asked yet. The project went well.</span></label>
+						<label class="choice"><input type="radio" name="situation" value="promised" /> <span>They said they'd leave one, and it hasn't happened.</span></label>
+						<label class="choice"><input type="radio" name="situation" value="last" /> <span>I've reminded them once already.</span></label>
+					</fieldset>
+					<div class="field">
+						<label for="first">Client's first name</label>
+						<input id="first" type="text" value="Maya" />
+					</div>
+					<div class="field">
+						<label for="project">The project</label>
+						<input id="project" type="text" value="the website refresh" />
+					</div>
+					<div class="field">
+						<label for="link">Your review link <span class="hint">(Google, LinkedIn, Clutch…)</span></label>
+						<input id="link" type="url" inputmode="url" placeholder="https://g.page/r/your-link" />
+					</div>
+					<div class="field">
+						<label for="me">Your name</label>
+						<input id="me" type="text" value="Sam" />
+					</div>
+				</form>
+
+				<div class="panel" aria-live="polite">
+					<h2>2. Your email</h2>
+					<label class="out-label" for="subject">Subject</label>
+					<input class="subject" id="subject" type="text" readonly />
+					<label class="out-label" for="body">Message</label>
+					<textarea class="body" id="body" readonly></textarea>
+					<button class="copy" type="button" id="copy">Copy subject and message</button><span class="copied" id="copied" role="status"></span>
+					<ul class="tips">
+						<li>Send it while the project is fresh, ideally in the first week after delivery.</li>
+						<li>Put the link in the email. Every extra click loses people.</li>
+						<li>Ask at most twice. After that, let it go and keep the relationship.</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="offer" aria-labelledby="offer-title">
+				<h2 id="offer-title">Keep in touch after the project without having to remember.</h2>
+				<p>In the Buzzyfly Digital System, when you mark a client as finished, a 30-day check-in comes up on your Today list with the email already written. It asks how the project is holding up and whether they know someone who needs similar help. You copy it and send it from your own inbox.</p>
+				<a class="demo-link" href="/demo">Try the free demo first, no sign-up →</a>
+				<ProductCallout productId="buzzyfly-digital-system" headingLevel="h3" />
+			</section>
+		</main>
+		<Footer />
+
+		<script>
+			const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+			const form = $<HTMLFormElement>("rev-form");
+			const val = (id: string, fallback: string) => $<HTMLInputElement>(id).value.trim() || fallback;
+
+			function write() {
+				const situation = (form.querySelector<HTMLInputElement>('input[name="situation"]:checked')?.value) ?? "first";
+				const first = val("first", "[name]");
+				const project = val("project", "the project");
+				const link = val("link", "[your review link]");
+				const me = val("me", "[your name]");
+				let subject = "";
+				let body = "";
+				if (situation === "first") {
+					subject = `A quick favour after ${project}`;
+					body = `Hi ${first},\n\nThanks again for working with me on ${project}. I really enjoyed it.\n\nIf you were happy with how it went, would you leave a short review? Two or three sentences about what you needed and how it turned out is perfect. Here's the link:\n\n${link}\n\nNo pressure at all if now isn't a good time.\n\n${me}`;
+				} else if (situation === "promised") {
+					subject = `The review link for ${project}`;
+					body = `Hi ${first},\n\nYou kindly offered to leave a review after ${project}, so here's the link to make it easy:\n\n${link}\n\nTwo or three sentences is plenty, for example what you needed and how it turned out. Thanks again, it really helps.\n\n${me}`;
+				} else {
+					subject = `Last nudge: review for ${project}`;
+					body = `Hi ${first},\n\nJust one last nudge on the review, and then I'll stop asking. Here's the link again:\n\n${link}\n\nIf it's not something you have time for, that's completely fine. I was glad to work on ${project} with you.\n\n${me}`;
+				}
+				$<HTMLInputElement>("subject").value = subject;
+				$<HTMLTextAreaElement>("body").value = body;
+				$("copied").textContent = "";
+			}
+
+			form.addEventListener("input", write);
+			form.addEventListener("change", write);
+			$("copy").addEventListener("click", async () => {
+				const text = `Subject: ${$<HTMLInputElement>("subject").value}\n\n${$<HTMLTextAreaElement>("body").value}`;
+				try {
+					await navigator.clipboard.writeText(text);
+				} catch {
+					const body = $<HTMLTextAreaElement>("body");
+					body.select();
+					document.execCommand("copy");
+				}
+				$("copied").textContent = "Copied.";
+			});
+			write();
+		</script>
+	</body>
+</html>
