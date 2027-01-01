@@ -100,6 +100,6 @@ Incomplete intake reply:
 
 You rewrite the welcome every time. You send the intake late. You never put the first deliverable on the calendar. By the end of the first week the client is asking when you start and you are already behind. The next quiet proposal sits because onboarding ate the morning.
 
-The 10-step onboarding plan for every new client, the emails ready to copy with the name and project filled in, the due dates on each step, and the Today screen that shows what is due live inside the Buzzyfly Digital System, so the next welcome is in front of you when the deposit lands. You send each one yourself. One browser app. One-time $49. Opens after purchase. No download. Not a subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
+The 10-step onboarding plan for every new client, the emails ready to copy with the name and project filled in, the due dates on each step, and the Today screen that shows what is due live inside the Buzzyfly Digital System, so the next welcome is in front of you once you add the new client. You send each one yourself. One browser app. One-time $49. Opens after purchase. No download. Not a subscription. 30-day refund if you can't get into the app or it isn't what the listing described. No change-of-mind refunds once you've had access.
 
 [Get the Digital System — $49](https://buy.stripe.com/bJebJ3dxudbwejaaVMaVa00)
