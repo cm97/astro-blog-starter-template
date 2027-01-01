@@ -185,7 +185,7 @@ test("every sequence email (0-6) renders and sends with unsubscribe link and add
 		for (const body of [msg.html!, msg.text!]) {
 			assert.ok(body.includes("https://buzzyfly.com/unsubscribe?token=tok-123"), `step ${step} unsubscribe`);
 			assert.ok(body.includes("PO Box 1, Testville"), `step ${step} address`);
-			assert.doesNotMatch(body, /\{(checklist|store|orderEmail|demo:[^}]*)\}/);
+			assert.doesNotMatch(body, /\{(checklist|store|orderEmail|demo:[^}]*|tool:[^}]*)\}/);
 		}
 	}
 });
@@ -197,6 +197,14 @@ test("the sequence emails that pitch the $49 system link the free demo, tagged p
 		assert.ok(text.includes(url), `step ${step} text has demo link`);
 		assert.ok(html.includes(`href="${url.replace(/&/g, "&amp;")}"`), `step ${step} html links the demo`);
 	}
+});
+
+test("the pricing email links the free hourly-rate calculator, tagged", () => {
+	const { html, text } = renderSequenceEmail(EMAIL_SEQUENCE[5], "t", "addr");
+	const url = "https://buzzyfly.com/hourly-rate-calculator?utm_source=email&utm_medium=email&utm_campaign=pricing-math";
+	assert.ok(text.includes(url), "text has calculator link");
+	assert.ok(html.includes(`href="${url.replace(/&/g, "&amp;")}"`), "html links the calculator");
+	assert.doesNotMatch(text, /\{tool:/);
 });
 
 test("sequence send failure logs step, recipient and error", async () => {

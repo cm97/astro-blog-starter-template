@@ -18,6 +18,7 @@
 //   - "> text"            -> quoted text (for copy-paste templates)
 //   - {checklist} {store} {supportEmail} -> replaced with real values
 //   - {demo:<slug>}       -> the free /demo link, tagged utm_campaign=<slug>
+//   - {tool:<path>:<slug>} -> a free tool page (e.g. hourly-rate-calculator), tagged the same way
 //   - bare https:// URLs  -> links
 // The signature and unsubscribe footer are added automatically.
 
@@ -163,6 +164,8 @@ If quoting a price makes you feel sick, you're guessing. Here's the math instead
 Your floor isn't your price. It's the number you never go under.
 
 Try it on the next thing you quote. See if the number surprises you.
+
+Want step 1 without the arithmetic? The free hourly rate calculator works out your floor in your browser, business costs included: {tool:hourly-rate-calculator:pricing-math}
 
 The Digital System does this math for you on the pricing tab. Then it writes the proposal from it. You can try the pricing tab in the free demo: {demo:pricing-math}
 

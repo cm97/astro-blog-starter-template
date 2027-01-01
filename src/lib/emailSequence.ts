@@ -12,6 +12,11 @@ export function demoUrl(campaign: string): string {
 	return `${BUZZYFLY_CONFIG.siteUrl}/demo?utm_source=email&utm_medium=email&utm_campaign=${encodeURIComponent(campaign)}`;
 }
 
+/** A free tool page on the site (e.g. /hourly-rate-calculator), tagged the same way as the demo link. */
+export function toolUrl(path: string, campaign: string): string {
+	return `${BUZZYFLY_CONFIG.siteUrl}/${path}?utm_source=email&utm_medium=email&utm_campaign=${encodeURIComponent(campaign)}`;
+}
+
 export function unsubscribeUrl(token: string): string {
 	return `${BUZZYFLY_CONFIG.siteUrl}/unsubscribe?token=${encodeURIComponent(token)}`;
 }
@@ -21,6 +26,7 @@ function fillVars(value: string): string {
 		.replace(/\{checklist\}/g, CHECKLIST_URL)
 		.replace(/\{store\}/g, STORE_URL)
 		.replace(/\{demo:([a-z0-9-]+)\}/g, (_m, slug) => demoUrl(slug))
+		.replace(/\{tool:([a-z0-9-]+):([a-z0-9-]+)\}/g, (_m, path, slug) => toolUrl(path, slug))
 		.replace(/\{supportEmail\}/g, BUZZYFLY_CONFIG.supportEmail);
 }
 
