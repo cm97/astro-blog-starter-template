@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2027-01-01 social-poster: posted deposit-calculator-free-tool (1115192551682116_122156624505356277) | - | -
 2027-01-01 sales-a: 7 new real leads L115 to L121 with replies R115 to R121 (sloppy week-1 onboarding, enforcing a revision limit, asking for a promised review, knowing what's ready to invoice, a disputed change order, ghosting after free work, unpaid Upwork VAs), FAQ, scoreboard rows for 4 posts since 12-30, 2 posts queued (week-one-shape, count-the-rounds), ad set still parked; main was green on arrival (#604) | L115 describes the app's day 0 to 10 onboarding plan in a buyer's own words | owner: post R115 and R118 (0 of 121 replies posted so far); CLAUDE.md's 2026-12-24 funding date has passed, so decide whether to keep going
 SECURITY: 2027-01-01 three more blog commits went straight to main without a PR (b899740, 0c56209, 3f926d8). Checked: build green, no banned items in src/, only the 4 allowed Stripe links. Route posts through a PR.
 2027-01-01 Test team: 20/20 pass; fixed 2 overclaims in direct-pushed posts; harness now covers /for/consultants | Stripe connector not signed in
