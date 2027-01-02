@@ -768,7 +768,7 @@ Starting a new project in January? Decide the deposit before you send the propos
 Put in the project price and the share you want up front. The free deposit calculator splits it into the deposit and the payments after it, and gives you a payment-terms line to paste into your proposal. No sign-up, and nothing leaves your browser.
 https://buzzyfly.com/deposit-calculator?utm_source=facebook&utm_medium=social&utm_campaign=deposit-calculator-free-tool
 
-### invoice-checklist-free-tool | ready | facebook: professional portfolio
+### invoice-checklist-free-tool | posted 2027-01-02, id 1115192551682116_122156776275356277 | facebook: professional portfolio
 Image: none
 New year, first invoice. Before you hit send, check it has what a client's accounts team needs to pay it without asking you questions:
 
