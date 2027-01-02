@@ -3,6 +3,8 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2027-01-02 Test team: 20/20 pass, nothing to fix; harness now covers /review-request-email | Stripe connector not signed in
+2027-01-02 SECURITY: 3f926d8 and 9035e21 went to main without a PR (copy-checked, clean).
 2027-01-01 video-poster: YouTube cartoon-waiting-on-logins (9JGH4rkMuxI, https://www.youtube.com/watch?v=9JGH4rkMuxI) uploaded; Instagram demo-video-change-order "still processing" twice more, not live (4 tries over 2 days, so marked blocked for instagram; newest media still 18352942348285065 from 12-22, checked before and after); Facebook skipped (social-poster posted today, #605) | YouTube now has a new Short every day since 12-29; Instagram has refused every Reel for 10 days | owner: post one Reel by hand in the Instagram app to see if it processes
 2027-01-01 SECURITY: 9035e21 (blog post edit) went to main without a PR; live-site rules check passes on main.
 2027-01-01 developer: Health green. Last 10 Deploys on main success (one 0c56209 duplicate cancelled); live /, /store, /blog, /jobs (5 of 100 preview), /api/health and new /review-request-email OK, /app 402 paywall as expected. Build, tsc and all 7 test suites pass; no banned content, only the 4 allowed Stripe links, owner email not in public output. Open team PRs #568, #275, #165 green; 7 new or edited posts end on a product link. Nothing to ship | - | owner: decide continue past 12-24 (CLAUDE.md line 19), YouTube 429 block, pause idle runs, stop Grok direct pushes.
