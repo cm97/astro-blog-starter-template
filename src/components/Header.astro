@@ -14,7 +14,10 @@ try {
 <header>
 	<nav>
 		<h2>
-			<a href="/" class="brand">
+			<!-- aria-label keeps the home link named even on phones, where the
+			     brand text span is hidden (display:none) and the logo img is
+			     decorative (alt=""), so the link would otherwise be nameless. -->
+			<a href="/" class="brand" aria-label={brand}>
 				<img src="/buzzyfly-logo.svg" alt="" width="40" height="40" />
 				<span>{brand}</span>
 			</a>
