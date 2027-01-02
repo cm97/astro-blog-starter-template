@@ -79,6 +79,14 @@ The Design Lead adds page and component specs here.
   contrast item is now resolved at the token level — see 2026-12-28 below.)
 
 Reviews:
+- 2027-01-02 (Mobile & Access): added `aria-label={brand}` to the brand/home
+  link in the shared `Header.astro`. At ≤640px `.brand span` is `display:none`
+  and the logo `img` is decorative (`alt=""`), so the home link had no
+  accessible name on phones (WCAG 4.1.2 Name, Role, Value / 2.4.4 Link Purpose,
+  Level A). The `aria-label` keeps it named at every width with no visual
+  change. Affects every page using `Header.astro` (`/store`, `/blog`, posts,
+  `/jobs`, audience pages, etc.); the startpage homepage and `/app` use their
+  own header and were unaffected.
 - 2026-12-28 (Design Lead): darkened the `--gray` text token from `96,115,159`
   to `89,106,148` so muted/secondary text clears WCAG AA on the tinted surfaces,
   not just on white. This resolves the recurring item that Mobile & Access had

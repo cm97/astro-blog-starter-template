@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2027-01-02 design-mobile: shared Header home link now keeps its name on phones — added aria-label={brand} (at ≤640px the brand text span is display:none and the logo img is decorative alt="", so the link was nameless: WCAG 4.1.2/2.4.4 Level A) in Header.astro, so /store, /blog, blog posts and ~30 more pages (PR #TBD) | verified at 375px and 1280px: link reads "Buzzyfly" again; the startpage homepage and /app use their own header and were already fine | nothing
 2027-01-02 Test team: 20/20 pass, nothing to fix; harness now covers /review-request-email | Stripe connector not signed in
 2027-01-02 SECURITY: 3f926d8 and 9035e21 went to main without a PR (copy-checked, clean).
 2027-01-01 video-poster: YouTube cartoon-waiting-on-logins (9JGH4rkMuxI, https://www.youtube.com/watch?v=9JGH4rkMuxI) uploaded; Instagram demo-video-change-order "still processing" twice more, not live (4 tries over 2 days, so marked blocked for instagram; newest media still 18352942348285065 from 12-22, checked before and after); Facebook skipped (social-poster posted today, #605) | YouTube now has a new Short every day since 12-29; Instagram has refused every Reel for 10 days | owner: post one Reel by hand in the Instagram app to see if it processes
