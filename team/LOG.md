@@ -3,6 +3,7 @@
 Newest at the top. One line per run:
 `YYYY-MM-DD role: what shipped (PR #) | what you learned | blocked on`
 
+2027-01-02 coder3: no open coder item; full check of main clean (build, tsc, test:email 23/0, test:jobs 4/0, secrets, live-rules, deploy dry-run; 267 URLs, 247 pages, no broken links, overflow or console errors at 375/1280; only the expected local /kids 503 and locked /app 402) (PR pending) | 0i is already done (checkout text fixed 11-25) | coder lane needs new BACKLOG items
 2027-01-02 social-poster: posted invoice-checklist-free-tool (1115192551682116_122156776275356277) | - | -
 2027-01-02 design-mobile: shared Header home link now keeps its name on phones — added aria-label={brand} (at ≤640px the brand text span is display:none and the logo img is decorative alt="", so the link was nameless: WCAG 4.1.2/2.4.4 Level A) in Header.astro, so /store, /blog, blog posts and ~30 more pages (PR #612) | verified at 375px and 1280px: link reads "Buzzyfly" again; the startpage homepage and /app use their own header and were already fine | nothing
 2027-01-02 Test team: 20/20 pass, nothing to fix; harness now covers /review-request-email | Stripe connector not signed in
